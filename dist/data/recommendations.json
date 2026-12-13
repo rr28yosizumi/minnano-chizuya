@@ -764,5 +764,7 @@
   "turf-js": "GeoJSONの空間計算を試してみて。",
   "tileserver-gl": "タイルを自分のサーバーから配信できます。",
   "aqicn-world-aqi": "観測局の色から空気の状態を見てみましょう。",
-  "seterra-geography-quiz": "地図をクリックして地理クイズに挑戦！"
+  "seterra-geography-quiz": "地図をクリックして地理クイズに挑戦！",
+  "gdacs-mhews": "世界の災害速報を種類別に見てみましょう。",
+  "heavens-above-sky-chart": "時刻を動かして星空を見比べましょう。"
 }
