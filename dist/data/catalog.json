@@ -9144,6 +9144,54 @@
       "https://pygeoapi.io/",
       "https://demo.pygeoapi.io/",
       "Python OGC API Features Tiles Processes GeoJSON OpenAPI OSS"
+    ],
+    [
+      "turf-js",
+      "Turf.js",
+      "地図づくり・開発",
+      "世界",
+      "GeoJSON空間解析ライブラリ",
+      "GeoJSONのバッファ、交差、距離などをブラウザやNode.jsで計算できる。必要な処理をモジュール単位で組み込める。",
+      "地図を描画するライブラリではない。ドキュメントのサンプルで演算の使い方を確認できる。",
+      "https://turfjs.org/",
+      "https://turfjs.org/docs/api/buffer",
+      "Turf JavaScript TypeScript GeoJSON 空間解析 バッファ OSS"
+    ],
+    [
+      "tileserver-gl",
+      "TileServer GL",
+      "地図づくり・開発",
+      "世界",
+      "地図タイル配信・サーバー",
+      "MBTilesやPMTilesなどのタイルを配信するMapTilerのオープンソースツール。通常版はベクターからラスタタイルをサーバー側で描画し、WMTSにも対応する。",
+      "リンク先は公式リポジトリ。自前で運用するソフトで、軽量版のtileserver-gl-lightはラスタ化に対応しない。",
+      "https://github.com/maptiler/tileserver-gl",
+      "https://tileserver.readthedocs.io/en/latest/endpoints.html",
+      "MapTiler MapLibre MBTiles PMTiles WMTS ベクタータイル ラスタタイル OSS"
+    ],
+    [
+      "aqicn-world-aqi",
+      "World Air Quality Index｜世界の大気質マップ",
+      "環境・衛星",
+      "世界",
+      "観測局の大気質指数",
+      "World Air Quality Indexプロジェクトが各地域の観測局の大気質指数を色分けした世界地図。拡大して地点ごとの値を探せる。",
+      "速報値には未検証のデータが含まれる。観測範囲や更新頻度には地域差があり、公的な判断は各地域の公式情報も参照。",
+      "https://aqicn.org/map/world/",
+      "https://aqicn.org/map/world/",
+      "AQI 大気質 大気汚染 観測 PM2.5 World Air Quality Index"
+    ],
+    [
+      "seterra-geography-quiz",
+      "Seterra｜地図で学ぶ地理クイズ",
+      "地図で遊ぶ",
+      "世界",
+      "地理クイズ・学習",
+      "GeoGuessrが提供する地理クイズ。国や首都、州、山脈などの位置を地図上で答える。国旗など地図以外の問題もある。",
+      "リンク先はクイズの入口。問題によってGeoGuessrのサイトへ移動する。",
+      "https://www.seterra.com/",
+      "https://www.geoguessr.com/vgp/3003",
+      "Seterra GeoGuessr 地理クイズ 学習 世界地図 国 首都"
     ]
   ],
   "platforms": {
@@ -10215,6 +10263,12 @@
     },
     "brouter-web": {
       "web": "https://brouter.de/brouter-web/"
+    },
+    "aqicn-world-aqi": {
+      "web": "https://aqicn.org/map/world/"
+    },
+    "seterra-geography-quiz": {
+      "web": "https://www.seterra.com/"
     }
   }
 }
