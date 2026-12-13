@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 761,
+  "count": 762,
   "entries": [
     {
       "id": "gsi",
@@ -8681,6 +8681,16 @@
       "platforms": {
         "web": "https://brouter.de/brouter-web/"
       }
+    },
+    {
+      "id": "pygeoapi",
+      "title": "pygeoapi",
+      "url": "https://pygeoapi.io/",
+      "hostname": "pygeoapi.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地理空間APIサーバー",
+      "description": "地理空間データや処理をOGC APIに沿って公開するPython製サーバー。FeaturesやTiles、ProcessesなどのAPIを提供できる。"
     }
   ]
 }
