@@ -1,5 +1,39 @@
 [
   {
+    "revision": "ano-machi-no-zenseiki-2026-12-13",
+    "ids": [
+      "ano-machi-no-zenseiki"
+    ]
+  },
+  {
+    "revision": "geospatial-production-and-web-gis-2026-12-13",
+    "ids": [
+      "manby-vector-tiles",
+      "tegola-vector-tiles",
+      "tipg-ogc-api",
+      "ldproxy-ogc-api",
+      "early-layers",
+      "rustgis-opengeos"
+    ]
+  },
+  {
+    "revision": "truflake-revelstoke-2026-12-13",
+    "ids": [
+      "truflake-revelstoke"
+    ]
+  },
+  {
+    "revision": "geospatial-engines-and-data-serving-2026-12-13",
+    "ids": [
+      "cesium-rust-sandcastle",
+      "dggal-browser",
+      "chiitiler",
+      "titiler-cog-demo",
+      "bbox-server",
+      "grid4earth-gridlook"
+    ]
+  },
+  {
     "revision": "mapbox-strata-ev-charging-2026-12-13",
     "ids": [
       "mapbox-strata-ev-charging"
