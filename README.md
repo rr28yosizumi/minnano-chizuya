@@ -31,9 +31,14 @@
 
 このプロジェクトのコードとデータは [MITライセンス](LICENSE) で公開しています。**キャラクター「リュカ」とすべての画像素材は対象外**です。詳しくは[利用条件と出典](RIGHTS.md)をご覧ください。
 
-## 掲載の提案・訂正・取り下げ
+## お問い合わせ
 
-GitHub Issues の「新規掲載」「掲載内容の訂正」「掲載取り下げ」を利用してください。対象の掲載名、URL、確認できる公開資料があると助かります。連絡先や本人確認資料を投稿しないでください。
+サイトへのご質問、不具合の報告、ご要望は [GitHub Issues](https://github.com/rr28yosizumi/minnano-chizuya/issues) に投稿してください。同じ内容の投稿が見当たらない場合は、[新しい Issue を作成](https://github.com/rr28yosizumi/minnano-chizuya/issues/new/choose)してください。
+
+- **ご質問・不具合の報告・ご要望**には、空の Issue をお使いください。不具合の場合は、操作手順と実際に起きたことをお知らせください。
+- **掲載に関するご依頼**には、「新規掲載」「掲載内容の訂正」「掲載取り下げ」から該当するテンプレートを選び、対象の地図サイト名、URL、参考になる公開資料をお知らせください。
+
+投稿内容は公開されます。連絡先や本人確認資料などの個人情報は投稿しないでください。
 
 ## ローカルで開く
 
@@ -80,9 +85,17 @@ npm run sync -- --sites --apply
 | リュカ | [lyuka.mjs](dist/lyuka.mjs)・[セリフ集](dist/data/dialogue.json) |
 | 画像・利用条件 | [素材台帳](dist/assets/asset-manifest.json)・[利用条件](RIGHTS.md) |
 
-## GitHub Pages への公開
+## 開発フローと GitHub Pages への公開
 
-`main` にプッシュすると、[Catalog CI](.github/workflows/check.yml) の検証に合格した `dist/` の内容を公開します。プルリクエストでは検証のみ行います。再公開する場合は GitHub の Actions で「Catalog CI」を選び、対象ブランチを `main` にして「Run workflow」を実行します。
+1. 最新の `main` から作業ブランチを作成し、変更を加えます。
+2. [ローカルで動作を確認](#ローカルで開く)し、変更をコミットして作業ブランチにプッシュします。
+3. `main` に向けてプルリクエストを作成します。作成時と追加のプッシュ時に [Catalog CI](.github/workflows/check.yml) がビルドと自動テストを実行します。この段階では公開されません。
+4. テスト結果とレビュー内容を確認し、必要な修正を済ませてから `main` にマージします。
+5. マージ後に Catalog CI が再度ビルドとテストを実行します。すべての検証に合格すると、`dist/` の内容が GitHub Pages に自動公開されます。
+
+`main` に直接プッシュした場合も、マージ後と同じ処理が走ります。検証に失敗した場合は現在の公開版が維持されます。[GitHub Actions の実行履歴](https://github.com/rr28yosizumi/minnano-chizuya/actions/workflows/check.yml)で結果を確認できます。
+
+手動で再公開するには、GitHub Actions で「Catalog CI」を選び、対象ブランチを `main` にして「Run workflow」を実行します。
 
 ## 公開候補の作成
 

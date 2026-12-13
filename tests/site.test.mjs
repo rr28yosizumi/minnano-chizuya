@@ -258,6 +258,10 @@ try {
   }
   await visit('?page=about');await snapshot('desktop-about');
   assert.equal(await evaluate("document.querySelector('.page-heading h1').textContent"),'サイト紹介');
+  const issues = 'https://github.com/rr28yosizumi/minnano-chizuya/issues';
+  for (const url of [issues, issues + '/new/choose']) {
+    assert.ok(await evaluate(`document.querySelector('.about-panel a[href="${url}"][target="_blank"]')?.offsetWidth > 0`), url);
+  }
   assert.ok(await evaluate("getComputedStyle(document.querySelector('.about-panel')).borderImageSource.includes('book-paper.webp')"));
   await input('#character-mode','hidden','change');await visit('');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.hero-clerk')).display"),'none');
