@@ -1,5 +1,7 @@
 # みんなの地図屋さん
 
+**[みんなの地図屋さんを開く](https://rr28yosizumi.github.io/minnano-chizuya/)** ｜ [登録サイト全件一覧](https://rr28yosizumi.github.io/minnano-chizuya/site-list.html)
+
 旅先を歩きたいとき、昔の町並みを知りたいとき、空や海を眺めたいときに。作者がブックマークしてきた地図サイトを整理し、本棚から探せるようにしたリンク集です。
 
 ![みんなの地図屋さんのホーム画面](docs/visual-baselines/desktop-home.webp)
@@ -77,6 +79,10 @@ npm run sync -- --sites --apply
 | 本棚と開閉 | [books.css](dist/books.css)・[reader.mjs](dist/reader.mjs)・[reader.css](dist/reader.css) |
 | リュカ | [lyuka.mjs](dist/lyuka.mjs)・[セリフ集](dist/data/dialogue.json) |
 | 画像・利用条件 | [素材台帳](dist/assets/asset-manifest.json)・[利用条件](RIGHTS.md) |
+
+## GitHub Pages への公開
+
+`main` にプッシュすると、[Catalog CI](.github/workflows/check.yml) の検証に合格した `dist/` の内容を公開します。プルリクエストでは検証のみ行います。再公開する場合は GitHub の Actions で「Catalog CI」を選び、対象ブランチを `main` にして「Run workflow」を実行します。
 
 ## 公開候補の作成
 

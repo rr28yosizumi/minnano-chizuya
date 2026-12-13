@@ -1,5 +1,6 @@
 name: Catalog CI
 on:
+  workflow_dispatch:
   pull_request:
   push:
     branches: [main]
@@ -32,3 +33,27 @@ jobs:
           CHROME_BIN: /usr/bin/google-chrome
       - name: 公開用ファイルの構成を検証
         run: npm run prepare:github
+      - name: 検証済みの配信ファイルを保存
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages に公開
+        id: deployment
+        uses: actions/deploy-pages@v4
