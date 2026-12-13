@@ -9192,6 +9192,30 @@
       "https://www.seterra.com/",
       "https://www.geoguessr.com/vgp/3003",
       "Seterra GeoGuessr 地理クイズ 学習 世界地図 国 首都"
+    ],
+    [
+      "gdacs-mhews",
+      "GDACS｜世界の災害アラート地図",
+      "防災・地震",
+      "世界",
+      "複数災害の速報・リスク推定",
+      "国連と欧州委員会が連携するGDACSの地図。地震や熱帯低気圧、洪水などのイベントを、災害の種類・警戒レベル・期間から探せる。",
+      "公式ベータ版。警戒レベルには自動推定が含まれ、確定した被害情報ではない。避難判断は現地当局の情報を確認。",
+      "https://new.gdacs.org/alerts",
+      "https://www.gdacs.org/Documents/2025/MHEWS_interface_Quick_start_1-1.pdf",
+      "GDACS MHEWS 災害 速報 地震 洪水 熱帯低気圧 国連 欧州委員会"
+    ],
+    [
+      "heavens-above-sky-chart",
+      "Heavens-Above｜インタラクティブ星図",
+      "宇宙",
+      "世界",
+      "観測地点・時刻を変えられる星図",
+      "観測地点と時刻を指定し、見える星や星座の方角を星図で確認する。提供元のトップページにはISSなどの衛星通過予報もある。",
+      "初期リンクは観測地点未指定。実際の観察に使うときは自分の観測地点と時刻を設定。",
+      "https://www.heavens-above.com/skychart2.aspx?lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT",
+      "https://www.heavens-above.com/",
+      "Heavens-Above 星図 星空 星座 観測 人工衛星 ISS"
     ]
   ],
   "platforms": {

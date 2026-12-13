@@ -1,5 +1,12 @@
 [
   {
+    "revision": "github-issue-17-gdacs-heavens-above",
+    "ids": [
+      "gdacs-mhews",
+      "heavens-above-sky-chart"
+    ]
+  },
+  {
     "revision": "github-issue-17-verified",
     "ids": [
       "turf-js",

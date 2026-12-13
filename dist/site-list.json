@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 766,
+  "count": 768,
   "entries": [
     {
       "id": "gsi",
@@ -8737,6 +8737,26 @@
       "platforms": {
         "web": "https://www.seterra.com/"
       }
+    },
+    {
+      "id": "gdacs-mhews",
+      "title": "GDACS｜世界の災害アラート地図",
+      "url": "https://new.gdacs.org/alerts",
+      "hostname": "new.gdacs.org",
+      "category": "防災・地震",
+      "region": "世界",
+      "type": "複数災害の速報・リスク推定",
+      "description": "国連と欧州委員会が連携するGDACSの地図。地震や熱帯低気圧、洪水などのイベントを、災害の種類・警戒レベル・期間から探せる。"
+    },
+    {
+      "id": "heavens-above-sky-chart",
+      "title": "Heavens-Above｜インタラクティブ星図",
+      "url": "https://www.heavens-above.com/skychart2.aspx?lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT",
+      "hostname": "www.heavens-above.com",
+      "category": "宇宙",
+      "region": "世界",
+      "type": "観測地点・時刻を変えられる星図",
+      "description": "観測地点と時刻を指定し、見える星や星座の方角を星図で確認する。提供元のトップページにはISSなどの衛星通過予報もある。"
     }
   ]
 }
