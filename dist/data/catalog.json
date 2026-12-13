@@ -9120,6 +9120,18 @@
       "https://ano-machi-no-zenseiki.idoajob.chatgpt.site/",
       "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001491012&page=1",
       "人口ピーク 人口推移 国勢調査 市町村合併 行政界 地図地理Sandbox はにしな e-Stat ChatGPT Sites"
+    ],
+    [
+      "brouter-web",
+      "BRouter-Web",
+      "インフラ・通信",
+      "世界",
+      "自転車・徒歩向けルート作成",
+      "OpenStreetMapを使い、地図上で経由点を選んで自転車・徒歩などのルートを計算できる。標高や路面を考慮するプロファイルを選び、結果をGPXなどで書き出せる。",
+      "道路や路面の情報はOpenStreetMapの登録状況に依存する。Web版と、オフラインで使えるAndroid版は別の利用形態。",
+      "https://brouter.de/brouter-web/",
+      "https://github.com/nrenner/brouter-web",
+      "BRouter OpenStreetMap 自転車 徒歩 ルート検索 経由点 標高 GPX"
     ]
   ],
   "platforms": {
@@ -10188,6 +10200,9 @@
     },
     "ano-machi-no-zenseiki": {
       "web": "https://ano-machi-no-zenseiki.idoajob.chatgpt.site/"
+    },
+    "brouter-web": {
+      "web": "https://brouter.de/brouter-web/"
     }
   }
 }
