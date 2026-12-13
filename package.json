@@ -1,0 +1,17 @@
+{
+  "name": "minnano-chizuya",
+  "private": true,
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "みんなの地図屋さん",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/catalog.test.cjs tests/sync.test.mjs tests/daily.test.mjs",
+    "sync": "node scripts/sync.mjs",
+    "prepare:github": "node scripts/prepare-github.mjs",
+    "test:visual": "node tests/site.test.mjs --compare",
+    "capture": "node tests/site.test.mjs --capture",
+    "build": "node scripts/build.mjs",
+    "test:browser": "node tests/site.test.mjs"
+  }
+}

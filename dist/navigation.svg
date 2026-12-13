@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="home" viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 10v11h5v-7h4v7h5V10"/></symbol>
+<symbol id="maps" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.7 6.8-2.4 6.4-5 3.9 2.4-6.4zM12 0v4m0 16v4M0 12h4m16 0h4"/></symbol>
+<symbol id="consult" viewBox="0 0 24 24"><path d="M20 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2v4l5-4h9a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM7 8h10M7 12h7"/></symbol>
+<symbol id="guide" viewBox="0 0 24 24"><path d="M12 5Q8 2 2 3v16q5-1 10 2 5-3 10-2V3q-6-1-10 2zm0 0v16M5 7l4 1M15 8l4-1M5 11l4 1m6 0 4-1"/></symbol>
+<symbol id="about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m-2 0h4m-4-6h2m0-4v1"/></symbol>
+<symbol id="favorites" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5 6.6-1.3 12 6.3 17.4-1.3 26 5 20.4 12z"/></symbol>
+</svg>

@@ -1,0 +1,1818 @@
+[
+  {
+    "revision": "mapbox-strata-ev-charging-2026-12-13",
+    "ids": [
+      "mapbox-strata-ev-charging"
+    ]
+  },
+  {
+    "revision": "eq-live-3d-earthquake-viewer-2026-12-12",
+    "ids": [
+      "eq-live-3d-earthquake-viewer"
+    ]
+  },
+  {
+    "revision": "inscriptions-and-early-printed-books-2026-12-12",
+    "ids": [
+      "ancient-graffiti-project",
+      "fair-epigraphy-browser",
+      "vestigian-atlas-of-antiquity",
+      "mapping-incunabula-greek-libraries",
+      "kcl-booktracker"
+    ]
+  },
+  {
+    "revision": "borders-and-place-names-2026-12-12",
+    "ids": [
+      "tristan-hotham-strange-borders",
+      "borderdrift-history",
+      "chronoglobe-history",
+      "thenmap-boundaries",
+      "randymajors-historical-us-counties",
+      "mapping-diversity-europe",
+      "logainm-ireland-placenames",
+      "ainmean-aite-gaelic-map",
+      "galloway-glens-place-names",
+      "stnames-gendered-cities"
+    ]
+  },
+  {
+    "revision": "parcels-home-prices-and-housing-risk-2026-12-12",
+    "ids": [
+      "openparcels-europe",
+      "home-price-atlas-europe",
+      "housing-precarity-risk-model-2022",
+      "france-dvf-transactions"
+    ]
+  },
+  {
+    "revision": "economic-mobility-and-money-flows-2026-12-12",
+    "ids": [
+      "opportunity-atlas",
+      "global-financial-flows-atlas",
+      "to-the-infinity-money-in-motion",
+      "how-money-flows-world-map"
+    ]
+  },
+  {
+    "revision": "pollution-landfill-mining-2026-12-12",
+    "ids": [
+      "skytruth-cerulean",
+      "forever-pollution-pfas-map",
+      "amazon-mining-watch",
+      "watershed-pollution-map-uk",
+      "european-landfill-map"
+    ]
+  },
+  {
+    "revision": "walking-accessibility-maps-2026-12-12",
+    "ids": [
+      "project-sidewalk-seattle",
+      "accessmap-washington",
+      "opengeo-hk-accessibility-map",
+      "inclusive-accessibility-map-georgia"
+    ]
+  },
+  {
+    "revision": "running-and-cycling-maps-2026-12-12",
+    "ids": [
+      "marathon-course-explore",
+      "veloviewer-explorer-tiles",
+      "pjamm-tour-de-france-legendary-climbs",
+      "runalyze-activity-heatmap"
+    ]
+  },
+  {
+    "revision": "time-zones-and-ambient-population-2026-12-12",
+    "ids": [
+      "mobiliscope-cities-around-clock",
+      "the-time-zone-map",
+      "geoclock-world",
+      "suncarta-day-night-map"
+    ]
+  },
+  {
+    "revision": "waste-and-ocean-plastics-2026-12-12",
+    "ids": [
+      "mit-monitour-e-waste",
+      "global-plastics-data-tracker",
+      "openoceans-tracing-ocean-plastic",
+      "d-waste-waste-atlas",
+      "clean-oceans-map"
+    ]
+  },
+  {
+    "revision": "earth-geodesy-maps-2026-12-12",
+    "ids": [
+      "icgem-g3-browser",
+      "icgem-gravity-field-3d",
+      "earthscope-gps-velocity-viewer",
+      "noaa-historical-magnetic-declination",
+      "unr-magnet-global-gps-network"
+    ]
+  },
+  {
+    "revision": "world-music-and-living-culture-2026-12-12",
+    "ids": [
+      "global-jukebox-culture",
+      "worksong-atlas",
+      "online-culture-map",
+      "unesco-intangible-cultural-heritage-map",
+      "world-music-atlas-tomu"
+    ]
+  },
+  {
+    "revision": "maritime-history-maps-2026-12-12",
+    "ids": [
+      "erutter-historical-sea-routing",
+      "borders-of-time-spice-trade",
+      "loc-cliwoc-ship-logbooks",
+      "annovisual-sea-routes",
+      "mariners-museum-marco-polo-map"
+    ]
+  },
+  {
+    "revision": "projection-studios-2026-12-12",
+    "ids": [
+      "cartolab-projection-studio",
+      "geocanvas-projection-explorer",
+      "psu-interactive-album-projections",
+      "ragebuilder-projection-lab",
+      "jason-davies-projection-transitions"
+    ]
+  },
+  {
+    "revision": "perception-and-emotion-maps-2026-12-12",
+    "ids": [
+      "geograph-london-scenicness",
+      "hedonometer-happiness-maps",
+      "urban-emotion-atlas"
+    ]
+  },
+  {
+    "revision": "noise-and-odour-maps-2026-12-12",
+    "ids": [
+      "noisecapture-community-map",
+      "quietmap-noise-model",
+      "smelly-maps-goodcitylife",
+      "odourcollect-citizen-map"
+    ]
+  },
+  {
+    "revision": "subsurface-maps-2026-12-12",
+    "ids": [
+      "grottes-de-france-ffts",
+      "caveview-js-terrain-demo",
+      "igrac-transboundary-aquifers-2025",
+      "mra-interactive-mining-map"
+    ]
+  },
+  {
+    "revision": "historical-railway-maps-2026-12-12",
+    "ids": [
+      "voies-oubliees-france",
+      "railsmaps-world-historical",
+      "loporail-historical-map",
+      "railmaponline-historic-railways"
+    ]
+  },
+  {
+    "revision": "railway-rise-and-fall-2026-12-12",
+    "ids": [
+      "mind-the-gates-railway-rise-and-fall"
+    ]
+  },
+  {
+    "revision": "science-atlases-2026-12-12",
+    "ids": [
+      "science-explorer-openalex",
+      "science-atlas-era-map",
+      "lev-world-observatories"
+    ]
+  },
+  {
+    "revision": "kof-patent-explorer-2026-12-12",
+    "ids": [
+      "kof-patent-explorer"
+    ]
+  },
+  {
+    "revision": "health-access-maps-2026-12-12",
+    "ids": [
+      "heigit-openaccesslens",
+      "diseases-map-history",
+      "malaria-atlas-project-maps",
+      "cdc-places-interactive-map"
+    ]
+  },
+  {
+    "revision": "soilgrids-bourgogne-2026-12-12",
+    "ids": [
+      "isric-soilgrids",
+      "bourgogne-maps-bivb"
+    ]
+  },
+  {
+    "revision": "terroirium-and-soil-2026-12-12",
+    "ids": [
+      "terroirium-vineyard-map",
+      "global-soil-profile-explorer"
+    ]
+  },
+  {
+    "revision": "folklore-pilgrimage-and-medieval-2026-12-12",
+    "ids": [
+      "sagenkartan-nordic-legends",
+      "uvic-medieval-mapping-project",
+      "tirtha-atlas",
+      "tabula-supernaturalis"
+    ]
+  },
+  {
+    "revision": "wspr-and-connectivity-2026-12-12",
+    "ids": [
+      "m0icr-wspr-watch",
+      "itu-disaster-connectivity-map",
+      "ant-internet-outage-maps"
+    ]
+  },
+  {
+    "revision": "ham-radio-2026-12-12",
+    "ids": [
+      "iicsm-ham-radio-world-map"
+    ]
+  },
+  {
+    "revision": "languages-and-surnames-2026-12-12",
+    "ids": [
+      "the-language-atlas",
+      "mrwd-languages-of-the-world",
+      "sll-world-languages-map",
+      "france-linguistic-map-archives",
+      "phoible-explorer",
+      "geogen-german-surnames",
+      "compgen-surname-distribution"
+    ]
+  },
+  {
+    "revision": "mineral-and-resource-trade-2026-12-12",
+    "ids": [
+      "mineralflows-copper",
+      "atlas-of-resources",
+      "comflow-commodity-trade"
+    ]
+  },
+  {
+    "revision": "trase-and-peta4-2026-12-12",
+    "ids": [
+      "trase-impact-indicators",
+      "peta4-thermal-atlas"
+    ]
+  },
+  {
+    "revision": "architecture-atlas-urban-scan-2026-12-12",
+    "ids": [
+      "insitu-architecture-atlas",
+      "urban-scan",
+      "strollie-architecture-atlas"
+    ]
+  },
+  {
+    "revision": "law-and-constitutions-2026-12-12",
+    "ids": [
+      "bhr-law-map",
+      "ucla-world-constitutions"
+    ]
+  },
+  {
+    "revision": "climbing-and-lewis-clark-2026-12-12",
+    "ids": [
+      "climbing-history-crags",
+      "lewis-clark-trail-explorer"
+    ]
+  },
+  {
+    "revision": "athlete-birthplaces-2026-12-12",
+    "ids": [
+      "sport-athlete-birthplaces"
+    ]
+  },
+  {
+    "revision": "culture-and-story-locations-2026-12-12",
+    "ids": [
+      "omnia-un-monde-de-culture",
+      "storylocations-map-explorer"
+    ]
+  },
+  {
+    "revision": "schmidt-ocean-cruises-2026-12-12",
+    "ids": [
+      "schmidt-ocean-cruise-maps"
+    ]
+  },
+  {
+    "revision": "lroc-and-ryugu-2026-12-12",
+    "ids": [
+      "lroc-wms-image-map",
+      "ryugu-trek"
+    ]
+  },
+  {
+    "revision": "fossils-geology-and-ocean-drilling-2026-12-12",
+    "ids": [
+      "prehistoric-world-map",
+      "evolution-atlas-fossil-map",
+      "iodp-logdb-world-map",
+      "substrata-deep-time"
+    ]
+  },
+  {
+    "revision": "biodiversity-maps-2026-12-12",
+    "ids": [
+      "the-return-migration-atlas",
+      "tree-diversity-interactive-map",
+      "antmaps-gabi"
+    ]
+  },
+  {
+    "revision": "matawhenua-2026-12-12",
+    "ids": [
+      "matawhenua-maori-gis"
+    ]
+  },
+  {
+    "revision": "africa-india-statistics-2026-12-12",
+    "ids": [
+      "population-africa-explorer",
+      "spatial-india-district-map"
+    ]
+  },
+  {
+    "revision": "asia-and-brazil-maps-2026-12-12",
+    "ids": [
+      "sinica-thcts",
+      "nus-historical-maps-singapore",
+      "taiwan-cancer-incidence",
+      "taiwan-infectious-disease-incidence",
+      "taiwan-cultural-assets-map",
+      "mapbiomas-brasil",
+      "terras-indigenas-brasil"
+    ]
+  },
+  {
+    "revision": "regional-inequality-and-cellmap-2026-12-12",
+    "ids": [
+      "france-territorial-inequalities",
+      "navigator-berlin-atlas",
+      "world-bank-spid-maps",
+      "anct-observatoire-cartographie",
+      "cellmap-japan"
+    ]
+  },
+  {
+    "revision": "path-timeline-visualizer-2026-12-12",
+    "ids": [
+      "path-timeline-visualizer"
+    ]
+  },
+  {
+    "revision": "interactive-lethe-map-2026-12-12",
+    "ids": [
+      "interactive-lethe-map"
+    ]
+  },
+  {
+    "revision": "earthveins-globe-quiz-2026-12-12",
+    "ids": [
+      "earthveins-globe-quiz"
+    ]
+  },
+  {
+    "revision": "tech-showcases-and-original-maps-2026-12-12",
+    "ids": [
+      "webigeo-alpinemaps",
+      "tsunami-bousai-moshimo",
+      "lain-point-cloud-viewer",
+      "maplibre-gl-lidar-viewer",
+      "openglobus-examples",
+      "aloft-glide-tour",
+      "panoramax",
+      "maptalks-gallery",
+      "amcharts-map-projection-explorer",
+      "customizable-wagner",
+      "achavi-osm-change-viewer",
+      "onlymap-spatial-cells",
+      "land-made-visible",
+      "chinese-restaurant-usa-map",
+      "berliner-baeume",
+      "melbourne-cinemas-map",
+      "submarine-atlas-kessler",
+      "pudding-us-same-name"
+    ]
+  },
+  {
+    "revision": "culture-history-four-2026-12-12",
+    "ids": [
+      "atlas-sonore-langues-france",
+      "penn-museum-object-map",
+      "terra-chartarum-atlas",
+      "histlas-history-maps"
+    ]
+  },
+  {
+    "revision": "niigata-medical-2026-12-12",
+    "ids": [
+      "niigata-medical-map"
+    ]
+  },
+  {
+    "revision": "michikata-2026-12-12",
+    "ids": [
+      "michikata-road-quiz"
+    ]
+  },
+  {
+    "revision": "weatherwise-2026-12-12",
+    "ids": [
+      "weatherwise-radar"
+    ]
+  },
+  {
+    "revision": "municipal-gis-dec12-fifth-batch-2026-12-12",
+    "ids": [
+      "kanazawa-city-planning-map",
+      "itoshima-city-web-map",
+      "higashiura-town-map",
+      "tatsuno-city-web-guide",
+      "ishinomaki-planning-map",
+      "chiba-city-chibashi-map",
+      "tosu-city-web-map",
+      "kannami-wagamachi",
+      "wakayama-city-wagamachi",
+      "kokubunji-wagamachi"
+    ]
+  },
+  {
+    "revision": "municipal-gis-dec12-fourth-batch-2026-12-12",
+    "ids": [
+      "narita-map-info",
+      "tanagura-tanamap",
+      "nobeoka-e-map",
+      "ageo-apimap",
+      "asaka-city-gis",
+      "inzai-wagamachi",
+      "ichinomiya-namimachi"
+    ]
+  },
+  {
+    "revision": "municipal-gis-dec12-third-batch-2026-12-12",
+    "ids": [
+      "miki-city-map",
+      "omuta-map-navi",
+      "midori-city-midomap",
+      "tottori-geomap-prefecture",
+      "yasu-city-map",
+      "okazaki-city-wagamachi",
+      "nakama-city-map",
+      "chitose-marugoto-map"
+    ]
+  },
+  {
+    "revision": "municipal-gis-dec12-second-batch-2026-12-12",
+    "ids": [
+      "isehara-web-maps",
+      "yonezawa-digital-map",
+      "komatsu-komap",
+      "nagaoka-benri-map",
+      "yamagata-city-map",
+      "kasuya-town-map",
+      "imabari-map",
+      "komaki-city-gis",
+      "kitajima-town-gis",
+      "hokkaido-ikeda-gis"
+    ]
+  },
+  {
+    "revision": "mh370-debris-map-2026-12-12",
+    "ids": [
+      "mh370-debris-map"
+    ]
+  },
+  {
+    "revision": "geo-developer-tools-2026-12-12",
+    "ids": [
+      "giro3d",
+      "a5-geospatial-index",
+      "lonboard",
+      "oxigis"
+    ]
+  },
+  {
+    "revision": "municipal-gis-dec12-batch-2026-12-12",
+    "ids": [
+      "sendai-kurashi-map",
+      "kanagawa-e-map",
+      "mapping-gunma",
+      "matsumoto-digital-map",
+      "higashine-public-gis",
+      "yoshinogari-map",
+      "makubetsu-digital-map",
+      "shimamoto-map",
+      "miyaki-map",
+      "matsusaka-public-gis",
+      "kobe-city-info-map",
+      "minoh-map",
+      "sanyo-onoda-web-map",
+      "koka-chizu",
+      "kawachinagano-kawachizu",
+      "hatsukaichi-city-gis",
+      "kai-city-digimap"
+    ]
+  },
+  {
+    "revision": "tokyo-tower-and-us-commuting-2026-12-12",
+    "ids": [
+      "tokyo-tower-visibility-3d",
+      "us-commuting-megaregions"
+    ]
+  },
+  {
+    "revision": "regol-live-2026-12-12",
+    "ids": [
+      "regol-live"
+    ]
+  },
+  {
+    "revision": "municipal-gis-eleven-2026-12-11",
+    "ids": [
+      "yanagawa-city-web-map",
+      "yokoshibahikari-public-gis",
+      "yamatokoriyama-digital-navi",
+      "nagasaki-city-map",
+      "mihara-city-digital-map",
+      "toyama-city-infomap",
+      "yokkaichi-city-public-gis",
+      "nagano-city-government-map",
+      "shimada-city-wagamachi-guide",
+      "hita-city-web-map",
+      "saga-city-gurutto-navi"
+    ]
+  },
+  {
+    "revision": "ome-abiko-toda-municipal-gis-2026-12-11",
+    "ids": [
+      "ome-city-public-gis",
+      "abiko-city-abimap",
+      "toda-city-e-toda-map"
+    ]
+  },
+  {
+    "revision": "bts-maps-bangkok-2026-12-11",
+    "ids": [
+      "bts-maps-bangkok"
+    ]
+  },
+  {
+    "revision": "hana-morishita-toronto-listings-2026-12-11",
+    "ids": [
+      "hana-morishita-toronto-listings"
+    ]
+  },
+  {
+    "revision": "jaksim-diorama-2026-12-11",
+    "ids": [
+      "jaksim-diorama"
+    ]
+  },
+  {
+    "revision": "japan-onsen-3d-2026-12-11",
+    "ids": [
+      "japan-onsen-3d"
+    ]
+  },
+  {
+    "revision": "user-research-local-gis-batch-2026-12-11",
+    "ids": [
+      "yaizu-smart-map",
+      "code4fukui-opendata-japan",
+      "chizupost",
+      "fukui-city-public-gis"
+    ]
+  },
+  {
+    "revision": "map-engines-shirube-2026-12-11",
+    "ids": [
+      "navara-engine",
+      "isard-ign",
+      "immersivemap-web",
+      "mapterhorn",
+      "autark-urban-toolkit",
+      "shirube-overture"
+    ]
+  },
+  {
+    "revision": "6529-validator-map-2026-12-11",
+    "ids": [
+      "6529-validator-map"
+    ]
+  },
+  {
+    "revision": "transit-simulator-madison-2026-12-11",
+    "ids": [
+      "transit-simulator-madison"
+    ]
+  },
+  {
+    "revision": "sputnik-to-starlink-2026-12-11",
+    "ids": [
+      "sputnik-to-starlink"
+    ]
+  },
+  {
+    "revision": "gsi-public-survey-information-2026-12-11",
+    "ids": [
+      "gsi-public-survey-information"
+    ]
+  },
+  {
+    "revision": "invisible-barriers-2026-12-11",
+    "ids": [
+      "invisible-barriers"
+    ]
+  },
+  {
+    "revision": "world-population-density-2026-12-11",
+    "ids": [
+      "world-population-density"
+    ]
+  },
+  {
+    "revision": "japan-landprice-map-2026-12-11",
+    "ids": [
+      "japan-landprice-map"
+    ]
+  },
+  {
+    "revision": "bttp-mystery-experience-map-2026-12-11",
+    "ids": [
+      "bttp-mystery-experience-map"
+    ]
+  },
+  {
+    "revision": "user-research-local-webgis-2026-12-11",
+    "ids": [
+      "techbook-flood-terrain-3d",
+      "queria-municipal-open-data",
+      "shibata-digital-twin",
+      "my-city-forecast",
+      "asahikawa-digital-map",
+      "toyama-kumap",
+      "iges-statistics-explorer"
+    ]
+  },
+  {
+    "revision": "local-open-data-and-mandara-2026-12-11",
+    "ids": [
+      "neogis-municipal-open-data",
+      "iida-web-map",
+      "mandara-js"
+    ]
+  },
+  {
+    "revision": "gta-style-and-orodruin-2026-12-11",
+    "ids": [
+      "usa-game-map-edition",
+      "orodruin"
+    ]
+  },
+  {
+    "revision": "japan-disused-railways-my-maps-2026-12-11",
+    "ids": [
+      "japan-disused-railways-my-maps"
+    ]
+  },
+  {
+    "revision": "mappinggis-environment-2026-12-11",
+    "ids": [
+      "jrc-edgar-emissions",
+      "copernicus-cams-charts",
+      "copernicus-era5",
+      "global-flood-database",
+      "google-wri-dynamic-world",
+      "copernicus-corine-land-cover",
+      "gebco-bathymetry"
+    ]
+  },
+  {
+    "revision": "maplibre-immersive-3d-preview-2026-12-11",
+    "ids": [
+      "maplibre-immersive-3d-preview"
+    ]
+  },
+  {
+    "revision": "sapporo-nonstop-run-2026-12-10",
+    "ids": [
+      "sapporo-nonstop-run"
+    ]
+  },
+  {
+    "revision": "land-quotient-2026-12-10",
+    "ids": [
+      "land-quotient"
+    ]
+  },
+  {
+    "revision": "toshi-verse-2026-12-10",
+    "ids": [
+      "toshi-verse"
+    ]
+  },
+  {
+    "revision": "provenance-online-2026-12-10",
+    "ids": [
+      "provenance-online"
+    ]
+  },
+  {
+    "revision": "user-webmap-demos-2026-12-10",
+    "ids": [
+      "dual-free-maps",
+      "protomaps-examples",
+      "leafmap-maplibre-examples"
+    ]
+  },
+  {
+    "revision": "david-rumsey-map-collection-2026-12-10",
+    "ids": [
+      "david-rumsey-map-collection"
+    ]
+  },
+  {
+    "revision": "kokudo-sticker-map-2026-12-10",
+    "ids": [
+      "kokudo-sticker-map"
+    ]
+  },
+  {
+    "revision": "every-data-center-on-earth-2026-12-10",
+    "ids": [
+      "every-data-center-on-earth"
+    ]
+  },
+  {
+    "revision": "lazuri-map-2026-12-10",
+    "ids": [
+      "lazuri-map"
+    ]
+  },
+  {
+    "revision": "user-maps-batch-2026-12-10",
+    "ids": [
+      "atlas-obscura-places",
+      "hoodmaps-nyc",
+      "pinball-map",
+      "wheeler-atlas",
+      "omnesviae",
+      "arcanum-maps",
+      "museum-of-maps-explore",
+      "chrome-100000-stars",
+      "skyvector",
+      "ourairports",
+      "sondehub-tracker",
+      "shipmap",
+      "pastvu",
+      "radio-aporee",
+      "mapfight",
+      "historic-aerials",
+      "wandrer",
+      "open-trip-map"
+    ]
+  },
+  {
+    "revision": "knight-lab-storymapjs-2026-12-10",
+    "ids": [
+      "knight-lab-storymapjs"
+    ]
+  },
+  {
+    "revision": "usgs-water-conditions-2026-12-10",
+    "ids": [
+      "usgs-current-water-conditions"
+    ]
+  },
+  {
+    "revision": "older-maps-2026-12-10",
+    "ids": [
+      "older-maps"
+    ]
+  },
+  {
+    "revision": "gta-lookup-leonida-2026-12-10",
+    "ids": [
+      "gta-lookup-leonida"
+    ]
+  },
+  {
+    "revision": "world-monitor-2026-12-10",
+    "ids": [
+      "world-monitor"
+    ]
+  },
+  {
+    "revision": "global-trade-chokepoints-2026-12-10",
+    "ids": [
+      "global-trade-chokepoints"
+    ]
+  },
+  {
+    "revision": "nairobi-water-and-eew-2026-12-10",
+    "ids": [
+      "nairobi-water-supply-days",
+      "eew-one"
+    ]
+  },
+  {
+    "revision": "trayn-and-historical-map-2026-12-10",
+    "ids": [
+      "trayn",
+      "north-korea-missile-test-visualization"
+    ]
+  },
+  {
+    "revision": "normandy-war-guide-2026-12-10",
+    "ids": [
+      "normandy-war-guide"
+    ]
+  },
+  {
+    "revision": "ikuzo-2026-12-09",
+    "ids": [
+      "ikuzo"
+    ]
+  },
+  {
+    "revision": "imagery-and-mapmaking-2026-12-09",
+    "ids": [
+      "world-imagery-wayback",
+      "usomap",
+      "freemap-nurinuri",
+      "shiki-map"
+    ]
+  },
+  {
+    "revision": "earth-analyzer-2026-12-09",
+    "ids": [
+      "earth-analyzer"
+    ]
+  },
+  {
+    "revision": "mapped-earth-2026-12-09",
+    "ids": [
+      "mapped-earth"
+    ]
+  },
+  {
+    "revision": "strava-global-heatmap-2026-12-09",
+    "ids": [
+      "strava-global-heatmap"
+    ]
+  },
+  {
+    "revision": "opencyclemap-2026-12-09",
+    "ids": [
+      "opencyclemap"
+    ]
+  },
+  {
+    "revision": "mapnificent-waymarked-trails-2026-12-09",
+    "ids": [
+      "mapnificent",
+      "waymarked-trails-hiking"
+    ]
+  },
+  {
+    "revision": "mapy-com-2026-12-09",
+    "ids": [
+      "mapy-com"
+    ]
+  },
+  {
+    "revision": "base-map-services-2026-12-09",
+    "ids": [
+      "bing-maps",
+      "mapquest",
+      "yandex-maps",
+      "here-wego",
+      "naver-map",
+      "baidu-maps",
+      "kartaview",
+      "cyclosm",
+      "openseamap"
+    ]
+  },
+  {
+    "revision": "draw-on-a-map-2026-12-09",
+    "ids": [
+      "draw-on-a-map"
+    ]
+  },
+  {
+    "revision": "kakao-map-2026-12-09",
+    "ids": [
+      "kakao-map"
+    ]
+  },
+  {
+    "revision": "flowmap-blue-2026-12-09",
+    "ids": [
+      "flowmap-blue"
+    ]
+  },
+  {
+    "revision": "wplace-2026-12-09",
+    "ids": [
+      "wplace"
+    ]
+  },
+  {
+    "revision": "oshimaland-2026-12-09",
+    "ids": [
+      "oshimaland"
+    ]
+  },
+  {
+    "revision": "japan-map-jintori-2026-12-09",
+    "ids": [
+      "japan-map-jintori"
+    ]
+  },
+  {
+    "revision": "metro-madrid-4d-2026-12-09",
+    "ids": [
+      "metro-madrid-4d"
+    ]
+  },
+  {
+    "revision": "flightconnections-2026-12-09",
+    "ids": [
+      "flightconnections"
+    ]
+  },
+  {
+    "revision": "community-geocoder-2026-12-09",
+    "ids": [
+      "community-geocoder"
+    ]
+  },
+  {
+    "revision": "kl-flow-2026-12-09",
+    "ids": [
+      "kl-flow"
+    ]
+  },
+  {
+    "revision": "tasmap-2026-12-09",
+    "ids": [
+      "tasmap"
+    ]
+  },
+  {
+    "revision": "hiroshima-sky-3d-2026-12-09",
+    "ids": [
+      "hiroshima-sky-3d"
+    ]
+  },
+  {
+    "revision": "kakamapa-errenteria-2026-12-09",
+    "ids": [
+      "kakamapa-errenteria"
+    ]
+  },
+  {
+    "revision": "niigata-flow-2026-12-09",
+    "ids": [
+      "niigata-flow"
+    ]
+  },
+  {
+    "revision": "resistencia-corrientes-airport-study-2026-12-09",
+    "ids": [
+      "resistencia-corrientes-airport-study"
+    ]
+  },
+  {
+    "revision": "jp-postal-polygons-2026-12-09",
+    "ids": [
+      "jp-postal-polygons"
+    ]
+  },
+  {
+    "revision": "transit-almanac-2026-12-09",
+    "ids": [
+      "transit-almanac"
+    ]
+  },
+  {
+    "revision": "the-new-science-of-maps-2026-12-08",
+    "ids": [
+      "the-new-science-of-maps"
+    ]
+  },
+  {
+    "revision": "transit-atlas-2026-12-08",
+    "ids": [
+      "transit-atlas"
+    ]
+  },
+  {
+    "revision": "fotoshi-2026-12-08",
+    "ids": [
+      "fotoshi"
+    ]
+  },
+  {
+    "revision": "going-up-city-2026-12-08",
+    "ids": [
+      "going-up-city"
+    ]
+  },
+  {
+    "revision": "bimizer-spain-2026-12-08",
+    "ids": [
+      "bimizer-spain"
+    ]
+  },
+  {
+    "revision": "have-you-been-there-2026-12-08",
+    "ids": [
+      "have-you-been-there"
+    ]
+  },
+  {
+    "revision": "hadramout-early-warning-2026-12-08",
+    "ids": [
+      "hadramout-early-warning"
+    ]
+  },
+  {
+    "revision": "tilaa-2026-12-08",
+    "ids": [
+      "tilaa"
+    ]
+  },
+  {
+    "revision": "flood-forecast-model-multi-2026-12-08",
+    "ids": [
+      "flood-forecast-model-multi"
+    ]
+  },
+  {
+    "revision": "wx-tools-2026-12-08",
+    "ids": [
+      "wx-tools"
+    ]
+  },
+  {
+    "revision": "transit-pulse-2026-12-08",
+    "ids": [
+      "transit-pulse"
+    ]
+  },
+  {
+    "revision": "hush-city-2026-12-08",
+    "ids": [
+      "hush-city"
+    ]
+  },
+  {
+    "revision": "sounds-of-the-forest-2026-12-08",
+    "ids": [
+      "sounds-of-the-forest"
+    ]
+  },
+  {
+    "revision": "openstreetbrowser-2026-12-08",
+    "ids": [
+      "openstreetbrowser"
+    ]
+  },
+  {
+    "revision": "quartermaester-2026-12-08",
+    "ids": [
+      "quartermaester-game-of-thrones"
+    ]
+  },
+  {
+    "revision": "atlas-of-hillforts-2026-12-08",
+    "ids": [
+      "atlas-of-hillforts"
+    ]
+  },
+  {
+    "revision": "axis-maps-typographic-2026-12-08",
+    "ids": [
+      "axis-maps-typographic-maps"
+    ]
+  },
+  {
+    "revision": "worldle-unlimited-2026-12-08",
+    "ids": [
+      "worldle-unlimited"
+    ]
+  },
+  {
+    "revision": "chronotrains-2026-12-08",
+    "ids": [
+      "chronotrains"
+    ]
+  },
+  {
+    "revision": "queering-the-map-2026-12-08",
+    "ids": [
+      "queering-the-map"
+    ]
+  },
+  {
+    "revision": "opengeofiction-2026-12-08",
+    "ids": [
+      "opengeofiction"
+    ]
+  },
+  {
+    "revision": "maptruth-2026-12-08",
+    "ids": [
+      "maptruth"
+    ]
+  },
+  {
+    "revision": "streets-gl-2026-12-08",
+    "ids": [
+      "streets-gl"
+    ]
+  },
+  {
+    "revision": "osm-sound-demo-navara-2026-12-08",
+    "ids": [
+      "osm-sound-demo-navara"
+    ]
+  },
+  {
+    "revision": "radiance-light-trends-2026-12-08",
+    "ids": [
+      "radiance-light-trends"
+    ]
+  },
+  {
+    "revision": "antipodes-japanese-2026-12-08",
+    "ids": [
+      "antipodes-map-ja"
+    ]
+  },
+  {
+    "revision": "native-land-constellation-2026-12-08",
+    "ids": [
+      "native-land-constellation"
+    ]
+  },
+  {
+    "revision": "realearth-2026-12-08",
+    "ids": [
+      "realearth"
+    ]
+  },
+  {
+    "revision": "tellus-2026-12-08",
+    "ids": [
+      "tellus"
+    ]
+  },
+  {
+    "revision": "satellite-imagery-browsers-2026-12-08",
+    "ids": [
+      "jaxa-satnavi-data-guide",
+      "copernicus-data-space-gallery",
+      "planet-insights-browser",
+      "eosda-landviewer",
+      "usgs-earthexplorer"
+    ]
+  },
+  {
+    "revision": "osmfj-tileserver-2026-12-08",
+    "ids": [
+      "osmfj-tileserver"
+    ]
+  },
+  {
+    "revision": "sonicmaps-2026-12-08",
+    "ids": [
+      "sonicmaps"
+    ]
+  },
+  {
+    "revision": "sounddrop-2026-12-08",
+    "ids": [
+      "sounddrop"
+    ]
+  },
+  {
+    "revision": "playgrounds-expo-libraries-osm-heat-2026-12-08",
+    "ids": [
+      "japan-playground-map",
+      "expo2025-maniacs",
+      "library-chronology-japan",
+      "your-osm-heat-map"
+    ]
+  },
+  {
+    "revision": "osm-history-discussions-live-2026-12-08",
+    "ids": [
+      "timemap-travel-japan",
+      "osm-changeset-discussions-japan",
+      "show-me-the-way"
+    ]
+  },
+  {
+    "revision": "overpass-ultra-2026-12-08",
+    "ids": [
+      "overpass-ultra"
+    ]
+  },
+  {
+    "revision": "osm-update-tools-indoor-ski-2026-12-08",
+    "ids": [
+      "osm-whats-new-japan",
+      "osm-inspector",
+      "osm-in-realtime",
+      "openlevelup",
+      "opensnowmap"
+    ]
+  },
+  {
+    "revision": "musical-osm-2026-12-08",
+    "ids": [
+      "musical-osm"
+    ]
+  },
+  {
+    "revision": "recent-osm-edits-story-and-cycling-2026-12-08",
+    "ids": [
+      "latest-osm-edits-per-tile",
+      "mapped-chronicles",
+      "easy-changeset-viewer",
+      "japan-safe-cycling-map"
+    ]
+  },
+  {
+    "revision": "osm-editor-tools-2026-12-08",
+    "ids": [
+      "osm-id-editor",
+      "osm-mapcomplete",
+      "osm-level0",
+      "osm-every-door",
+      "osm-streetcomplete",
+      "osm-vespucci",
+      "osm-go-map",
+      "osm-josm",
+      "osm-simple-3d-editor"
+    ]
+  },
+  {
+    "revision": "github-and-gorillaz-atlases-2026-12-08",
+    "ids": [
+      "map-of-github",
+      "gorillaz-mountain-tour-atlas"
+    ]
+  },
+  {
+    "revision": "map-challenge-wave-and-three-cities-2026-12-08",
+    "ids": [
+      "wind-and-waves-japan",
+      "three-cities-thirty-maps"
+    ]
+  },
+  {
+    "revision": "plateau-storytelling-webgis-2026-12-08",
+    "ids": [
+      "plateau-past-future-for-action"
+    ]
+  },
+  {
+    "revision": "shader-and-map-engine-demos-2026-12-08",
+    "ids": [
+      "tabula-arenae",
+      "map-from-scratch",
+      "mapconductor-react-samples"
+    ]
+  },
+  {
+    "revision": "open-map-engines-2026-12-08",
+    "ids": [
+      "openfreemap",
+      "versatiles",
+      "itowns",
+      "antv-l7"
+    ]
+  },
+  {
+    "revision": "miru-lab-population-map-2050-2026-12-08",
+    "ids": [
+      "miru-lab-population-map-2050"
+    ]
+  },
+  {
+    "revision": "tokyo-danmenzu-2026-12-08",
+    "ids": [
+      "tokyo-danmenzu"
+    ]
+  },
+  {
+    "revision": "geospect-data-portal-2026-12-08",
+    "ids": [
+      "geospect-data-portal"
+    ]
+  },
+  {
+    "revision": "all-rivers-ground-interface-2026-12-08",
+    "ids": [
+      "all-rivers-ground-interface"
+    ]
+  },
+  {
+    "revision": "japan-map-warper-2026-12-08",
+    "ids": [
+      "japan-map-warper"
+    ]
+  },
+  {
+    "revision": "maptonap-site-analysis-2026-12-08",
+    "ids": [
+      "maptonap-site-analysis"
+    ]
+  },
+  {
+    "revision": "mieruka-city-v4-stats-2026-12-08",
+    "ids": [
+      "mieruka-city-v4-stats"
+    ]
+  },
+  {
+    "revision": "nied-disaster-monuments-2026-12-08",
+    "ids": [
+      "nied-disaster-monuments"
+    ]
+  },
+  {
+    "revision": "japan-koaza-map-2026-12-08",
+    "ids": [
+      "japan-koaza-map"
+    ]
+  },
+  {
+    "revision": "chronomap-2025-2026-12-08",
+    "ids": [
+      "chronomap-2025"
+    ]
+  },
+  {
+    "revision": "wattson-webgis-2026-12-08",
+    "ids": [
+      "gsj-geonavi",
+      "reinfolib",
+      "maplat-japan",
+      "google-maps",
+      "yahoo-japan-map",
+      "mapion",
+      "mapfan",
+      "itsmo-navi",
+      "mapple-vector",
+      "apple-maps-web",
+      "google-my-maps",
+      "gsi-globe",
+      "gsi-map-photos",
+      "miyazaki-hinata-gis",
+      "falconeye-webgis",
+      "tenchijin-compass",
+      "japonyol-maps",
+      "numazu-kosen-webmaps",
+      "geoscope-jp",
+      "gsj-seamless-geology",
+      "emaff-farm-map",
+      "naro-soil-inventory",
+      "forest-information-webgis",
+      "kumoy-forest-plan",
+      "biodic-nature-webgis",
+      "nies-gis-plus",
+      "eadas",
+      "ecoris-tiles",
+      "soramame-air",
+      "env-water-quality",
+      "jaxa-himawari",
+      "gpv-weather",
+      "scw-weather",
+      "windfinder",
+      "aplat-climate-webgis",
+      "hazard-map-globe",
+      "jshis-map",
+      "georisk-navi",
+      "national-urban-planning-viewer",
+      "kumoy-urban-planning",
+      "mapple-cadastral-xml",
+      "rmp-cadastral-viewer",
+      "mlit-data-platform",
+      "xroad-data-viewer",
+      "mlit-traffic-census-r3",
+      "ekispert-rail-map",
+      "japonyol-railway-map",
+      "japan-railways-1950",
+      "japan-bus-routes",
+      "bus-service-map",
+      "estat-jstatmap",
+      "mlit-land-info-webmap",
+      "bakumatsu-villages",
+      "nabunken-heritage-map",
+      "bunkacho-cultural-properties",
+      "kaiho-msil",
+      "searoute-japan",
+      "yamatime",
+      "yamap-trajectories",
+      "yamareco-rakuroute",
+      "mountain-compass",
+      "japan-light-pollution-map",
+      "light-pollution-map-info",
+      "light-pollution-map-app",
+      "gsi-control-point-results",
+      "yuruto-onsen",
+      "yadococo",
+      "city-overlay",
+      "machiaruki-mapmaker"
+    ]
+  },
+  {
+    "revision": "8081e93439f2fa8bd273719408d7a65bdb48b92e",
+    "ids": [
+      "allmaps",
+      "ortho-earth",
+      "geolibre-demos",
+      "mapbox-gl-examples",
+      "loaders-gl",
+      "deck-gl-examples",
+      "make-with-maplibre-demos",
+      "leaflet-tutorials",
+      "cesiumjs-sandcastle",
+      "overpass-turbo"
+    ]
+  },
+  {
+    "revision": "2d5e2cefe619e403179b4bf4616d674f143ad4e5",
+    "ids": [
+      "nypl-building-inspector",
+      "mierune-kumoy-30day-2026",
+      "openlayers-examples",
+      "tangram-play"
+    ]
+  },
+  {
+    "revision": "533f086d664c3005b5449ac4a379efa7f8b51cbe",
+    "ids": [
+      "vesselfinder",
+      "flood-map-net",
+      "traveltime-isochrone",
+      "suncalc",
+      "scribble-maps",
+      "world-explorer-3d",
+      "noclip-website",
+      "mapgenie",
+      "playgeography",
+      "geofungames",
+      "chizubouken-lab",
+      "earthcam",
+      "jetpunk-yamanote",
+      "openguessr"
+    ]
+  },
+  {
+    "revision": "0eb6e30fc4f1b04093a5d4b53b40c6883fffbb25",
+    "ids": [
+      "geoguessr",
+      "worldguessr",
+      "globle",
+      "worldle",
+      "timeguessr",
+      "drive-and-listen",
+      "random-street-view",
+      "geofs",
+      "wonders-of-street-view",
+      "miru-lab",
+      "city-guesser",
+      "travle",
+      "back-of-your-hand",
+      "japan-prefecture-puzzle",
+      "ancient-earth-globe",
+      "antipodes-map",
+      "virtual-vacation",
+      "geops-transit",
+      "window-swap"
+    ]
+  },
+  {
+    "revision": "2174fd2e20145778e658fcea40bb502f889d16dc",
+    "ids": [
+      "nextgis-web",
+      "lizmap-web-client",
+      "terra-draw",
+      "arcgis-vector-tile-style-editor",
+      "wemap",
+      "city2graph",
+      "quickmapservices",
+      "arcgis-living-atlas"
+    ]
+  },
+  {
+    "revision": "14d1933d18beebbbb628c929e5a77541d706a480",
+    "ids": [
+      "flypix-ai",
+      "birdi",
+      "webodm",
+      "umap",
+      "maphub",
+      "g-spatial-catalog",
+      "arcgis-storymaps",
+      "mapbox-storytelling",
+      "faro-sphere-xg",
+      "terriajs",
+      "arcgis-map-viewer",
+      "arcgis-scene-viewer",
+      "esri-virtual-map-gallery",
+      "qgis-cloud",
+      "concept3d",
+      "mappedin",
+      "mygeodata-converter",
+      "wktmap",
+      "bbox-finder",
+      "prettymaps",
+      "h3-index"
+    ]
+  },
+  {
+    "revision": "beee03db5e1653efde4b29eff90d9094d4769f8c",
+    "ids": [
+      "maplibre-tile-spec",
+      "maplibre-rs",
+      "stratum-map",
+      "martin-tile-server",
+      "planetiler",
+      "tilemaker",
+      "gisbox",
+      "cesium-3d-tiles-tools",
+      "py3dtiles",
+      "duckdb-web-shell",
+      "mergin-maps"
+    ]
+  },
+  {
+    "revision": "6edbbc7be886f721928a091626cde1848f141dfa",
+    "ids": [
+      "projection-wizard",
+      "d3-projection-transitions",
+      "eduard-relief",
+      "stamen-styles",
+      "maki-icons",
+      "mapray",
+      "cesium-ion",
+      "plateau-sdk-library",
+      "snazzy-maps",
+      "city-roads",
+      "peak-map-anvaka"
+    ]
+  },
+  {
+    "revision": "828aed2731548ec776022505abe14b8c5e3e0303",
+    "ids": [
+      "mapbox-studio",
+      "maputnik",
+      "maptiler-customize",
+      "gsi-vector-style",
+      "geojson-io",
+      "mapshaper",
+      "osm-rapid-editor",
+      "touchterrain",
+      "azgaar-fantasy-map",
+      "inkarnate",
+      "datawrapper-maps",
+      "flourish-maps"
+    ]
+  },
+  {
+    "revision": "f8e9222f41234baf980c376da44e878ae472530b",
+    "ids": [
+      "overture-explorer",
+      "indoorequal",
+      "openhistoricalmap",
+      "chronas",
+      "earth-index",
+      "global-fishing-watch",
+      "earth-engine-timelapse",
+      "copernicus-browser",
+      "global-wind-atlas",
+      "global-solar-atlas",
+      "openrailwaymap",
+      "tokyo-digital-twin-3d",
+      "helsinki-3d",
+      "macrostrat",
+      "all-streets-ben-fry",
+      "liveuamap",
+      "river-runner",
+      "machgl-demos",
+      "protomaps-viewer",
+      "atlas-co",
+      "potree-examples",
+      "reearth-visualizer",
+      "giraffe-design",
+      "scaniverse-capture",
+      "polycam-explore",
+      "opentopography"
+    ]
+  },
+  {
+    "revision": "40cc6e1fdb7460f4a8ff0a1908bb1cbb0db8999e",
+    "ids": [
+      "native-land-digital",
+      "coastal-risk-finder",
+      "half-earth-project",
+      "f4map",
+      "nasa-mars-trek",
+      "nasa-moon-trek",
+      "worldwide-telescope",
+      "shadowmap-org",
+      "cities-and-memory",
+      "google-3d-maps-demos"
+    ]
+  },
+  {
+    "revision": "e4e5d4a5e4d6a8ade32f9a2fe0330ed48968bb52",
+    "ids": [
+      "ab-street",
+      "resas",
+      "the-pudding-human-terrain",
+      "source-cooperative",
+      "mlit-national-human-flow"
+    ]
+  },
+  {
+    "revision": "4266087b8703cfe8bc4bb4e5f7cfc728435eb90b",
+    "ids": [
+      "japan-eq-locator",
+      "peakfinder",
+      "fused-workbench",
+      "carto-builder",
+      "deck-gl-showcase",
+      "stroly"
+    ]
+  },
+  {
+    "revision": "62f2fce854bd3ad74d58aec2a7196645b5a67d7b",
+    "ids": [
+      "plateau-view",
+      "gsi-3d-view",
+      "cesium-stories",
+      "kepler-gl",
+      "felt",
+      "maplibre-examples"
+    ]
+  },
+  {
+    "revision": "1cde0675b915f3d21e357573f55f04b855d82c10",
+    "ids": [
+      "zenkoku-chiban-map"
+    ]
+  },
+  {
+    "revision": "2cf8bb78c97fcf56bc2404db834299a22452560d",
+    "ids": [
+      "airframes-coverage"
+    ]
+  },
+  {
+    "revision": "4b00f1db5199a2a9f5d019a9aaad0a92dce05542",
+    "ids": [
+      "warsaw-vibe-voxel"
+    ]
+  },
+  {
+    "revision": "f412f1650c2fd76196ab8742430c2999b2bb4974",
+    "ids": [
+      "mini-tokyo-3d"
+    ]
+  },
+  {
+    "revision": "2d2f82dbfa70a26dd8a308f2f646210c2e38299f",
+    "ids": [
+      "radio-garden"
+    ]
+  },
+  {
+    "revision": "b071f1caac46a410ea5573ff6aadee16ac169d73",
+    "ids": [
+      "kouteisa-map"
+    ]
+  },
+  {
+    "revision": "a32c21870ddf62c7e57eb86d96ba4767e5d4f168",
+    "ids": [
+      "mini-world"
+    ]
+  },
+  {
+    "revision": "55fb49f8c02ea0b0c3db266c0003bb36ce17606a",
+    "ids": [
+      "welt-karte"
+    ]
+  },
+  {
+    "revision": "d94f84520ea38159347eda0abb20a3ef8c7152d7",
+    "ids": [
+      "osiris-intelligence",
+      "webgl-layer-playground"
+    ]
+  },
+  {
+    "revision": "39a4ce2d2bacec0bf573aac6ff0059c3f2ee3bc4",
+    "ids": [
+      "open-hinata-3"
+    ]
+  },
+  {
+    "revision": "f2ac6976a8f8174e89531e46ca427824d4001075",
+    "ids": [
+      "doko-demo-rokehan"
+    ]
+  },
+  {
+    "revision": "4f3983f3879d943cae005f9eec24b34d0a5d5de1",
+    "ids": [
+      "via-treverorum"
+    ]
+  },
+  {
+    "revision": "801404dcbc08f27fde6528fca4860badc50feb3b",
+    "ids": [
+      "openinframap"
+    ]
+  },
+  {
+    "revision": "6729e2c48db9d3adbb4c26c93b20d02b143effd6",
+    "ids": [
+      "everycitymap"
+    ]
+  },
+  {
+    "revision": "2f2d0df46ec6b005f3d0ba6a5b35a7802053ebb1",
+    "ids": [
+      "gsi",
+      "osm",
+      "qchizu",
+      "opentopo",
+      "konjaku",
+      "rekichizu",
+      "oldmaps",
+      "gsi-old",
+      "ventusky",
+      "rainviewer",
+      "yosooi",
+      "mapillary",
+      "mapcrunch",
+      "google-earth",
+      "nasa-eyes",
+      "stellarium",
+      "truesize",
+      "azmap",
+      "shademap",
+      "myoji"
+    ]
+  },
+  {
+    "revision": "ecd3b6908e1b614bd1e5bb49b01974f09789cd0c",
+    "ids": [
+      "zoom",
+      "windy",
+      "nullschool",
+      "lightning",
+      "jma-rain",
+      "fr24",
+      "marine",
+      "adsb",
+      "opensky",
+      "usgs",
+      "kikikuru",
+      "hazard",
+      "river",
+      "gnw",
+      "firms",
+      "worldview",
+      "cables",
+      "electric",
+      "kaspersky",
+      "space"
+    ]
+  }
+]

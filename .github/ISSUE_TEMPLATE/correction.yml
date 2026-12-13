@@ -1,0 +1,17 @@
+name: 掲載内容の訂正
+description: リンク先や紹介文の誤りを報告する
+title: "【掲載内容の訂正】"
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 対象カードの URL または掲載名
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 訂正したい箇所と根拠
+      description: 現在の記述、正しい内容、確認できる公開資料や公式 URL を記入してください。
+    validations:
+      required: true

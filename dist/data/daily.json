@@ -1,0 +1,35 @@
+{
+  "dates": {},
+  "favorites": [
+    "gsi", "konjaku", "rekichizu", "earthcam", "mini-tokyo-3d",
+    "google-earth", "open-hinata-3", "stellarium", "windy", "osm",
+    "chronotrains", "worldview", "openrailwaymap", "ancient-earth-globe",
+    "drive-and-listen", "shademap", "yamatime", "gsi-globe"
+  ],
+  "seasons": {
+    "spring": [
+      "shiki-map", "the-return-migration-atlas", "tree-diversity-interactive-map",
+      "berliner-baeume", "sounds-of-the-forest", "biodic-nature-webgis",
+      "waymarked-trails-hiking", "yamap-trajectories", "yamatime",
+      "suncalc", "suncarta-day-night-map", "jma-rain", "zoom", "jaxa-himawari"
+    ],
+    "summer": [
+      "wind-and-waves-japan", "kaiho-msil", "windfinder", "lightning",
+      "rainviewer", "windy", "jma-rain", "ventusky", "shadowmap-org",
+      "shademap", "japan-light-pollution-map", "stellarium", "mountain-compass",
+      "peakfinder", "jaxa-himawari", "global-solar-atlas"
+    ],
+    "autumn": [
+      "shiki-map", "sounds-of-the-forest", "tree-diversity-interactive-map",
+      "forest-information-webgis", "kumoy-forest-plan", "terroirium-vineyard-map",
+      "waymarked-trails-hiking", "yamatime", "yamareco-rakuroute", "peakfinder",
+      "mountain-compass", "the-return-migration-atlas", "suncalc", "berliner-baeume"
+    ],
+    "winter": [
+      "opensnowmap", "webigeo-alpinemaps", "fukui-city-public-gis",
+      "stellarium", "worldwide-telescope", "japan-light-pollution-map",
+      "light-pollution-map-app", "suncarta-day-night-map", "suncalc",
+      "windy", "scw-weather", "gpv-weather", "shiki-map", "jaxa-himawari"
+    ]
+  }
+}

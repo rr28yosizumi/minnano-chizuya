@@ -1,0 +1,5 @@
+dist/data/catalog.json text eol=lf
+LICENSE text eol=lf
+dist/LICENSE.txt text eol=lf
+dist/site-list.html text eol=lf
+dist/site-list.json text eol=lf

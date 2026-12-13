@@ -1,0 +1,812 @@
+[
+  {
+    "assetId": "category-0",
+    "filename": "category-0.webp",
+    "purpose": "基本地図のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      1,
+      1
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-1",
+    "filename": "category-1.webp",
+    "purpose": "歴史のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      1,
+      2
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-2",
+    "filename": "category-2.webp",
+    "purpose": "気象のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      1,
+      3
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-3",
+    "filename": "category-3.webp",
+    "purpose": "航空のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      1,
+      4
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-4",
+    "filename": "category-4.webp",
+    "purpose": "災害のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      2,
+      1
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-5",
+    "filename": "category-5.webp",
+    "purpose": "環境のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      2,
+      2
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-6",
+    "filename": "category-6.webp",
+    "purpose": "インフラのカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      2,
+      3
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-7",
+    "filename": "category-7.webp",
+    "purpose": "都市のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      2,
+      4
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-8",
+    "filename": "category-8.webp",
+    "purpose": "宇宙のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      3,
+      1
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-9",
+    "filename": "category-9.webp",
+    "purpose": "地理のカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      3,
+      2
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-10",
+    "filename": "category-10.webp",
+    "purpose": "ツールのカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      3,
+      3
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "category-11",
+    "filename": "category-11.webp",
+    "purpose": "ゲームのカテゴリ棚を識別する装飾用挿絵",
+    "dimensions": [
+      336,
+      336
+    ],
+    "transparent": false,
+    "generationPrompt": "A professional production asset atlas, exactly 4 equal columns × 3 equal rows. Landscape image in 4:3 aspect. EXACTLY TWELVE isolated finely engraved and delicately hand-colored 18th-century cartographer's naturalist-book specimens, each individually centered in its own equal cell with generous blank margin, no border, no grid lines, no letters, no captions, no numbers, no words. Uniform light ivory paper background throughout. Muted sea-teal, verdigris, sepia ink, garnet, antique gold. Large, clear high-contrast illustrated objects. Row 1, exactly left to right: 1) a folded blue-green topographic paper map with mountain terrain contours; 2) a worn antique nautical parchment map with two scroll ends; 3) a dramatic curling turquoise ocean wave and a small thundercloud sky; 4) a vintage propeller airplane in flight. Row 2 left to right: 1) volcano erupting with a curl of red lava; 2) detailed young oak tree with roots; 3) stone arched aqueduct bridge; 4) cluster of European town buildings with church spire and red roofs. Row 3 left to right: 1) ringed Saturn and moon with small stars; 2) rugged alpine mountain range with green foothills; 3) brass compass with dividers; 4) antique chess knight and dice together. Equal visual scale, fully contained in each cell. This is a collection of motifs, not a website, not data, not service screenshots, no mockup and no UI.",
+    "dependencies": [],
+    "sourceCell": [
+      3,
+      4
+    ],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "counter",
+    "filename": "counter.webp",
+    "purpose": "地図屋のカウンターと革装丁本・羅針盤を描く独立した家具素材",
+    "dimensions": [
+      960,
+      310
+    ],
+    "transparent": true,
+    "generationPrompt": "Single isolated transparent wide decorative still life for a Renaissance cartographer's shop interior: narrow low antique walnut wooden counter, on its far right rests a stack of two worn oxblood and green leather books, a coiled parchment tied with a cord and brass pocket compass. Painterly fantasy travel-journal with finely etched ink outlines, hand-colored traditional gouache and sun-warm antique patina. Broad horizontal framing, low camera at table edge, all objects fully visible from left to right, no real writing, no labels, no logos, no text, no UI, no background wall. True transparent background.",
+    "dependencies": [],
+    "format": "WebP",
+    "referenceImage": null,
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "shop-sign",
+    "filename": "shop-sign.webp",
+    "purpose": "HTMLの店名を載せる吊り看板",
+    "dimensions": [
+      880,
+      284
+    ],
+    "format": "WebP",
+    "transparent": true,
+    "referenceImage": "参考画面1〜5の美術要素（木造店内・吊り看板・羊皮紙）",
+    "generationPrompt": "One single ornate historical cartographer's hanging wooden sign cutout, isolated on fully transparent background. Very wide and SHORT landscape silhouette 4:1 width:height as an object, front elevation, painted intricate Japanese fantasy roleplaying game artifact in warm saturated colors. Carved burnished DARK walnut mahogany wooden main panel with antique gold carved baroque filigree trim, high-relief gilded old brass nautical compass fixed at the FAR LEFT, feather quill at the FAR RIGHT, slim ornate traditional flourishes at top edge, two VERY SHORT gilded chain links above. Broad blank dark walnut center area must be CLEAR for separately added HTML shop name. Beneath main plaque a blank, gold parchment ribbon spans center bottom edge, secondary line will be rendered later. Composition symmetrical and not too tall; crisp clean alpha edges, no ground no background no shadowed surroundings. EXACTLY ZERO letters words numbers icons/buttons, no text, no UI. Single plaque.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "parchment",
+    "filename": "parchment.webp",
+    "purpose": "見出し・巻物を彩る羊皮紙",
+    "dimensions": [
+      900,
+      600
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜5の美術要素（木造店内・吊り看板・羊皮紙）",
+    "generationPrompt": "Landscape 3:2 antique cream parchment paper MATERIAL texture filling entire canvas edge to edge for readable cartographic text layout. Delicate richly hand-illustrated Japanese fantasy adventure game artwork, warm luminous vanilla cream center, fine natural subtle mottling and fibers, caramel burnished edges, small faint sepia copperplate cartographer engravings confined to extreme corners: tiny ancient harbor silhouette, distant ships, compass ornament. Clear large 85% central quiet space ideal for high contrast text overlaid later. Flat frontal scan, edge to edge no desk or shadow, no rolled ends, subtle straight deckled border. No letters, no numerals, no drawn text, no paths through the central space, no user interface, no rectangular reserved fields, isolated paper texture only.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "plate-0",
+    "filename": "plate-0.webp",
+    "purpose": "基本地図を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      1,
+      1
+    ]
+  },
+  {
+    "assetId": "plate-1",
+    "filename": "plate-1.webp",
+    "purpose": "歴史・古地図を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      1,
+      2
+    ]
+  },
+  {
+    "assetId": "plate-2",
+    "filename": "plate-2.webp",
+    "purpose": "気象・海洋を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      1,
+      3
+    ]
+  },
+  {
+    "assetId": "plate-3",
+    "filename": "plate-3.webp",
+    "purpose": "航空・船舶を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      2,
+      1
+    ]
+  },
+  {
+    "assetId": "plate-4",
+    "filename": "plate-4.webp",
+    "purpose": "防災・地震を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      2,
+      2
+    ]
+  },
+  {
+    "assetId": "plate-5",
+    "filename": "plate-5.webp",
+    "purpose": "環境・衛星を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      2,
+      3
+    ]
+  },
+  {
+    "assetId": "plate-6",
+    "filename": "plate-6.webp",
+    "purpose": "インフラ・通信を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      3,
+      1
+    ]
+  },
+  {
+    "assetId": "plate-7",
+    "filename": "plate-7.webp",
+    "purpose": "街並み・3Dを表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      3,
+      2
+    ]
+  },
+  {
+    "assetId": "plate-8",
+    "filename": "plate-8.webp",
+    "purpose": "宇宙を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      3,
+      3
+    ]
+  },
+  {
+    "assetId": "plate-9",
+    "filename": "plate-9.webp",
+    "purpose": "地理・シミュレーションを表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      4,
+      1
+    ]
+  },
+  {
+    "assetId": "plate-10",
+    "filename": "plate-10.webp",
+    "purpose": "地図づくり・開発を表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      4,
+      2
+    ]
+  },
+  {
+    "assetId": "plate-11",
+    "filename": "plate-11.webp",
+    "purpose": "地図で遊ぶを表す創作カテゴリ挿絵",
+    "dimensions": [
+      384,
+      184
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "参考画面1〜4のカード画像欄と色彩",
+    "generationPrompt": "Production asset spritesheet, exactly 3 equal columns × 4 equal rows, 12 full-bleed rectangular landscape cartographic illustrations packed edge-to-edge. Wide 3:2 canvas. Every tile wide 2:1. Straight orthogonal grid boundaries, zero gutters, no paper borders, motifs fill all twelve cells up to their edges. Vivid jewel-toned, finely engraved maps and diagram art by a master cartographer, matte ink and hand-tinted etching. Twelve very different images and palette, impeccable map-like complexity attractive at thumbnail scale. TOP ROW left to right: 1 intricate moss green topographic river atlas, azure river loops between closely spaced copper contour lines and mountain contours on ochre paper; 2 sepia antique dual-hemisphere world atlas, oceans tinted teal, richly detailed graphic map; 3 dramatic meteorological blue teal ocean spiral, ribbons of cloud and wind in silver cyan. SECOND ROW: 4 nautical navigation chart with winding ultramarine coastline, islands, gold rhumb lines and red compass, 5 vermilion and ochre volcanic caldera with earthquake ripples and layered warning contours, 6 overhead satellite-style artwork of intricate green delta branching turquoise river channels into deep blue sea. THIRD ROW: 7 infrastructure routes and connected transmission lines as red, cyan and gold networks over dense grey grid of parcels; 8 architectural axonometric aerial city plan, rose-clay blocks, cool courtyards, turquoise waterways; 9 deep midnight blue celestial atlas with golden star constellations, gilt orbital rings and small ivory planets. BOTTOM ROW: 10 mountain ridges, physical relief map with emerald valleys, cream snowy peaks, cyan glacial lakes and fine contour lines; 11 intricate indigo cadastral blueprint, layered topographic survey grid, white engineering outlines, copper triangular measurements; 12 vibrant illustrated treasure-island map, clusters of tropical islets in bright turquoise shallows, ochre parchment beaches and red dashed exploration routes. EXACTLY 3 columns and 4 rows. Full rectangular images, no icons, no mockups, no UI, no text, no letters, no numbers, no controls, no titles, no frame. These are conceptual artworks entirely fictional, not real geographical products.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による生成素材",
+    "license": "本プロジェクト用。個別の再配布ライセンスは未設定。",
+    "status": "ready",
+    "sourceCell": [
+      4,
+      3
+    ]
+  },
+  {
+    "assetId": "lyuka-v2-360",
+    "filename": "lyuka-v2-360.webp",
+    "purpose": "リュカの頬杖原画",
+    "dimensions": [
+      360,
+      480
+    ],
+    "format": "WebP",
+    "transparent": true,
+    "referenceImage": "docs/lyuka-master-v2.png",
+    "generationPrompt": null,
+    "dependencies": [],
+    "attribution": "本プロジェクト用に生成したリュカの原画と差分",
+    "license": "本サイト用の生成素材",
+    "status": "ready"
+  },
+  {
+    "assetId": "lyuka-v2-900",
+    "filename": "lyuka-v2-900.webp",
+    "purpose": "リュカの頬杖原画",
+    "dimensions": [
+      900,
+      1200
+    ],
+    "format": "WebP",
+    "transparent": true,
+    "referenceImage": "docs/lyuka-master-v2.png",
+    "generationPrompt": null,
+    "dependencies": [],
+    "attribution": "本プロジェクト用に生成したリュカの原画と差分",
+    "license": "本サイト用の生成素材",
+    "status": "ready"
+  },
+  {
+    "assetId": "lyuka-v2-parts",
+    "filename": "lyuka-v2-parts.webp",
+    "purpose": "リュカの閉眼・半眼・口・眉・視線の差分",
+    "dimensions": [
+      432,
+      1056
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/lyuka-master-v2.png",
+    "generationPrompt": "Preserve the registered pose and glasses. Closed eyes with open smile, sleepy eyes with worried brows, gaze toward viewer right.",
+    "dependencies": [],
+    "attribution": "本プロジェクト用に生成したリュカの原画と差分",
+    "license": "本サイト用の生成素材",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-navy",
+    "filename": "book-navy.webp",
+    "purpose": "紺の革表紙",
+    "dimensions": [
+      454,
+      548
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/navy.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-wine",
+    "filename": "book-wine.webp",
+    "purpose": "臙脂の革表紙",
+    "dimensions": [
+      464,
+      548
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/wine.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-jade",
+    "filename": "book-jade.webp",
+    "purpose": "深緑の革表紙",
+    "dimensions": [
+      456,
+      548
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/jade.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-paper",
+    "filename": "book-paper.webp",
+    "purpose": "紹介札の羊皮紙",
+    "dimensions": [
+      472,
+      302
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/paper.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-shelf",
+    "filename": "book-shelf.webp",
+    "purpose": "棚板",
+    "dimensions": [
+      1536,
+      62
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/shelf.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-wood",
+    "filename": "book-wood.webp",
+    "purpose": "棚の背板",
+    "dimensions": [
+      1536,
+      40
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/wood.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-mark",
+    "filename": "book-mark.webp",
+    "purpose": "お気に入りしおり",
+    "dimensions": [
+      60,
+      116
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/mark.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-saved",
+    "filename": "book-saved.webp",
+    "purpose": "保存済みしおり",
+    "dimensions": [
+      62,
+      116
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/saved.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-green",
+    "filename": "book-green.webp",
+    "purpose": "緑のしおり",
+    "dimensions": [
+      60,
+      116
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": "docs/cover-preview/art/green.webp",
+    "generationPrompt": "古書と紹介札の試作で使用した生成素材を共用。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "book-spines",
+    "filename": "book-spines.webp",
+    "purpose": "地図一覧の棚の奥に並ぶ革装本",
+    "dimensions": [
+      1440,
+      480
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": null,
+    "generationPrompt": "One continuous row of antique atlas spines, dark walnut, oxblood and green worn leather, gilded compass and floral designs. Straight-on illustrated background without text.",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "bookshop-counter",
+    "filename": "bookshop-counter.webp",
+    "purpose": "トップの古書店とカウンター",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": null,
+    "generationPrompt": "古書が並ぶ木の本棚、右端に真鍮のランタン、手前に木のカウンター。人物や文字なし。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  },
+  {
+    "assetId": "bookshop-counter-small",
+    "filename": "bookshop-counter-small.webp",
+    "purpose": "トップの古書店とカウンター",
+    "dimensions": [
+      840,
+      472
+    ],
+    "format": "WebP",
+    "transparent": false,
+    "referenceImage": null,
+    "generationPrompt": "古書が並ぶ木の本棚、右端に真鍮のランタン、手前に木のカウンター。人物や文字なし。",
+    "dependencies": [],
+    "attribution": "OpenAI ImageGen による本プロジェクト用の生成画像",
+    "license": "本サイト用に生成。第三者素材の利用なし。個別の再配布ライセンスは未設定。",
+    "status": "ready"
+  }
+]

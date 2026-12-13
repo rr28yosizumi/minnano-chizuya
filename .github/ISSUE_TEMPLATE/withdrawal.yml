@@ -1,0 +1,17 @@
+name: 掲載取り下げ
+description: 掲載中のカードの取り下げを依頼する
+title: "【掲載取り下げ】"
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 対象カードの URL または掲載名
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 補足（任意）
+      description: 公開して差し支えない情報だけを記入してください。氏名、メールアドレス、本人確認資料の記入・添付は不要です。
+    validations:
+      required: false

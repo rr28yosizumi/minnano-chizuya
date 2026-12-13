@@ -1,0 +1,116 @@
+html:has(#reader[open]){overflow:hidden}
+#reader{
+  position:fixed;inset:var(--header-height) 0 var(--footer-height);width:100%;height:auto;max-width:none;max-height:none;
+  padding:0;border:0;margin:0;background:none;overflow:hidden;color:#39220e;
+  --page:min(96vw,480px);
+}
+#reader::backdrop{background:transparent}
+.shade{position:absolute;inset:0;background:rgb(17 8 4 / 84%)}
+.stage{
+  position:absolute;top:50%;left:50%;translate:-50% -50%;
+  width:var(--page);height:min(100% - 78px,var(--page) * 1.41);
+  margin-top:22px;transform-origin:0 50%;perspective:calc(var(--page)*7);
+  perspective-origin:left center;
+}
+.hinge,.front,.leaf,.shadow{position:absolute;inset:0}
+.hinge{transform-origin:left;transform-style:preserve-3d;pointer-events:none;z-index:4}
+.sheet{
+  position:absolute;inset:6px 7px 6px 0;pointer-events:none;opacity:0;
+  perspective:calc(var(--page)*7);perspective-origin:left center;
+}
+.strip{
+  position:absolute;inset:0 auto 0 0;transform-origin:left center;
+  background-color:#f8ddb1;background-image:url(assets/book-paper.webp);
+  border-block:1px solid #c6a069;
+}
+.strip:last-child{border-radius:0 7px 7px 0;border-right:1px solid #b18b57}
+.strip i{
+  position:absolute;inset:0;border-radius:inherit;background:#66350e;
+}
+.shadow{z-index:9}
+.front,.verso{backface-visibility:hidden}
+.front{transform:translateZ(1px)}
+.front .volume{position:absolute;top:50%;translate:0 -50%;transform-origin:left center}
+.leaf{
+  background:#f3d29d url(assets/book-paper.webp) center / 115% 118%;
+  border:5px solid #643515;outline:1px solid #ae7a37;outline-offset:-12px;
+  box-shadow:0 8px 0 #b69769,0 12px 0 #49230f,0 18px 32px #13090499;
+  padding:clamp(20px,calc(var(--page) * .09),48px);border-radius:7px 14px 14px 7px;
+  display:flex;flex-direction:column;justify-content:center;gap:14px;
+}
+.verso{display:none;transform:rotateY(180deg);border-radius:14px 3px 3px 14px}
+.copy{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.copy p{margin:10px 0;font-weight:500}
+.book-meta,.caption{color:#774017;font:700 15px/1.6 "Yu Mincho",serif;letter-spacing:.12em}
+.caption{text-align:center}
+#reader h2{font:700 clamp(21px,calc(var(--page)*.075),36px)/1.4 "Yu Mincho",serif;margin:6px 0 16px;padding-bottom:12px;border-bottom:3px double #9d692e;white-space:pre-line;text-wrap:balance}
+.copy b{display:block;color:#774017;font-size:15px}
+.copy .note{font-size:14px;border-left:2px solid #ab773d;padding-left:12px}
+.plate,.crest{background-image:var(--art);background-repeat:no-repeat}
+.plate{width:100%;aspect-ratio:1.81;background-size:130% 275%;background-position:65% 68%;box-shadow:0 0 0 2px #93612f;margin:4px auto 18px}
+.crest{width:25%;aspect-ratio:1.55;margin:0 auto 14px;background-size:398% 726%;background-position:55% 5%;border-radius:50%;box-shadow:0 0 0 3px #b98a43}
+#reader .entry-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-top:1px solid #ab773d;padding-top:12px;font-weight:bold;color:#182640}
+#reader .entry-links a:first-child,.return{background:#17243a;color:#ffe3a4;padding:0 14px;border:3px double #dbb365;border-radius:6px;text-decoration:none;font:700 15px/1.4 "Yu Mincho",serif}
+#reader .entry-links a:first-child::after{display:none}
+.return{position:absolute;top:6px;right:max(12px,calc(50% - var(--page)));min-height:44px}
+.shadow{pointer-events:none;background:linear-gradient(90deg,#321300b5,transparent 91%);opacity:0}
+@media(min-width:720px){
+  #reader{--page:min(46vw,510px,max(340px,62dvh))}
+  .stage{translate:0 -50%}
+  .verso{display:flex;box-shadow:inset -28px 0 26px -22px #512b15aa,0 8px #b69769,0 12px #49230f,0 18px 32px #13090499}
+  .right{border-radius:3px 14px 14px 3px;border-left:1px solid #78522c;background-image:linear-gradient(90deg,#75492670,transparent 9%),url(assets/book-paper.webp);background-size:100%,115% 118%}
+  .copy .plate{display:none}
+}
+@media(max-height:520px){
+  .leaf{padding:18px 24px;gap:6px}
+  .copy p,#reader h2{margin:4px 0;line-height:1.4}
+  #reader h2{font-size:20px;padding-bottom:4px}
+  #reader .entry-links{padding-top:5px}
+  .crest{display:none}
+  .plate{width:min(100%,34dvh * 1.81);margin:4px auto}
+}
+@media(max-width:719px){
+  .return{right:3%}
+  .stage{height:min(100% - 78px,max(600px,var(--page)*1.41))}
+  .leaf{padding:22px 24px;gap:8px}
+  .copy .plate{width:min(90%,31dvh);margin:8px auto 12px}
+  .copy p{margin:6px 0;line-height:1.55}
+  #reader h2{margin:4px 0 10px;padding-bottom:7px;font-size:clamp(20px,6.8vw,28px)}
+}
+@media(max-height:520px){
+  .copy .plate{display:none}
+  .copy p{margin:2px 0;line-height:1.35}
+  .book-meta,.copy b{font-size:14px;line-height:1.45}
+}
+
+#reader .book-meta{display:flex;align-items:center;justify-content:space-between}
+#reader .star{flex:none;width:44px;height:44px}
+#reader .copy{overflow-wrap:anywhere;scrollbar-gutter:stable;padding-right:6px}
+#reader .copy .facts{grid-template-columns:minmax(5em,28%) minmax(0,1fr);column-gap:.65em;font-size:.9rem}
+#reader .facts>*{padding:.4em 0;border-top:1px solid #8b64254d}
+#reader .entry-links{gap:4px 14px;max-height:32%;overflow:auto;flex-shrink:0}
+#reader .entry-links a{display:flex;align-items:center;min-height:44px;text-decoration:underline;font-size:14px}
+#reader .entry-links a:first-child{text-decoration:none}
+#reader .related-books a{display:block;text-decoration:underline;padding:.4em}
+#reader .related-books summary{cursor:pointer;font-weight:bold}
+#reader .plate img,#reader .crest img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+#reader .plate:has(img),#reader .crest:has(img){background:none}
+#reader .book-tile img{max-width:100%;height:auto}
+#reader .book-tile button{font-size:14px}
+#reader .plate,#reader .crest{flex-shrink:0}
+#reader .right{justify-content:flex-start}
+#reader .entry-links{margin-top:auto}
+#reader .leaf{min-height:0}
+#reader .copy{flex:1}
+#reader .return{z-index:12}
+#reader .front .volume{height:auto}
+@media(max-height:520px){#reader .copy h2{font-size:18px} #reader .star{height:32px}}
+#reader .right.multiple{overflow:auto;overscroll-behavior:contain}
+#reader .multiple .copy{flex:none;overflow:visible}
+#reader .multiple .entry-links{max-height:none;overflow:visible}
+#reader .entry-links{column-gap:10px}
+#reader .entry-links a:first-child{padding-inline:8px}
+@media(max-width:360px),(max-height:520px){
+  #reader .entry-links a{font-size:13px}
+  #reader .entry-links a:first-child{padding-inline:4px}
+}

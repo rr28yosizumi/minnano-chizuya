@@ -1,0 +1,34 @@
+name: Catalog CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm run check
+      - run: npm run build
+      - run: npm test
+      - name: 公開一覧とライセンスがコミット済みの内容と一致することを確認
+        run: |
+          git ls-files --error-unmatch dist/site-list.html dist/site-list.json dist/LICENSE.txt
+          git diff --exit-code -- dist/site-list.html dist/site-list.json dist/LICENSE.txt
+      - name: PC・モバイルのブラウザー操作
+        run: npm run test:browser
+        env:
+          CHROME_BIN: /usr/bin/google-chrome
+      - name: 公開用ファイルの構成を検証
+        run: npm run prepare:github

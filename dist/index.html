@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#263e36" />
+    <meta
+      name="description"
+      content="世界を知る、地図に出会う。港町の地図屋で、地形図、古地図、気象、宇宙の地図を探せます。"
+    />
+    <title>みんなの地図屋さん｜Map Atlas</title>
+    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="interior.css" />
+    <link rel="stylesheet" href="books.css" />
+    <link rel="stylesheet" href="reader.css" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="alternate" type="application/json" href="site-list.json" title="登録サイト全件一覧 JSON" />
+    <script>
+      const exportFormat = new URLSearchParams(location.search).get("export");
+      if (exportFormat === "html") location.replace("./site-list.html");
+      if (exportFormat === "json") location.replace("./site-list.json");
+    </script>
+    <script type="module" src="shop.mjs?v=daily-2"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">本文へ移動</a>
+    <header class="mast">
+      <div class="bar">
+        <div class="pennant" aria-hidden="true">
+          <svg viewBox="0 0 60 60">
+            <circle cx="30" cy="30" r="23" />
+            <ellipse cx="30" cy="30" rx="12" ry="23" />
+            <path d="M7 30h46M12 16q18 9 36 0M12 44q18-9 36 0M30 7v46" />
+          </svg>
+        </div>
+        <a href="./" class="brand"
+          ><span>みんなの地図屋さん</span
+          ><small>看板娘が選ぶ地図リンク集</small></a
+        >
+        <nav aria-label="店内案内">
+          <a href="./" data-page="home">ホーム</a
+          ><a href="?page=maps" data-page="maps">地図一覧</a
+          ><a href="?page=consult" data-page="consult">地図の相談</a
+          ><a href="?page=about" data-page="about">サイト紹介</a>
+          <a href="?page=favorites" data-page="favorites">お気に入り</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <p class="loading">地図帳を開いています…</p>
+    </main>
+    <dialog id="reader" aria-labelledby="title">
+      <div class="shade"></div>
+      <div class="stage">
+        <div class="leaf right">
+          <div class="copy">
+            <div class="book-meta"></div>
+            <h2 id="title"></h2>
+            <div class="plate" aria-hidden="true"></div>
+            <div class="entry-body"></div>
+          </div>
+          <div class="entry-links"></div>
+        </div>
+        <div class="sheet" aria-hidden="true"></div>
+        <div class="sheet" aria-hidden="true"></div>
+        <div class="sheet" aria-hidden="true"></div>
+        <div class="hinge">
+          <div class="front" aria-hidden="true" inert></div>
+          <div class="leaf verso" aria-hidden="true">
+            <div class="crest"></div>
+            <div class="plate"></div>
+            <div class="caption"></div>
+          </div>
+        </div>
+        <div class="shadow"></div>
+      </div>
+      <button class="return" autofocus>閉じて本棚に戻る</button>
+    </dialog>
+    <noscript
+      >検索には JavaScript を有効にしてください。<a href="site-list.html"
+        >登録サイト全件一覧</a
+      ></noscript
+    >
+    <footer>
+      <b>✥ みんなの地図屋さん</b>
+      <a href="?page=about">サイトについて</a
+      ><a href="site-list.html">登録サイト<span>全件</span>一覧</a
+      ><label
+        >リュカ<span>の表示</span>
+        <select id="character-mode">
+          <option value="full">標準</option>
+          <option value="small">小さく</option>
+          <option value="hidden">非表示</option>
+        </select></label
+      >
+    </footer>
+    <div id="notice" role="status"></div>
+  </body>
+</html>

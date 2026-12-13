@@ -1,0 +1,17 @@
+name: 新規掲載
+description: 地図や地図サービスを推薦する
+title: "【新規掲載】"
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 対象サイトの公開 URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 地図の名称と推薦理由
+      description: 提供元の案内と、この地図で何ができるかを記入してください。
+    validations:
+      required: true
