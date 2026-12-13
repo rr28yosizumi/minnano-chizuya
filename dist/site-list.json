@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 760,
+  "count": 761,
   "entries": [
     {
       "id": "gsi",
@@ -8667,6 +8667,19 @@
       "description": "1980〜2025年の国勢調査から、市区町村の人口が最多だった年と、その年を100％とした2025年の人口比を地図で比較する。自治体を選ぶと、人口推移や当時の市区町村境界も見られる。",
       "platforms": {
         "web": "https://ano-machi-no-zenseiki.idoajob.chatgpt.site/"
+      }
+    },
+    {
+      "id": "brouter-web",
+      "title": "BRouter-Web",
+      "url": "https://brouter.de/brouter-web/",
+      "hostname": "brouter.de",
+      "category": "インフラ・通信",
+      "region": "世界",
+      "type": "自転車・徒歩向けルート作成",
+      "description": "OpenStreetMapを使い、地図上で経由点を選んで自転車・徒歩などのルートを計算できる。標高や路面を考慮するプロファイルを選び、結果をGPXなどで書き出せる。",
+      "platforms": {
+        "web": "https://brouter.de/brouter-web/"
       }
     }
   ]

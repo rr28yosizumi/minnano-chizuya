@@ -758,5 +758,6 @@
   "ldproxy-ogc-api": "ケルンの地理データで標準APIを試せます。",
   "early-layers": "都市と構造物を重ねる国産Web GISです。",
   "rustgis-opengeos": "Rust製のGISをブラウザーで開けますよ。",
-  "ano-machi-no-zenseiki": "あの街の人口が一番多かった年を探しましょう。"
+  "ano-machi-no-zenseiki": "あの街の人口が一番多かった年を探しましょう。",
+  "brouter-web": "自転車で走る道、地図に描いてみましょう。"
 }

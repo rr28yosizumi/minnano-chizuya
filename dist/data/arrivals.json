@@ -1,5 +1,11 @@
 [
   {
+    "revision": "github-issue-5",
+    "ids": [
+      "brouter-web"
+    ]
+  },
+  {
     "revision": "ano-machi-no-zenseiki-2026-12-13",
     "ids": [
       "ano-machi-no-zenseiki"
