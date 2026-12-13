@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 746,
+  "count": 760,
   "entries": [
     {
       "id": "gsi",
@@ -8497,6 +8497,176 @@
       "description": "Mapboxの地理空間分析AI「Strata」の公開デモ。米カリフォルニア州を例に、EV登録台数、急速充電器、幹線道路、自動車での到達時間を重ね、充電しにくい地域と新設候補を比較する。",
       "platforms": {
         "web": "https://www.mapbox.com/strata/ev-charging"
+      }
+    },
+    {
+      "id": "cesium-rust-sandcastle",
+      "title": "Cesium-Rust｜Rust・WebGPUの3D地球儀デモ",
+      "url": "https://jinjun1994.github.io/cesium-rust/bindings/web/sandcastle.html",
+      "hostname": "jinjun1994.github.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "3D地図エンジン・WebGPUデモ",
+      "description": "CesiumJSを参考にした独立のRust製3D地球儀エンジン。地形や3D TilesなどのSandcastle 309例を試すデモと、CesiumJSとの描画差分を並べた比較ページがある。",
+      "platforms": {
+        "web": "https://jinjun1994.github.io/cesium-rust/bindings/web/sandcastle.html"
+      }
+    },
+    {
+      "id": "dggal-browser",
+      "title": "DGGAL｜複数の全球グリッドを扱うライブラリ",
+      "url": "https://dggal.org/web/",
+      "hostname": "dggal.org",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "空間インデックスライブラリ・Webデモ",
+      "description": "Ecereのライブラリ。HEALPixやISEAなど複数の離散全球グリッドを共通の操作で扱える。WebAssemblyのデモでグリッド方式とセルIDを指定して情報を照会できる。",
+      "platforms": {
+        "web": "https://dggal.org/web/"
+      }
+    },
+    {
+      "id": "chiitiler",
+      "title": "chiitiler｜MapLibreスタイルから画像タイルを生成",
+      "url": "https://spatialty-io.github.io/chiitiler-demo/",
+      "hostname": "spatialty-io.github.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "ラスタタイルサーバー・Webデモ",
+      "description": "MapLibreのスタイルをもとに、ラスタタイルや地図画像を配信する小型サーバー。デモに加え、作者の資料にPLATEAU VIEWでの採用例がある。",
+      "platforms": {
+        "web": "https://spatialty-io.github.io/chiitiler-demo/"
+      }
+    },
+    {
+      "id": "titiler-cog-demo",
+      "title": "TiTiler｜COGから動的に画像タイルを配信",
+      "url": "https://developmentseed.org/deck.gl-raster/examples/titiler-cog/",
+      "hostname": "developmentseed.org",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "動的タイルサーバー・Webデモ",
+      "description": "Development SeedのFastAPIベースの配信基盤。サンプルではCOGから作るラスタタイルをdeck.glで地図に表示する。STACやZarr向けの構成もある。",
+      "platforms": {
+        "web": "https://developmentseed.org/deck.gl-raster/examples/titiler-cog/"
+      }
+    },
+    {
+      "id": "bbox-server",
+      "title": "BBOX Server｜OGC APIで地理データを配信",
+      "url": "https://www.bbox.earth/",
+      "hostname": "www.bbox.earth",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地理データ配信サーバー",
+      "description": "Rust製のモジュール型サーバー。地物・地図・タイル・処理のAPIを提供できる。Data for Canadaに公開サーバーの運用例がある。"
+    },
+    {
+      "id": "grid4earth-gridlook",
+      "title": "GRID4EARTH｜GridLookで地球観測データを見る",
+      "url": "https://grid4earth.eu/gridlook-preview/",
+      "hostname": "grid4earth.eu",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地球観測データ基盤・3Dビューワー",
+      "description": "GRID4EARTHは衛星観測や気候データをWGS84楕円体上の等面積HEALPixグリッドとZarrに揃える研究プロジェクト。対応ビューアのGridLookで公開サンプルを3D地球儀上で閲覧できる。",
+      "platforms": {
+        "web": "https://grid4earth.eu/gridlook-preview/"
+      }
+    },
+    {
+      "id": "truflake-revelstoke",
+      "title": "Truflake｜レベルストークの雪とスキー場の地形",
+      "url": "https://truflake.com/",
+      "hostname": "truflake.com",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "スキー場の降雪ダッシュボード・地形地図",
+      "description": "カナダ・ブリティッシュコロンビア州のレベルストーク・マウンテン・リゾートが対象。降雪・積雪の推移と予報の変化を見比べ、マッケンジー山の地形地図でコースの営業・圧雪状況や30度以上の斜面を切り替えられる。",
+      "platforms": {
+        "web": "https://truflake.com/"
+      }
+    },
+    {
+      "id": "manby-vector-tiles",
+      "title": "manby｜GeoParquetからベクタータイルを生成",
+      "url": "https://birkskyum.github.io/manby/",
+      "hostname": "birkskyum.github.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "タイル生成CLI・ライブラリ",
+      "description": "Rust製のタイル生成ツール。tippecanoe互換のオプションを備え、GeoParquetなどからベクタータイルを作り、PMTilesやMBTilesへ出力できる。MVTのほかMapLibre Tiles（MLT）にも対応。"
+    },
+    {
+      "id": "tegola-vector-tiles",
+      "title": "Tegola｜Go製ベクタータイル配信サーバー",
+      "url": "https://tegola.io/demo/",
+      "hostname": "tegola.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "タイル配信サーバー・公式デモ",
+      "description": "Go製のオープンソースサーバー。PostGISやGeoPackageなどをデータソースに、地図表示用のベクタータイルを配信する。公式サイトにMapLibreやOpenLayersへの組み込み例がある。",
+      "platforms": {
+        "web": "https://tegola.io/demo/"
+      }
+    },
+    {
+      "id": "tipg-ogc-api",
+      "title": "TiPg｜PostGISをOGC APIで公開",
+      "url": "https://developmentseed.org/tipg/",
+      "hostname": "developmentseed.org",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地理空間APIサーバー",
+      "description": "Development Seedが開発するPython製の配信サーバー。PostGISの地物をOGC API – Featuresで検索・取得し、OGC API – Tilesでベクタータイルとして配信できる。"
+    },
+    {
+      "id": "ldproxy-ogc-api",
+      "title": "ldproxy｜OGC APIの実データ配信デモ",
+      "url": "https://demo.ldproxy.net/",
+      "hostname": "demo.ldproxy.net",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地理空間APIサーバー・公式デモ",
+      "description": "interactive instrumentsが開発する地理空間データ配信ソフトウェア。公式デモではケルンの建物、英国のベースマップ、歴史的な国境など、データごとの地物・タイルAPIを参照できる。"
+    },
+    {
+      "id": "early-layers",
+      "title": "Early Layers｜平面直角座標系で描ける2D・3D Web GIS",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000075708.html",
+      "hostname": "prtimes.jp",
+      "category": "地図づくり・開発",
+      "region": "日本",
+      "type": "商用Web GISライブラリ",
+      "description": "アーリーリフレクションの商用WebGL2ライブラリ。平面直角座標系などで地理院地図・地形・PLATEAU・IFCから変換した構造物モデルを重ねられる。"
+    },
+    {
+      "id": "rustgis-opengeos",
+      "title": "RustGIS｜Web・PC・スマホで使うOSS GIS",
+      "url": "https://web.rustgis.app/",
+      "hostname": "web.rustgis.app",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "Webアプリ・PCアプリ・スマホアプリ",
+      "description": "opengeosによるRust製のオープンソースGIS。地理データの閲覧・編集・解析に使え、WebAssembly版のほかWindows・macOS・Linux版と現地調査向けのiOS・Android版がある。",
+      "platforms": {
+        "web": "https://web.rustgis.app/",
+        "desktop": "https://rustgis.app/installation/#download",
+        "ios": "https://apps.apple.com/jp/app/rustgis/id6834987896",
+        "android": "https://play.google.com/store/apps/details?id=org.rustgis.mobile"
+      }
+    },
+    {
+      "id": "ano-machi-no-zenseiki",
+      "title": "あの街の全盛期｜市区町村の人口ピークを探す",
+      "url": "https://ano-machi-no-zenseiki.idoajob.chatgpt.site/",
+      "hostname": "ano-machi-no-zenseiki.idoajob.chatgpt.site",
+      "category": "地理・シミュレーション",
+      "region": "日本",
+      "type": "人口統計・市区町村比較",
+      "description": "1980〜2025年の国勢調査から、市区町村の人口が最多だった年と、その年を100％とした2025年の人口比を地図で比較する。自治体を選ぶと、人口推移や当時の市区町村境界も見られる。",
+      "platforms": {
+        "web": "https://ano-machi-no-zenseiki.idoajob.chatgpt.site/"
       }
     }
   ]

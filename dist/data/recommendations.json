@@ -744,5 +744,19 @@
   "mapping-incunabula-greek-libraries": "ギリシャの図書館に眠る初期印刷本を一緒に見てみましょう。",
   "kcl-booktracker": "一冊の古書がたどった旅を追いませんか？",
   "eq-live-3d-earthquake-viewer": "地震の起きた深さを断面で見てみましょう。",
-  "mapbox-strata-ev-charging": "急速充電器を増やすなら、どこでしょう？"
+  "mapbox-strata-ev-charging": "急速充電器を増やすなら、どこでしょう？",
+  "cesium-rust-sandcastle": "Rustの3D地球儀でデモを見比べましょう。",
+  "dggal-browser": "地球を区切る格子の形を見比べましょう。",
+  "chiitiler": "地図のスタイルが画像タイルに変わります。",
+  "titiler-cog-demo": "空からの画像をタイルで見てみましょう。",
+  "bbox-server": "地理データをまとめて配信する仕組みです。",
+  "grid4earth-gridlook": "地球観測データを共通の格子で眺めましょう。",
+  "truflake-revelstoke": "雪の予報がどう変わったか見てみましょう。",
+  "manby-vector-tiles": "地図の材料をベクタータイルにまとめます。",
+  "tegola-vector-tiles": "データベースから地図タイルを配信します。",
+  "tipg-ogc-api": "地理データを標準APIで公開する道具です。",
+  "ldproxy-ogc-api": "ケルンの地理データで標準APIを試せます。",
+  "early-layers": "都市と構造物を重ねる国産Web GISです。",
+  "rustgis-opengeos": "Rust製のGISをブラウザーで開けますよ。",
+  "ano-machi-no-zenseiki": "あの街の人口が一番多かった年を探しましょう。"
 }
