@@ -1,5 +1,18 @@
 [
   {
+    "revision": "github-issue-20-municipal-gis",
+    "ids": [
+      "taketoyo-town-public-gis",
+      "kasama-city-public-gis",
+      "mobara-city-wagamachi",
+      "fuji-city-town-map",
+      "makurazaki-city-info-map",
+      "okinawa-city-map",
+      "toyota-city-i-map",
+      "oita-city-map"
+    ]
+  },
+  {
     "revision": "github-issue-17-gdacs-heavens-above",
     "ids": [
       "gdacs-mhews",
