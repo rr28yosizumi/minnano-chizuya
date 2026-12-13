@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 762,
+  "count": 766,
   "entries": [
     {
       "id": "gsi",
@@ -8691,6 +8691,52 @@
       "region": "世界",
       "type": "地理空間APIサーバー",
       "description": "地理空間データや処理をOGC APIに沿って公開するPython製サーバー。FeaturesやTiles、ProcessesなどのAPIを提供できる。"
+    },
+    {
+      "id": "turf-js",
+      "title": "Turf.js",
+      "url": "https://turfjs.org/",
+      "hostname": "turfjs.org",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "GeoJSON空間解析ライブラリ",
+      "description": "GeoJSONのバッファ、交差、距離などをブラウザやNode.jsで計算できる。必要な処理をモジュール単位で組み込める。"
+    },
+    {
+      "id": "tileserver-gl",
+      "title": "TileServer GL",
+      "url": "https://github.com/maptiler/tileserver-gl",
+      "hostname": "github.com",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地図タイル配信・サーバー",
+      "description": "MBTilesやPMTilesなどのタイルを配信するMapTilerのオープンソースツール。通常版はベクターからラスタタイルをサーバー側で描画し、WMTSにも対応する。"
+    },
+    {
+      "id": "aqicn-world-aqi",
+      "title": "World Air Quality Index｜世界の大気質マップ",
+      "url": "https://aqicn.org/map/world/",
+      "hostname": "aqicn.org",
+      "category": "環境・衛星",
+      "region": "世界",
+      "type": "観測局の大気質指数",
+      "description": "World Air Quality Indexプロジェクトが各地域の観測局の大気質指数を色分けした世界地図。拡大して地点ごとの値を探せる。",
+      "platforms": {
+        "web": "https://aqicn.org/map/world/"
+      }
+    },
+    {
+      "id": "seterra-geography-quiz",
+      "title": "Seterra｜地図で学ぶ地理クイズ",
+      "url": "https://www.seterra.com/",
+      "hostname": "www.seterra.com",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "地理クイズ・学習",
+      "description": "GeoGuessrが提供する地理クイズ。国や首都、州、山脈などの位置を地図上で答える。国旗など地図以外の問題もある。",
+      "platforms": {
+        "web": "https://www.seterra.com/"
+      }
     }
   ]
 }

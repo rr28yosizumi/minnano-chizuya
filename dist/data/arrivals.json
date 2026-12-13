@@ -1,5 +1,14 @@
 [
   {
+    "revision": "github-issue-17-verified",
+    "ids": [
+      "turf-js",
+      "tileserver-gl",
+      "aqicn-world-aqi",
+      "seterra-geography-quiz"
+    ]
+  },
+  {
     "revision": "github-issue-3",
     "ids": [
       "pygeoapi"

@@ -760,5 +760,9 @@
   "rustgis-opengeos": "Rust製のGISをブラウザーで開けますよ。",
   "ano-machi-no-zenseiki": "あの街の人口が一番多かった年を探しましょう。",
   "brouter-web": "自転車で走る道、地図に描いてみましょう。",
-  "pygeoapi": "地理データを標準APIで公開できます。"
+  "pygeoapi": "地理データを標準APIで公開できます。",
+  "turf-js": "GeoJSONの空間計算を試してみて。",
+  "tileserver-gl": "タイルを自分のサーバーから配信できます。",
+  "aqicn-world-aqi": "観測局の色から空気の状態を見てみましょう。",
+  "seterra-geography-quiz": "地図をクリックして地理クイズに挑戦！"
 }
