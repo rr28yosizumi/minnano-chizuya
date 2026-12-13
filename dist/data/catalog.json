@@ -9132,6 +9132,18 @@
       "https://brouter.de/brouter-web/",
       "https://github.com/nrenner/brouter-web",
       "BRouter OpenStreetMap 自転車 徒歩 ルート検索 経由点 標高 GPX"
+    ],
+    [
+      "pygeoapi",
+      "pygeoapi",
+      "地図づくり・開発",
+      "世界",
+      "地理空間APIサーバー",
+      "地理空間データや処理をOGC APIに沿って公開するPython製サーバー。FeaturesやTiles、ProcessesなどのAPIを提供できる。",
+      "完成済みの地図ではなく、自分のデータを公開するためのソフトウェア。利用できるAPIは構成によって異なる。",
+      "https://pygeoapi.io/",
+      "https://demo.pygeoapi.io/",
+      "Python OGC API Features Tiles Processes GeoJSON OpenAPI OSS"
     ]
   ],
   "platforms": {
