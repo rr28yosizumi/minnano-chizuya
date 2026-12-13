@@ -9216,6 +9216,102 @@
       "https://www.heavens-above.com/skychart2.aspx?lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT",
       "https://www.heavens-above.com/",
       "Heavens-Above 星図 星空 星座 観測 人工衛星 ISS"
+    ],
+    [
+      "taketoyo-town-public-gis",
+      "たけとよマップ",
+      "基本地図",
+      "日本",
+      "愛知県武豊町・自治体公式の公開型GIS",
+      "愛知県武豊町が公開する地図。防災情報、避難施設、コミュニティバス「ゆめころん」、公共施設や都市計画をテーマ別に探せる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/taketoyotown/Portal",
+      "https://www.town.taketoyo.lg.jp/kurashi/1001509/1004922/1004747.html",
+      "武豊町 防災 コミュニティバス ゆめころん WAGMAP 自治体公開GIS"
+    ],
+    [
+      "kasama-city-public-gis",
+      "笠間市地理情報システム",
+      "基本地図",
+      "日本",
+      "茨城県笠間市・自治体公式の公開型GIS",
+      "茨城県笠間市が公開する地図。戦後と平成初期の駅周辺の航空写真、都市計画用途地域、道路台帳や学校区などを閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/kasamacity/Portal",
+      "https://www.city.kasama.lg.jp/page/page013312.html",
+      "笠間市 航空写真 都市計画 道路台帳 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "mobara-city-wagamachi",
+      "茂原市わが街ガイド",
+      "基本地図",
+      "日本",
+      "千葉県茂原市・自治体公式の公開型GIS",
+      "千葉県茂原市が公開する地図。過去の水害履歴、公共施設、バス路線や都市計画などをテーマ別に閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。 水害履歴は過去の記録で、現在の浸水状況ではありません。",
+      "https://www2.wagmap.jp/mobara/Portal",
+      "https://www.city.mobara.chiba.jp/0000004177.html",
+      "茂原市 水害履歴 洪水 バス WAGMAP 自治体公開GIS"
+    ],
+    [
+      "fuji-city-town-map",
+      "ふじタウンマップ",
+      "基本地図",
+      "日本",
+      "静岡県富士市・自治体公式の公開型GIS",
+      "静岡県富士市が公開する地図。公共施設や公園、建築基準法の指定道路、河川網などをテーマ別に確認できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/fujicity/Portal",
+      "https://www2.wagmap.jp/fujicity/Portal",
+      "富士市 指定道路 河川網 公共施設 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "makurazaki-city-info-map",
+      "まくらざき情報マップ",
+      "基本地図",
+      "日本",
+      "鹿児島県枕崎市・自治体公式の公開型GIS",
+      "鹿児島県枕崎市が公開する地図。都市計画や盛土規制区域、道路、ハザードマップ、上下水道などを閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/makurazaki/Portal",
+      "https://www2.wagmap.jp/makurazaki/Portal",
+      "枕崎市 都市計画 盛土規制 道路 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "okinawa-city-map",
+      "沖縄市シティマップ",
+      "基本地図",
+      "日本",
+      "沖縄県沖縄市・自治体公式の公開型GIS",
+      "沖縄県沖縄市が公開する地図。用途地域などの都市計画図、建築基準法の道路種別、教育・福祉施設、防災情報を閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/okinawacity/Portal",
+      "https://www.city.okinawa.okinawa.jp/k035-001/contents/p00010.html",
+      "沖縄市 都市計画 用途地域 指定道路 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "toyota-city-i-map",
+      "とよたiマップ",
+      "基本地図",
+      "日本",
+      "愛知県豊田市・自治体公式の公開型GIS",
+      "愛知県豊田市が公開する地図。公共施設や都市計画、基準点、市道の認定路線と道路幅員をテーマごとに確認できる。下水道情報は別サイトで公開されている。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/toyotacity/Portal",
+      "https://www2.wagmap.jp/toyotacity/Portal",
+      "豊田市 道路台帳 道路幅員 基準点 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "oita-city-map",
+      "おおいたマップ",
+      "基本地図",
+      "日本",
+      "大分県大分市・自治体公式の公開型GIS",
+      "大分県大分市が公開する地図。公共施設、市道、河川網図のほか、騒音・振動の指定地域や道路工事の情報を閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "地図の表示には利用規約への同意が必要です。掲載情報は参考資料であり、手続きや災害時は自治体の公式案内も確認してください。",
+      "https://www2.wagmap.jp/oitacity/Portal",
+      "https://www.city.oita.oita.jp/o162/machizukuri/kotsu/1279584155659.html",
+      "大分市 市道 河川網図 騒音 振動 WAGMAP 自治体公開GIS"
     ]
   ],
   "platforms": {
@@ -10293,6 +10389,30 @@
     },
     "seterra-geography-quiz": {
       "web": "https://www.seterra.com/"
+    },
+    "taketoyo-town-public-gis": {
+      "web": "https://www2.wagmap.jp/taketoyotown/Portal"
+    },
+    "kasama-city-public-gis": {
+      "web": "https://www2.wagmap.jp/kasamacity/Portal"
+    },
+    "mobara-city-wagamachi": {
+      "web": "https://www2.wagmap.jp/mobara/Portal"
+    },
+    "fuji-city-town-map": {
+      "web": "https://www2.wagmap.jp/fujicity/Portal"
+    },
+    "makurazaki-city-info-map": {
+      "web": "https://www2.wagmap.jp/makurazaki/Portal"
+    },
+    "okinawa-city-map": {
+      "web": "https://www2.wagmap.jp/okinawacity/Portal"
+    },
+    "toyota-city-i-map": {
+      "web": "https://www2.wagmap.jp/toyotacity/Portal"
+    },
+    "oita-city-map": {
+      "web": "https://www2.wagmap.jp/oitacity/Portal"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 768,
+  "count": 776,
   "entries": [
     {
       "id": "gsi",
@@ -8757,6 +8757,110 @@
       "region": "世界",
       "type": "観測地点・時刻を変えられる星図",
       "description": "観測地点と時刻を指定し、見える星や星座の方角を星図で確認する。提供元のトップページにはISSなどの衛星通過予報もある。"
+    },
+    {
+      "id": "taketoyo-town-public-gis",
+      "title": "たけとよマップ",
+      "url": "https://www2.wagmap.jp/taketoyotown/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "愛知県武豊町・自治体公式の公開型GIS",
+      "description": "愛知県武豊町が公開する地図。防災情報、避難施設、コミュニティバス「ゆめころん」、公共施設や都市計画をテーマ別に探せる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/taketoyotown/Portal"
+      }
+    },
+    {
+      "id": "kasama-city-public-gis",
+      "title": "笠間市地理情報システム",
+      "url": "https://www2.wagmap.jp/kasamacity/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "茨城県笠間市・自治体公式の公開型GIS",
+      "description": "茨城県笠間市が公開する地図。戦後と平成初期の駅周辺の航空写真、都市計画用途地域、道路台帳や学校区などを閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/kasamacity/Portal"
+      }
+    },
+    {
+      "id": "mobara-city-wagamachi",
+      "title": "茂原市わが街ガイド",
+      "url": "https://www2.wagmap.jp/mobara/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "千葉県茂原市・自治体公式の公開型GIS",
+      "description": "千葉県茂原市が公開する地図。過去の水害履歴、公共施設、バス路線や都市計画などをテーマ別に閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/mobara/Portal"
+      }
+    },
+    {
+      "id": "fuji-city-town-map",
+      "title": "ふじタウンマップ",
+      "url": "https://www2.wagmap.jp/fujicity/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "静岡県富士市・自治体公式の公開型GIS",
+      "description": "静岡県富士市が公開する地図。公共施設や公園、建築基準法の指定道路、河川網などをテーマ別に確認できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/fujicity/Portal"
+      }
+    },
+    {
+      "id": "makurazaki-city-info-map",
+      "title": "まくらざき情報マップ",
+      "url": "https://www2.wagmap.jp/makurazaki/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "鹿児島県枕崎市・自治体公式の公開型GIS",
+      "description": "鹿児島県枕崎市が公開する地図。都市計画や盛土規制区域、道路、ハザードマップ、上下水道などを閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/makurazaki/Portal"
+      }
+    },
+    {
+      "id": "okinawa-city-map",
+      "title": "沖縄市シティマップ",
+      "url": "https://www2.wagmap.jp/okinawacity/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "沖縄県沖縄市・自治体公式の公開型GIS",
+      "description": "沖縄県沖縄市が公開する地図。用途地域などの都市計画図、建築基準法の道路種別、教育・福祉施設、防災情報を閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/okinawacity/Portal"
+      }
+    },
+    {
+      "id": "toyota-city-i-map",
+      "title": "とよたiマップ",
+      "url": "https://www2.wagmap.jp/toyotacity/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "愛知県豊田市・自治体公式の公開型GIS",
+      "description": "愛知県豊田市が公開する地図。公共施設や都市計画、基準点、市道の認定路線と道路幅員をテーマごとに確認できる。下水道情報は別サイトで公開されている。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/toyotacity/Portal"
+      }
+    },
+    {
+      "id": "oita-city-map",
+      "title": "おおいたマップ",
+      "url": "https://www2.wagmap.jp/oitacity/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "大分県大分市・自治体公式の公開型GIS",
+      "description": "大分県大分市が公開する地図。公共施設、市道、河川網図のほか、騒音・振動の指定地域や道路工事の情報を閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/oitacity/Portal"
+      }
     }
   ]
 }
