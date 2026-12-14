@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 776,
+  "count": 787,
   "entries": [
     {
       "id": "gsi",
@@ -8860,6 +8860,149 @@
       "description": "大分県大分市が公開する地図。公共施設、市道、河川網図のほか、騒音・振動の指定地域や道路工事の情報を閲覧できる。 公開基盤：WAGMAP（パスコの地図公開基盤）。",
       "platforms": {
         "web": "https://www2.wagmap.jp/oitacity/Portal"
+      }
+    },
+    {
+      "id": "namerikawa-digital-map",
+      "title": "なめりかわデジタルマップ",
+      "url": "https://www2.wagmap.jp/namerikawacity/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "富山県滑川市・自治体公式の公開型GIS",
+      "description": "富山県滑川市が公開する地図。地震・津波・土砂災害・洪水・内水の防災地図と、道路台帳や下水道台帳を閲覧できる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/namerikawacity/Portal"
+      }
+    },
+    {
+      "id": "kakegawa-e-map",
+      "title": "ｅ－地図かけがわ",
+      "url": "https://www2.wagmap.jp/kakegawa/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "静岡県掛川市・自治体公式の公開型GIS",
+      "description": "静岡県掛川市が公開する地図。防災、施設、都市計画、道路、上下水道の地図をテーマ別に選べる。防災地図では災害の種類ごとに指定緊急避難場所を探せる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/kakegawa/Portal"
+      }
+    },
+    {
+      "id": "kakogawa-kakonavi",
+      "title": "かこナビ",
+      "url": "https://www2.wagmap.jp/kakogawa/",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "兵庫県加古川市・自治体公式の公開型GIS",
+      "description": "兵庫県加古川市が公開する地図。公共施設や防災地図に加え、市道の認定路線網・現況平面図と、建築基準法上の指定道路図を閲覧できる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/kakogawa/"
+      }
+    },
+    {
+      "id": "tsuruga-city-map",
+      "title": "つるがマップ",
+      "url": "https://www2.wagmap.jp/tsuruga/",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "福井県敦賀市・自治体公式の公開型GIS",
+      "description": "福井県敦賀市が公開する地図。公共施設や福祉施設の場所、防災・有害鳥獣出没情報、都市計画や下水道配管参考図をテーマ別に閲覧できる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "platforms": {
+        "web": "https://www2.wagmap.jp/tsuruga/"
+      }
+    },
+    {
+      "id": "kurume-city-map",
+      "title": "くるめMAP",
+      "url": "https://city.kurume.geocloud.jp/",
+      "hostname": "city.kurume.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "福岡県久留米市・自治体公式の公開型GIS",
+      "description": "福岡県久留米市が公開する地図。小中学校の通学区域、市道路線網や道路台帳、都市計画のほか、洪水・内水・高潮などの防災地図も閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://city.kurume.geocloud.jp/"
+      }
+    },
+    {
+      "id": "kofu-city-map",
+      "title": "こうふMAP",
+      "url": "https://kofu.geocloud.jp/",
+      "hostname": "kofu.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "山梨県甲府市・自治体公式の公開型GIS",
+      "description": "山梨県甲府市が公開する地図。地番参考図と年度別の固定資産税路線価、道路台帳平面図、埋蔵文化財などをテーマ別に閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://kofu.geocloud.jp/"
+      }
+    },
+    {
+      "id": "shizuoka-city-shizumap",
+      "title": "しずマップ",
+      "url": "https://city.shizuoka.geocloud.jp/",
+      "hostname": "city.shizuoka.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "静岡県静岡市・自治体公式の公開型GIS",
+      "description": "静岡県静岡市が公開する地図。洪水・内水・高潮、津波、富士山火山の防災地図に加え、道路台帳、指定道路、都市計画などを閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://city.shizuoka.geocloud.jp/"
+      }
+    },
+    {
+      "id": "koto-kotomap",
+      "title": "ことまっぷ",
+      "url": "https://koto.geocloud.jp/",
+      "hostname": "koto.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都江東区・自治体公式の公開型GIS",
+      "description": "東京都江東区が公開する地図。公共施設、防災、指定道路、都市計画のほか、区立小中学校などの通学区域や河川公園を探せる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://koto.geocloud.jp/"
+      }
+    },
+    {
+      "id": "nara-city-public-gis",
+      "title": "奈良市地図情報公開サイト",
+      "url": "https://naracity.geocloud.jp/",
+      "hostname": "naracity.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "奈良県奈良市・自治体公式の公開型GIS",
+      "description": "奈良県奈良市が公開する地図。都市計画、道路台帳、世界遺産・文化財などを閲覧できる。道路と公園施設の損傷に関する通報地図もある。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://naracity.geocloud.jp/"
+      }
+    },
+    {
+      "id": "kasukabe-oranavi",
+      "title": "かすかべオラナビ",
+      "url": "https://kasukabe.geocloud.jp/",
+      "hostname": "kasukabe.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "埼玉県春日部市・自治体公式の公開型GIS",
+      "description": "埼玉県春日部市が公開する地図。生き物調査と道路不具合通報の地図を公開。身近な公園・公共施設、都市計画図や洪水ハザードマップも閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://kasukabe.geocloud.jp/"
+      }
+    },
+    {
+      "id": "suginami-suginavi",
+      "title": "すぎナビ",
+      "url": "https://suginami.geocloud.jp/",
+      "hostname": "suginami.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都杉並区・自治体公式の公開型GIS",
+      "description": "東京都杉並区が公開する地図。区の公共施設や通学区域に加え、旧町村マップ、指定・登録文化財、道路台帳平面図をテーマ別に閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://suginami.geocloud.jp/"
       }
     }
   ]

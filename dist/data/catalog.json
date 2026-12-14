@@ -9312,6 +9312,138 @@
       "https://www2.wagmap.jp/oitacity/Portal",
       "https://www.city.oita.oita.jp/o162/machizukuri/kotsu/1279584155659.html",
       "大分市 市道 河川網図 騒音 振動 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "namerikawa-digital-map",
+      "なめりかわデジタルマップ",
+      "基本地図",
+      "日本",
+      "富山県滑川市・自治体公式の公開型GIS",
+      "富山県滑川市が公開する地図。地震・津波・土砂災害・洪水・内水の防災地図と、道路台帳や下水道台帳を閲覧できる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "地図表示前に利用条件への同意が必要です。各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://www2.wagmap.jp/namerikawacity/Portal",
+      "https://www.city.namerikawa.toyama.jp/soshiki/dx/dxsonota/8630.html",
+      "富山県滑川市 防災 洪水 道路台帳 下水道 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "kakegawa-e-map",
+      "ｅ－地図かけがわ",
+      "基本地図",
+      "日本",
+      "静岡県掛川市・自治体公式の公開型GIS",
+      "静岡県掛川市が公開する地図。防災、施設、都市計画、道路、上下水道の地図をテーマ別に選べる。防災地図では災害の種類ごとに指定緊急避難場所を探せる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "地図表示前に利用条件への同意が必要です。各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://www2.wagmap.jp/kakegawa/Portal",
+      "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7666.html",
+      "静岡県掛川市 防災 避難場所 都市計画 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "kakogawa-kakonavi",
+      "かこナビ",
+      "基本地図",
+      "日本",
+      "兵庫県加古川市・自治体公式の公開型GIS",
+      "兵庫県加古川市が公開する地図。公共施設や防災地図に加え、市道の認定路線網・現況平面図と、建築基準法上の指定道路図を閲覧できる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "地図表示前に利用条件への同意が必要です。各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://www2.wagmap.jp/kakogawa/",
+      "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/jouhouseisakuka/ict/1507767075050.html",
+      "兵庫県加古川市 認定道路 指定道路 道路台帳 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "tsuruga-city-map",
+      "つるがマップ",
+      "基本地図",
+      "日本",
+      "福井県敦賀市・自治体公式の公開型GIS",
+      "福井県敦賀市が公開する地図。公共施設や福祉施設の場所、防災・有害鳥獣出没情報、都市計画や下水道配管参考図をテーマ別に閲覧できる。 公開基盤：WAGMAP（自治体の地図情報を住民向けに公開するパスコのサービス）。",
+      "地図表示前に利用条件への同意が必要です。各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://www2.wagmap.jp/tsuruga/",
+      "https://www.city.tsuruga.lg.jp/page/1321.html",
+      "福井県敦賀市 公共施設 有害鳥獣 防災 都市計画 WAGMAP 自治体公開GIS"
+    ],
+    [
+      "kurume-city-map",
+      "くるめMAP",
+      "基本地図",
+      "日本",
+      "福岡県久留米市・自治体公式の公開型GIS",
+      "福岡県久留米市が公開する地図。小中学校の通学区域、市道路線網や道路台帳、都市計画のほか、洪水・内水・高潮などの防災地図も閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://city.kurume.geocloud.jp/",
+      "https://www.city.kurume.fukuoka.jp/1050kurashi/2070machi/3030toshi/4020toshikei/2020-0521-2002-88.html",
+      "福岡県久留米市 通学区域 市道路線 都市計画 防災 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "kofu-city-map",
+      "こうふMAP",
+      "基本地図",
+      "日本",
+      "山梨県甲府市・自治体公式の公開型GIS",
+      "山梨県甲府市が公開する地図。地番参考図と年度別の固定資産税路線価、道路台帳平面図、埋蔵文化財などをテーマ別に閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地番参考図は筆界や権利関係を証明する資料ではありません。",
+      "https://kofu.geocloud.jp/",
+      "https://www.city.kofu.lg.jp/k012/p006328.html",
+      "山梨県甲府市 地番参考図 固定資産税路線価 埋蔵文化財 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "shizuoka-city-shizumap",
+      "しずマップ",
+      "基本地図",
+      "日本",
+      "静岡県静岡市・自治体公式の公開型GIS",
+      "静岡県静岡市が公開する地図。洪水・内水・高潮、津波、富士山火山の防災地図に加え、道路台帳、指定道路、都市計画などを閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://city.shizuoka.geocloud.jp/",
+      "https://www.city.shizuoka.lg.jp/s7594/s012362.html",
+      "静岡県静岡市 防災 津波 火山 道路台帳 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "koto-kotomap",
+      "ことまっぷ",
+      "基本地図",
+      "日本",
+      "東京都江東区・自治体公式の公開型GIS",
+      "東京都江東区が公開する地図。公共施設、防災、指定道路、都市計画のほか、区立小中学校などの通学区域や河川公園を探せる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://koto.geocloud.jp/",
+      "https://www.city.koto.lg.jp/012107/kotomap.html",
+      "東京都江東区 公共施設 指定道路 都市計画 通学区域 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "nara-city-public-gis",
+      "奈良市地図情報公開サイト",
+      "基本地図",
+      "日本",
+      "奈良県奈良市・自治体公式の公開型GIS",
+      "奈良県奈良市が公開する地図。都市計画、道路台帳、世界遺産・文化財などを閲覧できる。道路と公園施設の損傷に関する通報地図もある。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://naracity.geocloud.jp/",
+      "https://www.city.nara.lg.jp/soshiki/6/94247.html",
+      "奈良県奈良市 道路 公園 通報 世界遺産 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "kasukabe-oranavi",
+      "かすかべオラナビ",
+      "基本地図",
+      "日本",
+      "埼玉県春日部市・自治体公式の公開型GIS",
+      "埼玉県春日部市が公開する地図。生き物調査と道路不具合通報の地図を公開。身近な公園・公共施設、都市計画図や洪水ハザードマップも閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://kasukabe.geocloud.jp/",
+      "https://www.city.kasukabe.lg.jp/shiseijoho/koho/kasukabeoranavi/index.html",
+      "埼玉県春日部市 生き物調査 道路通報 公園 都市計画 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "suginami-suginavi",
+      "すぎナビ",
+      "基本地図",
+      "日本",
+      "東京都杉並区・自治体公式の公開型GIS",
+      "東京都杉並区が公開する地図。区の公共施設や通学区域に加え、旧町村マップ、指定・登録文化財、道路台帳平面図をテーマ別に閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "各レイヤーの更新時期・利用条件は公開元でご確認ください。",
+      "https://suginami.geocloud.jp/",
+      "https://www.city.suginami.tokyo.jp/documents/6195/k-gaiyo.pdf#page=26",
+      "東京都杉並区 旧町村 通学区域 文化財 道路台帳 GeoCloud 自治体公開GIS"
     ]
   ],
   "platforms": {
@@ -10413,6 +10545,39 @@
     },
     "oita-city-map": {
       "web": "https://www2.wagmap.jp/oitacity/Portal"
+    },
+    "namerikawa-digital-map": {
+      "web": "https://www2.wagmap.jp/namerikawacity/Portal"
+    },
+    "kakegawa-e-map": {
+      "web": "https://www2.wagmap.jp/kakegawa/Portal"
+    },
+    "kakogawa-kakonavi": {
+      "web": "https://www2.wagmap.jp/kakogawa/"
+    },
+    "tsuruga-city-map": {
+      "web": "https://www2.wagmap.jp/tsuruga/"
+    },
+    "kurume-city-map": {
+      "web": "https://city.kurume.geocloud.jp/"
+    },
+    "kofu-city-map": {
+      "web": "https://kofu.geocloud.jp/"
+    },
+    "shizuoka-city-shizumap": {
+      "web": "https://city.shizuoka.geocloud.jp/"
+    },
+    "koto-kotomap": {
+      "web": "https://koto.geocloud.jp/"
+    },
+    "nara-city-public-gis": {
+      "web": "https://naracity.geocloud.jp/"
+    },
+    "kasukabe-oranavi": {
+      "web": "https://kasukabe.geocloud.jp/"
+    },
+    "suginami-suginavi": {
+      "web": "https://suginami.geocloud.jp/"
     }
   }
 }

@@ -1,5 +1,21 @@
 [
   {
+    "revision": "local-2026-12-14",
+    "ids": [
+      "namerikawa-digital-map",
+      "kakegawa-e-map",
+      "kakogawa-kakonavi",
+      "tsuruga-city-map",
+      "kurume-city-map",
+      "kofu-city-map",
+      "shizuoka-city-shizumap",
+      "koto-kotomap",
+      "nara-city-public-gis",
+      "kasukabe-oranavi",
+      "suginami-suginavi"
+    ]
+  },
+  {
     "revision": "github-issue-20-municipal-gis",
     "ids": [
       "taketoyo-town-public-gis",
