@@ -803,5 +803,12 @@
   "iwata-city-map": "磐田の市道網やハザード情報を探せます。",
   "hirado-city-map": "平戸市の道路台帳や地番参考図を探せます。",
   "nishio-nishitan-map": "西尾の用途地域を地図で見比べてみましょう。",
-  "followboard-vcr-story-map": "ゲーム内で起きた場面を地図からたどれます。"
+  "followboard-vcr-story-map": "ゲーム内で起きた場面を地図からたどれます。",
+  "minato-city-planning-map": "港区の用途地域とハザードを見比べてみましょう。",
+  "nerima-nerimap": "練馬の道路幅員や歩道を参考図で確認できます。",
+  "adachi-city-map": "足立の用途地域や地盤の資料を探せます。",
+  "tsuchiura-city-map": "土浦の都市計画と市道の路線網を探せます。",
+  "tsushima-city-map": "対馬の市道網を地図でたどってみましょう。",
+  "sasaguri-town-map": "篠栗の観光スポットや公共施設を探せます。",
+  "kutchan-geo-navi": "倶知安の道路台帳図や景観地区を探せます。"
 }

@@ -59,3 +59,11 @@ test('候補が少ない場合も同じ日に同じ本を重ねない',()=>{
   const get=selector({...config,favorites:['gsi']});
   for(let d=start;d<start+10;d++) assert.equal(new Set(get(d).map(e=>e.id)).size,6);
 });
+
+test('自治体GISの追加後も、季節と新着で異なるカテゴリを選べる',()=>{
+  const day = japanDay(Date.UTC(2027,10,28));
+  const books = selector()(day);
+  assert.equal(new Set(books.map(e=>e.category)).size,6);
+  assert.ok(config.seasons.autumn.includes(books[1].id));
+  assert.ok(arrivals.flatMap(g=>g.ids).slice(0,24).includes(books[2].id));
+});
