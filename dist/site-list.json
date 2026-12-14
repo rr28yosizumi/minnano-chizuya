@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 805,
+  "count": 812,
   "entries": [
     {
       "id": "gsi",
@@ -9147,6 +9147,76 @@
       "platforms": {
         "web": "https://www.sonicweb-asp.jp/city_suzuka/"
       }
+    },
+    {
+      "id": "amagasaki-city-map",
+      "title": "地図情報あまがさき",
+      "url": "https://www.city.amagasaki.hyogo.jp/kurashi/tosi_seibi/1025968.html",
+      "hostname": "www.city.amagasaki.hyogo.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "兵庫県尼崎市・自治体公式の公開型GIS",
+      "description": "尼崎市が公開する地図。用途地域・指定道路・地番参考図・固定資産税路線価図に加え、洪水や内水などのハザード情報をテーマ別に閲覧できます。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "setagaya-i-map",
+      "title": "せたがや i-map",
+      "url": "https://www.sonicweb-asp.jp/setagaya/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都世田谷区・自治体公式の公開型GIS",
+      "description": "世田谷区が公開する地図。用途地域や都市計画施設に加え、ボーリング柱状図、土地利用現況図、建物高さランク図などを主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "kodaira-city-map",
+      "title": "こだいら地図情報システム",
+      "url": "https://www.sonicweb-asp.jp/kodaira/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都小平市・自治体公式の公開型GIS",
+      "description": "小平市が公開する地図。都市計画、防災、公共交通に加え、市道の認定幅員を道路台帳平面図で確認できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "iwata-city-map",
+      "title": "磐田市地図情報提供サービス",
+      "url": "https://www.sonicweb-asp.jp/iwata/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "静岡県磐田市・自治体公式の公開型GIS",
+      "description": "磐田市が公開する地図。市道網や都市計画、上下水道管網のほか、洪水・土砂災害・高潮のハザード情報を主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "hirado-city-map",
+      "title": "ひらどマップ",
+      "url": "https://www.sonicweb-asp.jp/hirado/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "長崎県平戸市・自治体公式の公開型GIS",
+      "description": "平戸市が公開する地図。防災情報や地番参考図、公共施設、道路台帳を主題別に閲覧できます。道路台帳では、生月・大島地区の図面を対象アイコンから探せます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "nishio-nishitan-map",
+      "title": "にしたんマップ",
+      "url": "https://www.sonicweb-asp.jp/nishio/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "愛知県西尾市・自治体公式の公開型GIS",
+      "description": "西尾市が公開する地図。都市計画の用途地域、地区計画、立地適正化計画のほか、市道認定道路網や津波ハザードマップなどを切り替えて閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "followboard-vcr-story-map",
+      "title": "VCR STORY ライブマップ（β）",
+      "url": "https://followboard.jp/events/vcr-story-2026/map?day=2026-12-13&t=17:29:32",
+      "hostname": "followboard.jp",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "GTA Vのゲーム内地図・イベント配信の閲覧",
+      "description": "FollowBoardが公開する非公式のWeb地図。VAULTROOMの企画「VCR STORY」の参加者がゲーム内でどこにいたかを、地図上のマーカーと時刻スライダーで追えます。リンクは2026年12月13日のアーカイブから開きます。"
     },
     {
       "id": "minato-city-planning-map",

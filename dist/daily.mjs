@@ -57,6 +57,7 @@ export function createSelector(entries, arrivals, config) {
     // Give the wildcard first choice after the editor every fifth day: otherwise
     // specialist shelves can monopolise a category such as historical maps.
     const order = day % 5 === 0 ? [0,5,1,2,3,4] : [0,1,2,3,4,5];
+    const previous = new Map();
     const result = [];
     for (const slot of order) {
       const pool = pools[slot];
@@ -80,11 +81,49 @@ export function createSelector(entries, arrivals, config) {
       const entry = pinned || find(pool,0) || find(pool,1) || find(entries,0) ||
         find(entries,1) || find(pool,2) || find(entries,2);
       if (!entry) throw Error('今日のおすすめには6件以上の地図が必要です');
+      previous.set(entry, last.get(entry));
       last.set(entry,day);
       categories.add(entry.category);
       result[slot] = entry;
     }
-    return result;
+    if (categories.size === pools.length) return result;
+
+    // If two themes drew the same category, look for a category assignment
+    // that keeps every theme and observes the same cooldown and reservations.
+    const pinned = pins.get(day);
+    const options = pools.map((pool, slot) => {
+      if (slot === 0 && pinned) return [pinned];
+      const byCategory = new Map();
+      const start = seed(day, slot) % pool.length;
+      for (let i = 0; i < pool.length; i++) {
+        const e = pool[(start+i) % pool.length];
+        const when = (previous.has(e) ? previous.get(e) : last.get(e)) ?? -Infinity;
+        if (when >= day-GAP || reserved.has(e)) continue;
+        if (!byCategory.has(e.category) || when < byCategory.get(e.category).when)
+          byCategory.set(e.category, {e, when});
+      }
+      return [...byCategory.values()].sort((a,b) => a.when-b.when).map(({e}) => e);
+    });
+    const retry = [], used = new Set();
+    function assign(index) {
+      if (index === order.length) return true;
+      const slot = order[index];
+      for (const e of options[slot]) {
+        if (used.has(e.category)) continue;
+        used.add(e.category);
+        retry[slot] = e;
+        if (assign(index+1)) return true;
+        used.delete(e.category);
+      }
+      return false;
+    }
+    if (!assign(0)) return result;
+    for (const [e, when] of previous) {
+      if (when === undefined) last.delete(e);
+      else last.set(e,when);
+    }
+    for (const e of retry) last.set(e,day);
+    return retry;
   }
   return function select(day) {
     if (day < through || day < EPOCH) {
