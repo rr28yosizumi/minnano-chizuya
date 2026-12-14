@@ -1,5 +1,21 @@
 [
   {
+    "revision": "github-issue-25-municipal-gis",
+    "ids": [
+      "kawasaki-city-guide-map",
+      "kawaguchi-city-guide-map",
+      "fukaya-city-map",
+      "isahaya-city-digital-map",
+      "echizen-city-guruguru-map",
+      "sano-city-public-gis",
+      "satsumasendai-city-map",
+      "tamana-city-map",
+      "kameyama-city-map",
+      "nagahama-city-map",
+      "suzuka-city-map"
+    ]
+  },
+  {
     "revision": "local-2026-12-14",
     "ids": [
       "namerikawa-digital-map",

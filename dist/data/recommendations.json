@@ -785,5 +785,16 @@
   "koto-kotomap": "近所の公共施設や通学区域を探せます。",
   "nara-city-public-gis": "奈良の文化財から公園まで地図で探せます。",
   "kasukabe-oranavi": "春日部で見つかった生き物をのぞいてみて。",
-  "suginami-suginavi": "今の通学区域と昔の町の名前を見比べて。"
+  "suginami-suginavi": "今の通学区域と昔の町の名前を見比べて。",
+  "kawasaki-city-guide-map": "川崎の用途地域を地図で見比べましょう。",
+  "kawaguchi-city-guide-map": "川口の路線価図を年度から探せます。",
+  "fukaya-city-map": "深谷の農地あっせん情報を地図で見られます。",
+  "isahaya-city-digital-map": "諫早の開発箇所や道路種別を調べられます。",
+  "echizen-city-guruguru-map": "越前市の避難場所や屋外スピーカーを探せます。",
+  "sano-city-public-gis": "佐野のデマンド交通の乗り場を探してみて。",
+  "satsumasendai-city-map": "川内川沿いの浸水想定を地図で確認できます。",
+  "tamana-city-map": "玉名市の市道の幅員を調べてみましょう。",
+  "kameyama-city-map": "亀山の歴史的な町並みの保存地区を探せます。",
+  "nagahama-city-map": "長浜の洪水浸水が続く時間の想定を見比べて。",
+  "suzuka-city-map": "鈴鹿の地震想定と過去の浸水履歴を見られます。"
 }

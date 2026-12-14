@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 787,
+  "count": 798,
   "entries": [
     {
       "id": "gsi",
@@ -9003,6 +9003,149 @@
       "description": "東京都杉並区が公開する地図。区の公共施設や通学区域に加え、旧町村マップ、指定・登録文化財、道路台帳平面図をテーマ別に閲覧できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
       "platforms": {
         "web": "https://suginami.geocloud.jp/"
+      }
+    },
+    {
+      "id": "kawasaki-city-guide-map",
+      "title": "ガイドマップかわさき",
+      "url": "https://kawasaki.geocloud.jp/webgis/?p=1",
+      "hostname": "kawasaki.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "神奈川県川崎市・自治体公式の公開型GIS",
+      "description": "川崎市が公開する地図。用途地域や都市計画道路、指定道路、避難所、通学区域など、街づくりと暮らしの主題地図を切り替えられる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://kawasaki.geocloud.jp/webgis/?p=1"
+      }
+    },
+    {
+      "id": "kawaguchi-city-guide-map",
+      "title": "かわぐち案内マップ",
+      "url": "https://kawaguchi.geocloud.jp/webgis/?bt=0&p=1",
+      "hostname": "kawaguchi.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "埼玉県川口市・自治体公式の公開型GIS",
+      "description": "川口市が公開する地図。公共施設や避難所と、年度別の路線価図、指定道路、投・開票所などを目的別に探せる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://kawaguchi.geocloud.jp/webgis/?bt=0&p=1"
+      }
+    },
+    {
+      "id": "fukaya-city-map",
+      "title": "ふかやMap",
+      "url": "https://fukaya.geocloud.jp/",
+      "hostname": "fukaya.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "埼玉県深谷市・自治体公式の公開型GIS",
+      "description": "深谷市が公開する地図。公共施設や文化財のほか、利用意向調査であっせんの希望があった農地の位置を地図で確認できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://fukaya.geocloud.jp/"
+      }
+    },
+    {
+      "id": "isahaya-city-digital-map",
+      "title": "諫早市デジタルマップ",
+      "url": "https://www.sonicweb-asp.jp/isahaya/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "インフラ・通信",
+      "region": "日本",
+      "type": "長崎県諫早市・自治体公式の公開型GIS",
+      "description": "諫早市が公開する地図。公共施設に加え、開発許可箇所の概ねの位置、建築基準法上の道路種別、道路台帳図を閲覧できる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/isahaya/"
+      }
+    },
+    {
+      "id": "echizen-city-guruguru-map",
+      "title": "越前市ぐるぐるマップ",
+      "url": "https://www.sonicweb-asp.jp/echizen2/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "防災・地震",
+      "region": "日本",
+      "type": "福井県越前市・自治体公式の公開型GIS",
+      "description": "越前市が公開する地図。洪水の想定浸水区域と避難場所、屋外スピーカーを地図上で確認できる。道路や除雪路線などもテーマ別に掲載。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/echizen2/"
+      }
+    },
+    {
+      "id": "sano-city-public-gis",
+      "title": "佐野市地図情報システム",
+      "url": "https://www.sonicweb-asp.jp/sano/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "インフラ・通信",
+      "region": "日本",
+      "type": "栃木県佐野市・自治体公式の公開型GIS",
+      "description": "佐野市が公開する地図。公共施設や都市計画情報のほか、コミュニティバスや地区別デマンド交通の乗降場所を地図で探せる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/sano/"
+      }
+    },
+    {
+      "id": "satsumasendai-city-map",
+      "title": "薩摩川内市地図サービス",
+      "url": "https://www.sonicweb-asp.jp/satsumasendai/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "鹿児島県薩摩川内市・自治体公式の公開型GIS",
+      "description": "薩摩川内市が公開する地図。川内川などの浸水想定区域や浸水継続時間、都市計画・立地適正化計画を主題別に確認できる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/satsumasendai/"
+      }
+    },
+    {
+      "id": "tamana-city-map",
+      "title": "玉名市地図情報サービス",
+      "url": "https://www.sonicweb-asp.jp/tamana/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "インフラ・通信",
+      "region": "日本",
+      "type": "熊本県玉名市・自治体公式の公開型GIS",
+      "description": "玉名市が公開する地図。道路台帳図で市道の路線名や幅員を確認でき、橋梁マップも閲覧できる。用途地域などの都市計画情報とハザードマップは、市が別の「玉名マップ」で公開。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/tamana/"
+      }
+    },
+    {
+      "id": "kameyama-city-map",
+      "title": "亀山市地図情報サービス",
+      "url": "https://www.sonicweb-asp.jp/kameyama/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "三重県亀山市・自治体公式の公開型GIS",
+      "description": "亀山市が公開する地図。公共施設や路線網、都市計画の用途地域、伝統的建造物群保存地区などを主題別に探せる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/kameyama/"
+      }
+    },
+    {
+      "id": "nagahama-city-map",
+      "title": "ながはまっぷ",
+      "url": "https://www.sonicweb-asp.jp/nagahama2",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "防災・地震",
+      "region": "日本",
+      "type": "滋賀県長浜市・自治体公式の公開型GIS",
+      "description": "長浜市が公開する地図。洪水の想定最大規模と浸水継続時間を別レイヤーで確認できる。避難所や雨量観測所も探せる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/nagahama2"
+      }
+    },
+    {
+      "id": "suzuka-city-map",
+      "title": "鈴鹿市地図情報",
+      "url": "https://www.sonicweb-asp.jp/city_suzuka/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "防災・地震",
+      "region": "日本",
+      "type": "三重県鈴鹿市・自治体公式の公開型GIS",
+      "description": "鈴鹿市が公開する地図。施設案内や道路路線網のほか、東南海地震や断層の想定に基づく震度・液状化の分布、過去の浸水履歴を閲覧できる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/city_suzuka/"
       }
     }
   ]
