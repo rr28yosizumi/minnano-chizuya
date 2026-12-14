@@ -9576,6 +9576,90 @@
       "https://www.sonicweb-asp.jp/city_suzuka/",
       "https://www.city.suzuka.lg.jp/kurashi/douro/1002557/1002558/1002561.html",
       "三重県鈴鹿市 地震 震度 液状化 浸水履歴 道路台帳 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "minato-city-planning-map",
+      "港区都市計画情報提供サービス",
+      "基本地図",
+      "日本",
+      "東京都港区・自治体公式の公開型GIS",
+      "港区が公開する地図。用途地域・高度地区・地区計画や都市計画道路を閲覧できます。液状化、津波、浸水などのハザードもテーマ別に確認できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "都市計画情報は参考用です。正式な確認は区の担当窓口へ。",
+      "https://www.sonicweb-asp.jp/minato/",
+      "https://www.city.minato.tokyo.jp/toshikeikaku/toshikeikaku/youtochiiki/youtochiiki.html",
+      "東京都港区 用途地域 高度地区 地区計画 都市計画道路 液状化 津波 浸水 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "nerima-nerimap",
+      "地図情報ねりまっぷ",
+      "基本地図",
+      "日本",
+      "東京都練馬区・自治体公式の公開型GIS",
+      "練馬区が公開する地図。区道等の現況図や路線番号図を閲覧できます。現況平面図では、参考情報として幅員や歩道、側溝の位置を確認できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "現況図は道路区域や土地境界を示すものではありません。",
+      "https://www.sonicweb-asp.jp/nerimap/",
+      "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/nerimamap/gisnerimap.html",
+      "東京都練馬区 区道 道路台帳 現況平面図 道路幅員 歩道 側溝 路線番号 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "adachi-city-map",
+      "あだち地図情報提供サービス",
+      "基本地図",
+      "日本",
+      "東京都足立区・自治体公式の公開型GIS",
+      "足立区が公開する地図。用途地域等指定図、道路台帳現況平面図、地盤ボーリングデータなどを主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "用途地域等指定図は概略を示す参考情報です。",
+      "https://www.sonicweb-asp.jp/adachi2/",
+      "https://www.city.adachi.tokyo.jp/josys/20141027.html",
+      "東京都足立区 用途地域 都市計画 道路台帳 地盤 ボーリング SonicWeb 自治体公開GIS"
+    ],
+    [
+      "tsuchiura-city-map",
+      "つちうらマップ",
+      "基本地図",
+      "日本",
+      "茨城県土浦市・自治体公式の公開型GIS",
+      "土浦市が公開する地図。用途地域などの都市計画情報、地区計画、指定道路、認定路線網図を閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "都市計画情報は参考図です。申請資料や境界の証明には使えません。",
+      "https://www.sonicweb-asp.jp/tsuchiura/",
+      "https://www.city.tsuchiura.lg.jp/kankyo-kotsu-machizukuri/toshikeikaku-machizukuri/toshikeikaku/page000546.html",
+      "茨城県土浦市 用途地域 都市計画 地区計画 指定道路 認定路線網 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "tsushima-city-map",
+      "つしまっぷ",
+      "基本地図",
+      "日本",
+      "長崎県対馬市・自治体公式の公開型GIS",
+      "対馬市が公開する地図。市道路線網や都市計画に加え、航空写真、公共施設、防災情報などを主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "表示は参考情報で、土地の境界を示すものではありません。",
+      "https://www.sonicweb-asp.jp/tsushima/",
+      "https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/shimadukuri/digital/notice/6831.html",
+      "長崎県対馬市 対馬 離島 市道 都市計画 航空写真 防災 公共施設 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "sasaguri-town-map",
+      "ささぐりマップ",
+      "基本地図",
+      "日本",
+      "福岡県篠栗町・自治体公式の公開型GIS",
+      "篠栗町が公開する地図。観光スポットや観光案内所のほか、くらし・防災・校区などの情報をテーマ別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "テーマに応じて掲載情報や利用条件が異なります。",
+      "https://www.sonicweb-asp.jp/sasaguri/",
+      "https://www.town.sasaguri.fukuoka.jp/chosei/GIS/2208.html",
+      "福岡県篠栗町 観光 公共施設 校区 防災 くらし SonicWeb 自治体公開GIS"
+    ],
+    [
+      "kutchan-geo-navi",
+      "倶知安町公開型GIS（KUTCHAN Geo Navi）",
+      "基本地図",
+      "日本",
+      "北海道倶知安町・自治体公式の公開型GIS",
+      "倶知安町が公開する地図。道路台帳図、地番図、用途地域・景観地区、ハザード情報などを主題別に閲覧できます。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "表示は参考情報です。掲載予定・調整中の項目は提供元でご確認ください。",
+      "https://town.kutchan.geocloud.jp/",
+      "https://www.town.kutchan.hokkaido.jp/news/town_administration/5619/",
+      "北海道倶知安町 道路台帳 地番図 用途地域 景観地区 洪水 ハザード GeoCloud 自治体公開GIS"
     ]
   ],
   "platforms": {

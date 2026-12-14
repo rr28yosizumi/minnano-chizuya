@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 798,
+  "count": 805,
   "entries": [
     {
       "id": "gsi",
@@ -9147,6 +9147,76 @@
       "platforms": {
         "web": "https://www.sonicweb-asp.jp/city_suzuka/"
       }
+    },
+    {
+      "id": "minato-city-planning-map",
+      "title": "港区都市計画情報提供サービス",
+      "url": "https://www.sonicweb-asp.jp/minato/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都港区・自治体公式の公開型GIS",
+      "description": "港区が公開する地図。用途地域・高度地区・地区計画や都市計画道路を閲覧できます。液状化、津波、浸水などのハザードもテーマ別に確認できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "nerima-nerimap",
+      "title": "地図情報ねりまっぷ",
+      "url": "https://www.sonicweb-asp.jp/nerimap/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都練馬区・自治体公式の公開型GIS",
+      "description": "練馬区が公開する地図。区道等の現況図や路線番号図を閲覧できます。現況平面図では、参考情報として幅員や歩道、側溝の位置を確認できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "adachi-city-map",
+      "title": "あだち地図情報提供サービス",
+      "url": "https://www.sonicweb-asp.jp/adachi2/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "東京都足立区・自治体公式の公開型GIS",
+      "description": "足立区が公開する地図。用途地域等指定図、道路台帳現況平面図、地盤ボーリングデータなどを主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "tsuchiura-city-map",
+      "title": "つちうらマップ",
+      "url": "https://www.sonicweb-asp.jp/tsuchiura/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "茨城県土浦市・自治体公式の公開型GIS",
+      "description": "土浦市が公開する地図。用途地域などの都市計画情報、地区計画、指定道路、認定路線網図を閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "tsushima-city-map",
+      "title": "つしまっぷ",
+      "url": "https://www.sonicweb-asp.jp/tsushima/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "長崎県対馬市・自治体公式の公開型GIS",
+      "description": "対馬市が公開する地図。市道路線網や都市計画に加え、航空写真、公共施設、防災情報などを主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "sasaguri-town-map",
+      "title": "ささぐりマップ",
+      "url": "https://www.sonicweb-asp.jp/sasaguri/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "福岡県篠栗町・自治体公式の公開型GIS",
+      "description": "篠栗町が公開する地図。観光スポットや観光案内所のほか、くらし・防災・校区などの情報をテーマ別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "kutchan-geo-navi",
+      "title": "倶知安町公開型GIS（KUTCHAN Geo Navi）",
+      "url": "https://town.kutchan.geocloud.jp/",
+      "hostname": "town.kutchan.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "北海道倶知安町・自治体公式の公開型GIS",
+      "description": "倶知安町が公開する地図。道路台帳図、地番図、用途地域・景観地区、ハザード情報などを主題別に閲覧できます。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
     }
   ]
 }

@@ -796,5 +796,12 @@
   "tamana-city-map": "玉名市の市道の幅員を調べてみましょう。",
   "kameyama-city-map": "亀山の歴史的な町並みの保存地区を探せます。",
   "nagahama-city-map": "長浜の洪水浸水が続く時間の想定を見比べて。",
-  "suzuka-city-map": "鈴鹿の地震想定と過去の浸水履歴を見られます。"
+  "suzuka-city-map": "鈴鹿の地震想定と過去の浸水履歴を見られます。",
+  "minato-city-planning-map": "港区の用途地域とハザードを見比べてみましょう。",
+  "nerima-nerimap": "練馬の道路幅員や歩道を参考図で確認できます。",
+  "adachi-city-map": "足立の用途地域や地盤の資料を探せます。",
+  "tsuchiura-city-map": "土浦の都市計画と市道の路線網を探せます。",
+  "tsushima-city-map": "対馬の市道網を地図でたどってみましょう。",
+  "sasaguri-town-map": "篠栗の観光スポットや公共施設を探せます。",
+  "kutchan-geo-navi": "倶知安の道路台帳図や景観地区を探せます。"
 }
