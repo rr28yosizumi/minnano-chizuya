@@ -9444,6 +9444,138 @@
       "https://suginami.geocloud.jp/",
       "https://www.city.suginami.tokyo.jp/documents/6195/k-gaiyo.pdf#page=26",
       "東京都杉並区 旧町村 通学区域 文化財 道路台帳 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "kawasaki-city-guide-map",
+      "ガイドマップかわさき",
+      "基本地図",
+      "日本",
+      "神奈川県川崎市・自治体公式の公開型GIS",
+      "川崎市が公開する地図。用途地域や都市計画道路、指定道路、避難所、通学区域など、街づくりと暮らしの主題地図を切り替えられる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://kawasaki.geocloud.jp/webgis/?p=1",
+      "https://www.city.kawasaki.jp/templates/faq/170/0000011466.html",
+      "神奈川県川崎市 都市計画 用途地域 指定道路 通学区域 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "kawaguchi-city-guide-map",
+      "かわぐち案内マップ",
+      "基本地図",
+      "日本",
+      "埼玉県川口市・自治体公式の公開型GIS",
+      "川口市が公開する地図。公共施設や避難所と、年度別の路線価図、指定道路、投・開票所などを目的別に探せる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://kawaguchi.geocloud.jp/webgis/?bt=0&p=1",
+      "https://www.city.kawaguchi.lg.jp/shisetsuannai/chiiki_chizukarasagasu/15304.html",
+      "埼玉県川口市 路線価 投開票所 指定道路 地番 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "fukaya-city-map",
+      "ふかやMap",
+      "基本地図",
+      "日本",
+      "埼玉県深谷市・自治体公式の公開型GIS",
+      "深谷市が公開する地図。公共施設や文化財のほか、利用意向調査であっせんの希望があった農地の位置を地図で確認できる。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "募集・権利関係等の最新情報は市の窓口でご確認ください。",
+      "https://fukaya.geocloud.jp/",
+      "https://fukaya.geocloud.jp/mp/40",
+      "埼玉県深谷市 農地 あっせん 農業委員会 文化財 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "isahaya-city-digital-map",
+      "諫早市デジタルマップ",
+      "インフラ・通信",
+      "日本",
+      "長崎県諫早市・自治体公式の公開型GIS",
+      "諫早市が公開する地図。公共施設に加え、開発許可箇所の概ねの位置、建築基準法上の道路種別、道路台帳図を閲覧できる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/isahaya/",
+      "https://www.city.isahaya.nagasaki.jp/soshiki/5/12494.html",
+      "長崎県諫早市 開発箇所図 道路種別 道路台帳 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "echizen-city-guruguru-map",
+      "越前市ぐるぐるマップ",
+      "防災・地震",
+      "日本",
+      "福井県越前市・自治体公式の公開型GIS",
+      "越前市が公開する地図。洪水の想定浸水区域と避難場所、屋外スピーカーを地図上で確認できる。道路や除雪路線などもテーマ別に掲載。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/echizen2/",
+      "https://www.city.echizen.lg.jp/office/070/010/echizenshishidoumouzuetsuran.html",
+      "福井県越前市 洪水 避難場所 屋外スピーカー 除雪 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "sano-city-public-gis",
+      "佐野市地図情報システム",
+      "インフラ・通信",
+      "日本",
+      "栃木県佐野市・自治体公式の公開型GIS",
+      "佐野市が公開する地図。公共施設や都市計画情報のほか、コミュニティバスや地区別デマンド交通の乗降場所を地図で探せる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/sano/",
+      "https://www.city.sano.lg.jp/kurashi_gyosei/shisetsuannai/map/11898.html",
+      "栃木県佐野市 コミュニティバス デマンド交通 乗降場所 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "satsumasendai-city-map",
+      "薩摩川内市地図サービス",
+      "基本地図",
+      "日本",
+      "鹿児島県薩摩川内市・自治体公式の公開型GIS",
+      "薩摩川内市が公開する地図。川内川などの浸水想定区域や浸水継続時間、都市計画・立地適正化計画を主題別に確認できる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/satsumasendai/",
+      "https://www.city.satsumasendai.lg.jp/benrina_service/map.html",
+      "鹿児島県薩摩川内市 川内川 浸水継続時間 都市計画 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "tamana-city-map",
+      "玉名市地図情報サービス",
+      "インフラ・通信",
+      "日本",
+      "熊本県玉名市・自治体公式の公開型GIS",
+      "玉名市が公開する地図。市道の道路台帳図で幅員などを参照できる。都市計画や災害の想定区域もテーマ別に掲載。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "道路幅員は参考値です。最新情報や重要事項は市の窓口でご確認ください。",
+      "https://www.sonicweb-asp.jp/tamana/",
+      "https://www.city.tamana.lg.jp/q/aview/140/25381.html",
+      "熊本県玉名市 道路台帳 幅員 市道 ハザード SonicWeb 自治体公開GIS"
+    ],
+    [
+      "kameyama-city-map",
+      "亀山市地図情報サービス",
+      "基本地図",
+      "日本",
+      "三重県亀山市・自治体公式の公開型GIS",
+      "亀山市が公開する地図。公共施設や路線網、都市計画の用途地域、伝統的建造物群保存地区などを主題別に探せる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/kameyama/",
+      "https://www.city.kameyama.mie.jp/docs/2015052500017/",
+      "三重県亀山市 伝統的建造物群保存地区 用途地域 路線網 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "nagahama-city-map",
+      "ながはまっぷ",
+      "防災・地震",
+      "日本",
+      "滋賀県長浜市・自治体公式の公開型GIS",
+      "長浜市が公開する地図。洪水の想定最大規模と浸水継続時間を別レイヤーで確認できる。避難所や雨量観測所も探せる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/nagahama2",
+      "https://www.city.nagahama.lg.jp/0000000223.html",
+      "滋賀県長浜市 浸水継続時間 洪水 避難所 雨量 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "suzuka-city-map",
+      "鈴鹿市地図情報",
+      "防災・地震",
+      "日本",
+      "三重県鈴鹿市・自治体公式の公開型GIS",
+      "鈴鹿市が公開する地図。施設案内や道路路線網のほか、東南海地震や断層の想定に基づく震度・液状化の分布、過去の浸水履歴を閲覧できる。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。更新時期や利用条件は各主題地図でご確認ください。",
+      "https://www.sonicweb-asp.jp/city_suzuka/",
+      "https://www.city.suzuka.lg.jp/kurashi/douro/1002557/1002558/1002561.html",
+      "三重県鈴鹿市 地震 震度 液状化 浸水履歴 道路台帳 SonicWeb 自治体公開GIS"
     ]
   ],
   "platforms": {
@@ -10578,6 +10710,39 @@
     },
     "suginami-suginavi": {
       "web": "https://suginami.geocloud.jp/"
+    },
+    "kawasaki-city-guide-map": {
+      "web": "https://kawasaki.geocloud.jp/webgis/?p=1"
+    },
+    "kawaguchi-city-guide-map": {
+      "web": "https://kawaguchi.geocloud.jp/webgis/?bt=0&p=1"
+    },
+    "fukaya-city-map": {
+      "web": "https://fukaya.geocloud.jp/"
+    },
+    "isahaya-city-digital-map": {
+      "web": "https://www.sonicweb-asp.jp/isahaya/"
+    },
+    "echizen-city-guruguru-map": {
+      "web": "https://www.sonicweb-asp.jp/echizen2/"
+    },
+    "sano-city-public-gis": {
+      "web": "https://www.sonicweb-asp.jp/sano/"
+    },
+    "satsumasendai-city-map": {
+      "web": "https://www.sonicweb-asp.jp/satsumasendai/"
+    },
+    "tamana-city-map": {
+      "web": "https://www.sonicweb-asp.jp/tamana/"
+    },
+    "kameyama-city-map": {
+      "web": "https://www.sonicweb-asp.jp/kameyama/"
+    },
+    "nagahama-city-map": {
+      "web": "https://www.sonicweb-asp.jp/nagahama2"
+    },
+    "suzuka-city-map": {
+      "web": "https://www.sonicweb-asp.jp/city_suzuka/"
     }
   }
 }
