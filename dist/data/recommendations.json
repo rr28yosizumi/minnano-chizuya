@@ -796,5 +796,12 @@
   "tamana-city-map": "玉名市の市道の幅員を調べてみましょう。",
   "kameyama-city-map": "亀山の歴史的な町並みの保存地区を探せます。",
   "nagahama-city-map": "長浜の洪水浸水が続く時間の想定を見比べて。",
-  "suzuka-city-map": "鈴鹿の地震想定と過去の浸水履歴を見られます。"
+  "suzuka-city-map": "鈴鹿の地震想定と過去の浸水履歴を見られます。",
+  "amagasaki-city-map": "尼崎の地番や用途地域を調べてみましょう。",
+  "setagaya-i-map": "世田谷の用途地域や地盤の資料を探せます。",
+  "kodaira-city-map": "小平の市道の認定幅員を地図で探せます。",
+  "iwata-city-map": "磐田の市道網やハザード情報を探せます。",
+  "hirado-city-map": "平戸市の道路台帳や地番参考図を探せます。",
+  "nishio-nishitan-map": "西尾の用途地域を地図で見比べてみましょう。",
+  "followboard-vcr-story-map": "ゲーム内で起きた場面を地図からたどれます。"
 }

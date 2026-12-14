@@ -9576,6 +9576,90 @@
       "https://www.sonicweb-asp.jp/city_suzuka/",
       "https://www.city.suzuka.lg.jp/kurashi/douro/1002557/1002558/1002561.html",
       "三重県鈴鹿市 地震 震度 液状化 浸水履歴 道路台帳 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "amagasaki-city-map",
+      "地図情報あまがさき",
+      "基本地図",
+      "日本",
+      "兵庫県尼崎市・自治体公式の公開型GIS",
+      "尼崎市が公開する地図。用途地域・指定道路・地番参考図・固定資産税路線価図に加え、洪水や内水などのハザード情報をテーマ別に閲覧できます。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "市公式の案内ページから地図を開けます。各地図は参考情報です。",
+      "https://www.city.amagasaki.hyogo.jp/kurashi/tosi_seibi/1025968.html",
+      "https://www.city.amagasaki.hyogo.jp/kurashi/tosi_seibi/1025968.html",
+      "兵庫県尼崎市 地番 路線価 都市計画 防災 GeoCloud 自治体公開GIS"
+    ],
+    [
+      "setagaya-i-map",
+      "せたがや i-map",
+      "基本地図",
+      "日本",
+      "東京都世田谷区・自治体公式の公開型GIS",
+      "世田谷区が公開する地図。用途地域や都市計画施設に加え、ボーリング柱状図、土地利用現況図、建物高さランク図などを主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "都市計画情報などは参考用です。テーマによって利用条件が異なります。",
+      "https://www.sonicweb-asp.jp/setagaya/",
+      "https://www.city.setagaya.lg.jp/01000/8486.html",
+      "東京都世田谷区 都市計画 地盤 ボーリング 土地利用 建物高さ SonicWeb 自治体公開GIS"
+    ],
+    [
+      "kodaira-city-map",
+      "こだいら地図情報システム",
+      "基本地図",
+      "日本",
+      "東京都小平市・自治体公式の公開型GIS",
+      "小平市が公開する地図。都市計画、防災、公共交通に加え、市道の認定幅員を道路台帳平面図で確認できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "道路台帳平面図の幅員は参考情報です。正式な確認は市の窓口へ。",
+      "https://www.sonicweb-asp.jp/kodaira/",
+      "https://www.city.kodaira.tokyo.jp/kurashi/126/126589.html",
+      "東京都小平市 道路台帳 道路幅員 都市計画 防災 公共交通 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "iwata-city-map",
+      "磐田市地図情報提供サービス",
+      "基本地図",
+      "日本",
+      "静岡県磐田市・自治体公式の公開型GIS",
+      "磐田市が公開する地図。市道網や都市計画、上下水道管網のほか、洪水・土砂災害・高潮のハザード情報を主題別に閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "地図は参考情報です。主題ごとの注意事項をご確認ください。",
+      "https://www.sonicweb-asp.jp/iwata/",
+      "https://www.city.iwata.shizuoka.jp/sangyou_business/tochi_douro_kasen/1002185.html",
+      "静岡県磐田市 道路網 都市計画 上下水道 洪水 高潮 土砂災害 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "hirado-city-map",
+      "ひらどマップ",
+      "基本地図",
+      "日本",
+      "長崎県平戸市・自治体公式の公開型GIS",
+      "平戸市が公開する地図。防災情報や地番参考図、公共施設、道路台帳を主題別に閲覧できます。道路台帳では、生月・大島地区の図面を対象アイコンから探せます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "道路台帳の図面は参考情報で、道路幅員を証明するものではありません。",
+      "https://www.sonicweb-asp.jp/hirado/",
+      "https://en.city.hirado.nagasaki.jp/kurashi/news/2025/2025-0318-1602-121.html",
+      "長崎県平戸市 道路台帳 生月 大島 地番 防災 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "nishio-nishitan-map",
+      "にしたんマップ",
+      "基本地図",
+      "日本",
+      "愛知県西尾市・自治体公式の公開型GIS",
+      "西尾市が公開する地図。都市計画の用途地域、地区計画、立地適正化計画のほか、市道認定道路網や津波ハザードマップなどを切り替えて閲覧できます。 公開基盤：SonicWeb（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。",
+      "正式な規制や最新の指定情報は市の案内をご確認ください。",
+      "https://www.sonicweb-asp.jp/nishio/",
+      "https://www.city.nishio.aichi.jp/kurashi/denshi/1001391/1001831.html",
+      "愛知県西尾市 用途地域 地区計画 立地適正化計画 津波 道路 SonicWeb 自治体公開GIS"
+    ],
+    [
+      "followboard-vcr-story-map",
+      "VCR STORY ライブマップ（β）",
+      "地図で遊ぶ",
+      "世界",
+      "GTA Vのゲーム内地図・イベント配信の閲覧",
+      "FollowBoardが公開する非公式のWeb地図。VAULTROOMの企画「VCR STORY」の参加者がゲーム内でどこにいたかを、地図上のマーカーと時刻スライダーで追えます。リンクは2026年12月13日のアーカイブから開きます。",
+      "実在の人物の現在地を示す地図ではありません。位置は自動読み取りで誤差や欠落があり、イベント終了後の公開継続は未確認です。",
+      "https://followboard.jp/events/vcr-story-2026/map?day=2026-12-13&t=17:29:32",
+      "https://followboard.jp/events/vcr-story-2026",
+      "FollowBoard VCR STORY GTA V 架空地図 ゲーム内 アーカイブ リプレイ VAULTROOM"
     ]
   ],
   "platforms": {

@@ -1,5 +1,17 @@
 [
   {
+    "revision": "github-issue-27-municipal-gis-vcr-story",
+    "ids": [
+      "amagasaki-city-map",
+      "setagaya-i-map",
+      "kodaira-city-map",
+      "iwata-city-map",
+      "hirado-city-map",
+      "nishio-nishitan-map",
+      "followboard-vcr-story-map"
+    ]
+  },
+  {
     "revision": "github-issue-25-municipal-gis",
     "ids": [
       "kawasaki-city-guide-map",
