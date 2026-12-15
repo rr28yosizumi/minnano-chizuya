@@ -1,5 +1,13 @@
 [
   {
+    "revision": "github-issue-31-map-candidates",
+    "ids": [
+      "cruisemapper",
+      "raspberry-shake-stationview",
+      "emodnet-map-viewer"
+    ]
+  },
+  {
     "revision": "github-issue-29-municipal-gis",
     "ids": [
       "minato-city-planning-map",
