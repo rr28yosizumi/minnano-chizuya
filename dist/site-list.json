@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 831,
+  "count": 834,
   "entries": [
     {
       "id": "gsi",
@@ -9477,6 +9477,36 @@
       "region": "日本",
       "type": "公共施設・都市計画・防災",
       "description": "古河市の公開地図。避難所や子育て・医療の施設に加え、都市計画、道路台帳や洪水ハザードもテーマ別に確認できる。"
+    },
+    {
+      "id": "ktgis-population-growth-density",
+      "title": "人口増加率・人口密度マップ",
+      "url": "https://ktgis.net/service/pop_increase/index.html",
+      "hostname": "ktgis.net",
+      "category": "地理・シミュレーション",
+      "region": "日本",
+      "type": "市区町村別の人口増加率・人口密度",
+      "description": "谷謙二研究室の主題図。全国の市区町村別に、1985〜2020年の人口増加率と、2005・2010・2015年の人口密度を切り替えて見られる。"
+    },
+    {
+      "id": "ktgis-land-price-2021",
+      "title": "2021年地価公示価格（全国）",
+      "url": "https://ktgis.net/service/landprice/index.html",
+      "hostname": "ktgis.net",
+      "category": "地理・シミュレーション",
+      "region": "日本",
+      "type": "公示地価と前年比の主題図",
+      "description": "谷謙二研究室の主題図。全国の2021年地価公示価格と、2020年から2021年の変化率を切り替えて、地点ごとの違いを見られる。"
+    },
+    {
+      "id": "ktgis-web-contour-maker",
+      "title": "Web等高線メーカー",
+      "url": "https://ktgis.net/service/webcontour/index.html",
+      "hostname": "ktgis.net",
+      "category": "地図づくり・開発",
+      "region": "日本",
+      "type": "表示範囲から等高線を描く",
+      "description": "谷謙二研究室のWebツール。国土地理院の標高タイルをもとに、表示範囲と間隔を指定して等高線を地図上に描ける。"
     }
   ]
 }

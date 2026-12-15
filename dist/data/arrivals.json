@@ -1,5 +1,13 @@
 [
   {
+    "revision": "github-issue-37-ktgis-tools",
+    "ids": [
+      "ktgis-population-growth-density",
+      "ktgis-land-price-2021",
+      "ktgis-web-contour-maker"
+    ]
+  },
+  {
     "revision": "github-issue-36-municipal-gis",
     "ids": [
       "kaga-city-gis",
