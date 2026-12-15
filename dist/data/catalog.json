@@ -9542,6 +9542,18 @@
       "熊本県玉名市 道路台帳 幅員 市道 橋梁 SonicWeb 自治体公開GIS"
     ],
     [
+      "rm-akitabase-map",
+      "RM基地局 秋田",
+      "インフラ・通信",
+      "日本",
+      "秋田の携帯電話基地局マップ",
+      "秋田県を中心に、楽天モバイルの基地局の調査記録を地図で見られる。4G・5Gなどで絞り込める。",
+      "通信事業者の公式地図ではなく、掲載内容や更新時期は調査記録による。背景地図は地理院タイル。",
+      "https://nullpon.net/rmreport/?tab=all",
+      "https://nullpon.net/rmreport/",
+      "秋田 楽天モバイル 基地局 通信 4G 5G 地理院タイル Leaflet"
+    ],
+    [
       "kameyama-city-map",
       "亀山市地図情報サービス",
       "基本地図",
@@ -9660,6 +9672,18 @@
       "https://followboard.jp/events/vcr-story-2026/map?day=2026-12-13&t=17:29:32",
       "https://followboard.jp/events/vcr-story-2026",
       "FollowBoard VCR STORY GTA V 架空地図 ゲーム内 アーカイブ リプレイ VAULTROOM"
+    ],
+    [
+      "shutoko-drive",
+      "Shutoko Drive",
+      "地図で遊ぶ",
+      "日本",
+      "実在の道路を再現したドライブゲーム",
+      "エノキ電気が運営。OpenStreetMapの道路網と国土交通省PLATEAUの建物データをもとに、首都高や東京23区の道路を再現したゲーム。観覧マップでは道路やゲーム内の車の動きを見られる。",
+      "観覧はログイン不要。運転にはアカウントが必要。観覧マップに出る混雑や渋滞はゲーム内の情報。",
+      "https://shutoko.enoki.xyz/view",
+      "https://shutoko.enoki.xyz/",
+      "首都高 首都高速 東京 23区 ドライブゲーム 観覧 3D PLATEAU OpenStreetMap エノキ電気"
     ],
     [
       "minato-city-planning-map",
