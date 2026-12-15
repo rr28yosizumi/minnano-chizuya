@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 817,
+  "count": 825,
   "entries": [
     {
       "id": "gsi",
@@ -9307,6 +9307,86 @@
       "region": "日本",
       "type": "北海道倶知安町・自治体公式の公開型GIS",
       "description": "倶知安町が公開する地図。道路台帳図、地番図、用途地域・景観地区、ハザード情報などを主題別に閲覧できます。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "bunkyo-city-planning",
+      "title": "文京区都市計画図検索システム",
+      "url": "https://www.sonicweb-asp.jp/bunkyo-youto/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "用途地域・都市計画道路",
+      "description": "文京区の公開地図。住所一覧などから地点を選び、用途地域や都市計画道路、地区計画を地図で確認できる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "sumida-city-planning",
+      "title": "すみだまちづくりマップ",
+      "url": "https://www.sonicweb-asp.jp/sumida/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "都市計画・景観・道路",
+      "description": "墨田区の公開地図。用途地域や地区計画、景観計画、指定道路をテーマ別に見られる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "kiyose-digimap",
+      "title": "きよせデジマップ",
+      "url": "https://www.sonicweb-asp.jp/kiyose/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "都市計画・通学区域・道路",
+      "description": "清瀬市の公開地図。都市計画、小中学校の通学区域、道路の舗装種別や路線網をテーマ別に見られる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "shobara-city-map",
+      "title": "庄原市マップ",
+      "url": "https://www.sonicweb-asp.jp/shobara/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "道路台帳・認定路線・施設",
+      "description": "庄原市の公開地図。道路台帳図や認定路線網図、公共施設、都市計画などをテーマ別に見られる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "ichinomiya-138-map",
+      "title": "一宮市地図情報サイト「138マップ」",
+      "url": "https://www.sonicweb-asp.jp/ichinomiya/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "市道認定路線・道路幅員",
+      "description": "愛知県一宮市の公開地図。市道認定路線網図を閲覧でき、公開済みの地域では道路幅員も確認できる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "konan-city-map",
+      "title": "KONAN MAP（湖南市）",
+      "url": "https://www.sonicweb-asp.jp/konan/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "道路台帳・施設・防災",
+      "description": "湖南市の公開地図。道路台帳の認定路線網図、公共施設やハザードマップをテーマ別に見られる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "inabe-inappuru",
+      "title": "いなべ市地理情報システム「いなっぷる」",
+      "url": "https://www.sonicweb-asp.jp/inabe2/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "河川別のハザード・行政地図",
+      "description": "いなべ市の公開地図。ハザードマップでは河川ごとの浸水想定などを重ねて見られる。ため池ハザードマップもある。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
+    },
+    {
+      "id": "yamanashi-city-map",
+      "title": "山梨市地理情報システム",
+      "url": "https://www.sonicweb-asp.jp/yamanashi/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "都市計画・道路台帳・盛土規制",
+      "description": "山梨市の公開地図。都市計画、道路台帳図、盛土規制法に基づく規制区域などをテーマ別に見られる。 公開基盤：SonicWeb。自治体が地図情報を公開するWeb GIS。"
     },
     {
       "id": "cruisemapper",

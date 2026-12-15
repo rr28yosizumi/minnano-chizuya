@@ -815,5 +815,13 @@
   "raspberry-shake-stationview": "地震計が拾う揺れを地図で見てみよう。",
   "emodnet-map-viewer": "水深や海底の生き物の分布を見比べよう。",
   "rm-akitabase-map": "秋田の基地局を地図で見てみよう。",
-  "shutoko-drive": "ゲームの中の首都高を地図でたどろう。"
+  "shutoko-drive": "ゲームの中の首都高を地図でたどろう。",
+  "bunkyo-city-planning": "文京区の用途地域を地図で見てみよう。",
+  "sumida-city-planning": "墨田区の街づくりを地図で見てみよう。",
+  "kiyose-digimap": "清瀬の通学区域や道路を探してみよう。",
+  "shobara-city-map": "庄原の道路台帳を地図で開いてみよう。",
+  "ichinomiya-138-map": "一宮市の認定市道を地図で探せます。",
+  "konan-city-map": "湖南市の認定路線を見てみよう。",
+  "inabe-inappuru": "いなべ市の河川別の浸水想定を確認。",
+  "yamanashi-city-map": "山梨市の盛土規制区域を確認できます。"
 }
