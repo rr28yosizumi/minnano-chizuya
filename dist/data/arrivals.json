@@ -1,5 +1,18 @@
 [
   {
+    "revision": "github-issue-35-municipal-gis",
+    "ids": [
+      "bunkyo-city-planning",
+      "sumida-city-planning",
+      "kiyose-digimap",
+      "shobara-city-map",
+      "ichinomiya-138-map",
+      "konan-city-map",
+      "inabe-inappuru",
+      "yamanashi-city-map"
+    ]
+  },
+  {
     "revision": "github-issue-33-map-candidates",
     "ids": [
       "rm-akitabase-map",
