@@ -9900,6 +9900,78 @@
       "https://emodnet.ec.europa.eu/geoviewer/",
       "https://emodnet.ec.europa.eu/en/blog-2-june-2024-the-emodnet-map-viewer-your-tool-to-data-discovery",
       "欧州 海底地形 水深 生息地 海洋観測 欧州委員会 レイヤー"
+    ],
+    [
+      "kaga-city-gis",
+      "加賀市地理情報システム",
+      "基本地図",
+      "日本",
+      "国定公園区域・道路・防災",
+      "加賀市の公開地図。国定公園の区域や市道路線網、都市計画、洪水・津波などのハザードをテーマ別に見られる。",
+      "公園区域や規制の境界は概略。詳細は加賀市の案内を確認。",
+      "https://www.sonicweb-asp.jp/kaga/",
+      "https://www.city.kaga.ishikawa.jp/senryaku_tokku/about_us/News/13557.html",
+      "石川 加賀 国定公園 市道路線網 都市計画 洪水 津波 SonicWeb 公開型GIS"
+    ],
+    [
+      "kirishima-city-gis",
+      "霧島市地図情報システム",
+      "基本地図",
+      "日本",
+      "環境規制区域・道路・都市計画",
+      "霧島市の公開地図。騒音などの環境規制区域、用途地域、建築基準法の指定道路や道路台帳をテーマ別に見られる。",
+      "規制や道路の詳細は各テーマの利用条件と市の案内を確認。",
+      "https://www.sonicweb-asp.jp/kirishima/",
+      "https://www.city-kirishima.jp/shido/machizukuri/kenchiku/kakunin/dourozu.html",
+      "鹿児島 霧島 騒音 環境規制 都市計画 指定道路 道路台帳 SonicWeb 公開型GIS"
+    ],
+    [
+      "ikeda-osaka-digital-map",
+      "いけだデジタルマップ（大阪府池田市）",
+      "基本地図",
+      "日本",
+      "観光・公共施設・住居表示",
+      "大阪府池田市の公開地図。観光地や食べ歩き、公共施設、学校区や住居表示をテーマ別に見られる。",
+      "施設の開館状況や情報の更新時点は各提供元の案内を確認。",
+      "https://www.sonicweb-asp.jp/ikeda/",
+      "https://www.sonicweb-asp.jp/ikeda/",
+      "大阪 池田市 観光 まちあるき 学校区 住居表示 公共施設 SonicWeb 公開型GIS"
+    ],
+    [
+      "shibushi-city-map",
+      "志布志市地図サービス",
+      "基本地図",
+      "日本",
+      "公共施設・避難施設",
+      "志布志市の公開地図。公共施設、道の駅、公衆無線LAN、避難所や津波緊急避難施設などを見られる。",
+      "防災情報の詳細や最新情報は志布志市の案内を確認。",
+      "https://www.sonicweb-asp.jp/shibushi_city/",
+      "https://www.sonicweb-asp.jp/shibushi_city/",
+      "鹿児島 志布志市 公共施設 道の駅 避難所 津波 SonicWeb 公開型GIS"
+    ],
+    [
+      "kudamatsu-digital-map",
+      "くだまつデジタルマップ",
+      "基本地図",
+      "日本",
+      "公共施設・観光・暮らし",
+      "下松市の公開地図。公共施設、観光・文化財、医療・介護施設や指定ごみ袋の販売店をテーマ別に見られる。",
+      "施設の営業情報やデータ時点は各提供元の案内を確認。",
+      "https://www.sonicweb-asp.jp/kudamatsu/",
+      "https://www.city.kudamatsu.lg.jp/soumu/jyouhou/digitalmap.html",
+      "山口 下松市 公共施設 医療 介護 観光 文化財 ごみ袋 SonicWeb 公開型GIS"
+    ],
+    [
+      "ibaraki-koga-benri-map",
+      "古河生活べんりMAP",
+      "基本地図",
+      "日本",
+      "公共施設・都市計画・防災",
+      "古河市の公開地図。避難所や子育て・医療の施設に加え、都市計画、道路台帳や洪水ハザードもテーマ別に確認できる。",
+      "地図は参考情報。詳細や利用条件は各テーマの案内を確認。",
+      "https://www.sonicweb-asp.jp/ibaraki-koga/",
+      "https://www.city.ibaraki-koga.lg.jp/soshiki/toshi/1/15589.html",
+      "茨城 古河市 生活 施設 避難所 都市計画 洪水 道路台帳 SonicWeb 公開型GIS"
     ]
   ],
   "platforms": {

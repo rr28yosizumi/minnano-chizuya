@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 825,
+  "count": 831,
   "entries": [
     {
       "id": "gsi",
@@ -9417,6 +9417,66 @@
       "region": "世界",
       "type": "海洋データ・レイヤー",
       "description": "欧州委員会の海洋データ基盤EMODnetの地図。欧州海域を中心に水深、海底生息地、地質などを探せる。世界向けの背景地図もある。"
+    },
+    {
+      "id": "kaga-city-gis",
+      "title": "加賀市地理情報システム",
+      "url": "https://www.sonicweb-asp.jp/kaga/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "国定公園区域・道路・防災",
+      "description": "加賀市の公開地図。国定公園の区域や市道路線網、都市計画、洪水・津波などのハザードをテーマ別に見られる。"
+    },
+    {
+      "id": "kirishima-city-gis",
+      "title": "霧島市地図情報システム",
+      "url": "https://www.sonicweb-asp.jp/kirishima/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "環境規制区域・道路・都市計画",
+      "description": "霧島市の公開地図。騒音などの環境規制区域、用途地域、建築基準法の指定道路や道路台帳をテーマ別に見られる。"
+    },
+    {
+      "id": "ikeda-osaka-digital-map",
+      "title": "いけだデジタルマップ（大阪府池田市）",
+      "url": "https://www.sonicweb-asp.jp/ikeda/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "観光・公共施設・住居表示",
+      "description": "大阪府池田市の公開地図。観光地や食べ歩き、公共施設、学校区や住居表示をテーマ別に見られる。"
+    },
+    {
+      "id": "shibushi-city-map",
+      "title": "志布志市地図サービス",
+      "url": "https://www.sonicweb-asp.jp/shibushi_city/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "公共施設・避難施設",
+      "description": "志布志市の公開地図。公共施設、道の駅、公衆無線LAN、避難所や津波緊急避難施設などを見られる。"
+    },
+    {
+      "id": "kudamatsu-digital-map",
+      "title": "くだまつデジタルマップ",
+      "url": "https://www.sonicweb-asp.jp/kudamatsu/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "公共施設・観光・暮らし",
+      "description": "下松市の公開地図。公共施設、観光・文化財、医療・介護施設や指定ごみ袋の販売店をテーマ別に見られる。"
+    },
+    {
+      "id": "ibaraki-koga-benri-map",
+      "title": "古河生活べんりMAP",
+      "url": "https://www.sonicweb-asp.jp/ibaraki-koga/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "公共施設・都市計画・防災",
+      "description": "古河市の公開地図。避難所や子育て・医療の施設に加え、都市計画、道路台帳や洪水ハザードもテーマ別に確認できる。"
     }
   ]
 }

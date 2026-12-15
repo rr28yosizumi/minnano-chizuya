@@ -1,5 +1,16 @@
 [
   {
+    "revision": "github-issue-36-municipal-gis",
+    "ids": [
+      "kaga-city-gis",
+      "kirishima-city-gis",
+      "ikeda-osaka-digital-map",
+      "shibushi-city-map",
+      "kudamatsu-digital-map",
+      "ibaraki-koga-benri-map"
+    ]
+  },
+  {
     "revision": "github-issue-35-municipal-gis",
     "ids": [
       "bunkyo-city-planning",
