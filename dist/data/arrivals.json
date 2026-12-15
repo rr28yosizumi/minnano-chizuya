@@ -1,5 +1,12 @@
 [
   {
+    "revision": "github-issue-33-map-candidates",
+    "ids": [
+      "rm-akitabase-map",
+      "shutoko-drive"
+    ]
+  },
+  {
     "revision": "github-issue-31-map-candidates",
     "ids": [
       "cruisemapper",
