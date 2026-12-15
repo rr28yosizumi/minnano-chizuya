@@ -810,5 +810,8 @@
   "tsuchiura-city-map": "土浦の都市計画と市道の路線網を探せます。",
   "tsushima-city-map": "対馬の市道網を地図でたどってみましょう。",
   "sasaguri-town-map": "篠栗の観光スポットや公共施設を探せます。",
-  "kutchan-geo-navi": "倶知安の道路台帳図や景観地区を探せます。"
+  "kutchan-geo-navi": "倶知安の道路台帳図や景観地区を探せます。",
+  "cruisemapper": "港を巡る客船の旅程をたどってみよう。",
+  "raspberry-shake-stationview": "地震計が拾う揺れを地図で見てみよう。",
+  "emodnet-map-viewer": "水深や海底の生き物の分布を見比べよう。"
 }

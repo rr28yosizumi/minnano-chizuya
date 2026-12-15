@@ -9744,6 +9744,42 @@
       "https://town.kutchan.geocloud.jp/",
       "https://www.town.kutchan.hokkaido.jp/news/town_administration/5619/",
       "北海道倶知安町 道路台帳 地番図 用途地域 景観地区 洪水 ハザード GeoCloud 自治体公開GIS"
+    ],
+    [
+      "cruisemapper",
+      "CruiseMapper",
+      "航空・船舶",
+      "世界",
+      "クルーズ船・運航情報",
+      "クルーズ船やフェリーを地図で探し、船会社で絞り込んで航路や寄港予定を調べられる。",
+      "船の位置はAIS受信状況に依存する。予定は船会社の公式案内で確認。",
+      "https://www.cruisemapper.com/",
+      "https://www.cruisemapper.com/wiki/1331-cruise-ship-schedule",
+      "クルーズ 客船 フェリー 航路 寄港地 AIS 船会社 旅程"
+    ],
+    [
+      "raspberry-shake-stationview",
+      "Raspberry Shake StationView",
+      "防災・地震",
+      "世界",
+      "市民観測・地震計",
+      "Raspberry Shakeの市民観測網の地震計と最近の地震を重ね、地点ごとの地動を探索できる。",
+      "観測点の分布や稼働状況に地域差がある。公的な緊急地震速報の代わりにはならない。",
+      "https://stationview.raspberryshake.org/",
+      "https://manual.raspberryshake.org/webServices.html",
+      "地震計 市民科学 観測網 地動 波形 震源 リアルタイム"
+    ],
+    [
+      "emodnet-map-viewer",
+      "EMODnet Map Viewer",
+      "気象・海洋",
+      "世界",
+      "海洋データ・レイヤー",
+      "欧州委員会の海洋データ基盤EMODnetの地図。欧州海域を中心に水深、海底生息地、地質などを探せる。世界向けの背景地図もある。",
+      "地域・作成時期・利用条件はレイヤーごとに異なる。実況や航海用の海図ではない。",
+      "https://emodnet.ec.europa.eu/geoviewer/",
+      "https://emodnet.ec.europa.eu/en/blog-2-june-2024-the-emodnet-map-viewer-your-tool-to-data-discovery",
+      "欧州 海底地形 水深 生息地 海洋観測 欧州委員会 レイヤー"
     ]
   ],
   "platforms": {

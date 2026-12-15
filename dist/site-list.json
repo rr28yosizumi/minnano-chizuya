@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 812,
+  "count": 815,
   "entries": [
     {
       "id": "gsi",
@@ -9287,6 +9287,36 @@
       "region": "日本",
       "type": "北海道倶知安町・自治体公式の公開型GIS",
       "description": "倶知安町が公開する地図。道路台帳図、地番図、用途地域・景観地区、ハザード情報などを主題別に閲覧できます。 公開基盤：GeoCloud（自治体の主題別地図をブラウザーで閲覧できる地図公開基盤）。"
+    },
+    {
+      "id": "cruisemapper",
+      "title": "CruiseMapper",
+      "url": "https://www.cruisemapper.com/",
+      "hostname": "www.cruisemapper.com",
+      "category": "航空・船舶",
+      "region": "世界",
+      "type": "クルーズ船・運航情報",
+      "description": "クルーズ船やフェリーを地図で探し、船会社で絞り込んで航路や寄港予定を調べられる。"
+    },
+    {
+      "id": "raspberry-shake-stationview",
+      "title": "Raspberry Shake StationView",
+      "url": "https://stationview.raspberryshake.org/",
+      "hostname": "stationview.raspberryshake.org",
+      "category": "防災・地震",
+      "region": "世界",
+      "type": "市民観測・地震計",
+      "description": "Raspberry Shakeの市民観測網の地震計と最近の地震を重ね、地点ごとの地動を探索できる。"
+    },
+    {
+      "id": "emodnet-map-viewer",
+      "title": "EMODnet Map Viewer",
+      "url": "https://emodnet.ec.europa.eu/geoviewer/",
+      "hostname": "emodnet.ec.europa.eu",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "海洋データ・レイヤー",
+      "description": "欧州委員会の海洋データ基盤EMODnetの地図。欧州海域を中心に水深、海底生息地、地質などを探せる。世界向けの背景地図もある。"
     }
   ]
 }
