@@ -10032,6 +10032,18 @@
       "https://webgis.alandis.jp/shunan35/portal/index.html",
       "https://www.city.shunan.lg.jp/soshiki/37/49003.html",
       "山口県 周南市 自治体GIS ALANDIS 指定道路 道路台帳 住居表示 都市計画"
+    ],
+    [
+      "owid-life-expectancy-map",
+      "Our World in Data｜世界の平均寿命",
+      "地理・シミュレーション",
+      "世界",
+      "人口・健康統計のWeb地図",
+      "国や地域の平均寿命を色分けした世界地図。年を切り替え、国ごとの値や時代による違いを比較できる。英国の非営利団体Global Change Data Labのプロジェクト。",
+      "その年の死亡率に基づく期間平均寿命。時代や地域によって出典・収録範囲が異なる。",
+      "https://ourworldindata.org/grapher/life-expectancy?tab=map",
+      "https://ourworldindata.org/grapher/life-expectancy?tab=map#sources-and-processing",
+      "平均寿命 人口統計 世界 保健 時系列 コロプレス"
     ]
   ],
   "platforms": {

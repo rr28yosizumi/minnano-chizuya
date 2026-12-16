@@ -834,5 +834,6 @@
   "ktgis-land-price-2021": "2021年の地価の変化を見てみよう。",
   "ktgis-web-contour-maker": "等高線の間隔を変えて描いてみよう。",
   "suwa-city-suwanavi": "諏訪の温泉管を地図でたどれます。",
-  "shunan-city-digital-map": "周南の指定道路を地図で見てみよう。"
+  "shunan-city-digital-map": "周南の指定道路を地図で見てみよう。",
+  "owid-life-expectancy-map": "同じ国の平均寿命を年ごとに比べてみませんか？"
 }

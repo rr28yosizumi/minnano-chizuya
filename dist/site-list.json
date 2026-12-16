@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 836,
+  "count": 837,
   "entries": [
     {
       "id": "gsi",
@@ -9527,6 +9527,16 @@
       "region": "日本",
       "type": "指定道路と道路台帳を探せる周南市の地図",
       "description": "山口県周南市がALANDISで公開する地図。建築基準法上の指定道路を種別ごとに見られ、市道路線網・道路台帳、住居表示台帳、都市計画などもテーマ別に閲覧できる。"
+    },
+    {
+      "id": "owid-life-expectancy-map",
+      "title": "Our World in Data｜世界の平均寿命",
+      "url": "https://ourworldindata.org/grapher/life-expectancy?tab=map",
+      "hostname": "ourworldindata.org",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "人口・健康統計のWeb地図",
+      "description": "国や地域の平均寿命を色分けした世界地図。年を切り替え、国ごとの値や時代による違いを比較できる。英国の非営利団体Global Change Data Labのプロジェクト。"
     }
   ]
 }
