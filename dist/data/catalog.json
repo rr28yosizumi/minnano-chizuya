@@ -10020,6 +10020,18 @@
       "https://webgis.alandis.jp/suwa20/portal/",
       "https://www.city.suwa.lg.jp/soshiki/5/4414.html",
       "諏訪市 長野県 すわなび 自治体GIS ALANDIS 温泉台帳 水道 観光 都市計画"
+    ],
+    [
+      "shunan-city-digital-map",
+      "しゅうなんデジタルまっぷ（周南市）",
+      "基本地図",
+      "日本",
+      "指定道路と道路台帳を探せる周南市の地図",
+      "山口県周南市がALANDISで公開する地図。建築基準法上の指定道路を種別ごとに見られ、市道路線網・道路台帳、住居表示台帳、都市計画などもテーマ別に閲覧できる。",
+      "地図は参考図で、申請や取引の根拠には使わず、詳細は周南市の担当課へ。指定道路図は幅員や境界を示さない。",
+      "https://webgis.alandis.jp/shunan35/portal/index.html",
+      "https://www.city.shunan.lg.jp/soshiki/37/49003.html",
+      "山口県 周南市 自治体GIS ALANDIS 指定道路 道路台帳 住居表示 都市計画"
     ]
   ],
   "platforms": {
