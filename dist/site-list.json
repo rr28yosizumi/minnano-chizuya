@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 837,
+  "count": 839,
   "entries": [
     {
       "id": "gsi",
@@ -9537,6 +9537,26 @@
       "region": "世界",
       "type": "人口・健康統計のWeb地図",
       "description": "国や地域の平均寿命を色分けした世界地図。年を切り替え、国ごとの値や時代による違いを比較できる。英国の非営利団体Global Change Data Labのプロジェクト。"
+    },
+    {
+      "id": "riyadh-isometric",
+      "title": "Riyadh Isometric",
+      "url": "https://www.ahmedgalal.com/riyadh-isometric/",
+      "hostname": "www.ahmedgalal.com",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "リヤドの立体風イラスト地図",
+      "description": "Ahmed Galalが公開するサウジアラビア・リヤドの立体風イラスト地図。キングダムセンターやディルイーヤのアット・トゥライフ地区など、名所を選んで街並みへ移動できる。"
+    },
+    {
+      "id": "hfn-maps-india",
+      "title": "HFN Maps · Agriculture in India",
+      "url": "https://maps.hfn.ag/",
+      "hostname": "maps.hfn.ag",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "インドの作物・農産物市場の地図",
+      "description": "Harvesting Farmer Network（HFN）が運営するインドの農業地図。地区ごとの主要作物を作付け年で切り替え、農産物市場（mandi）の位置を重ねて見られる。"
     }
   ]
 }

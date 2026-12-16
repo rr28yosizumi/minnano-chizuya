@@ -1,5 +1,12 @@
 [
   {
+    "revision": "local-2026-12-16",
+    "ids": [
+      "riyadh-isometric",
+      "hfn-maps-india"
+    ]
+  },
+  {
     "revision": "github-issue-48-owid-life-expectancy",
     "ids": [
       "owid-life-expectancy-map"
