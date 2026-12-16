@@ -10044,6 +10044,30 @@
       "https://ourworldindata.org/grapher/life-expectancy?tab=map",
       "https://ourworldindata.org/grapher/life-expectancy?tab=map#sources-and-processing",
       "平均寿命 人口統計 世界 保健 時系列 コロプレス"
+    ],
+    [
+      "riyadh-isometric",
+      "Riyadh Isometric",
+      "街並み・3D",
+      "世界",
+      "リヤドの立体風イラスト地図",
+      "Ahmed Galalが公開するサウジアラビア・リヤドの立体風イラスト地図。キングダムセンターやディルイーヤのアット・トゥライフ地区など、名所を選んで街並みへ移動できる。",
+      "地理データや航空・衛星画像を参照した生成イラスト。建物や道路の形状・位置は実測ではなく、移動や測量には使えない。",
+      "https://www.ahmedgalal.com/riyadh-isometric/",
+      "https://www.ahmedgalal.com/riyadh-isometric/ATTRIBUTION.html",
+      "サウジアラビア リヤド ディルイーヤ アイソメトリック イラスト 街並み Ahmed Galal OSM"
+    ],
+    [
+      "hfn-maps-india",
+      "HFN Maps · Agriculture in India",
+      "地理・シミュレーション",
+      "世界",
+      "インドの作物・農産物市場の地図",
+      "Harvesting Farmer Network（HFN）が運営するインドの農業地図。地区ごとの主要作物を作付け年で切り替え、農産物市場（mandi）の位置を重ねて見られる。",
+      "公開地図は登録不要。一部のレポート・機能には利用枠やログインが必要。データの時点・範囲はレイヤーによって異なり、農地の輪郭は法的な境界ではない。",
+      "https://maps.hfn.ag/",
+      "https://maps.hfn.ag/terms",
+      "インド 農業 作物 農地 農産物市場 マンディ mandi 土壌 UPAg HFN"
     ]
   ],
   "platforms": {
