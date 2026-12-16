@@ -10008,6 +10008,18 @@
       "https://ktgis.net/service/webcontour/index.html",
       "https://ktgis.net/service/index.html",
       "等高線 標高 地形 標高タイル 国土地理院 谷謙二研究室 KTGIS"
+    ],
+    [
+      "suwa-city-suwanavi",
+      "すわなび（諏訪市公開型GIS）",
+      "基本地図",
+      "日本",
+      "温泉台帳も見られる諏訪市の地図",
+      "長野県諏訪市の公開型GIS。水道・温泉台帳の管路や、観光スポット、都市計画、防災情報などをテーマ別に閲覧できる。",
+      "閲覧前に利用条件の確認が必要。台帳は概略位置を示す参考図で、証明や現地確認の代わりには使えない。",
+      "https://webgis.alandis.jp/suwa20/portal/",
+      "https://www.city.suwa.lg.jp/soshiki/5/4414.html",
+      "諏訪市 長野県 すわなび 自治体GIS ALANDIS 温泉台帳 水道 観光 都市計画"
     ]
   ],
   "platforms": {

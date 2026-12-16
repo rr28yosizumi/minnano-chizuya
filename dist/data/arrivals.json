@@ -1,5 +1,11 @@
 [
   {
+    "revision": "github-issue-45-suwanavi",
+    "ids": [
+      "suwa-city-suwanavi"
+    ]
+  },
+  {
     "revision": "github-issue-37-ktgis-tools",
     "ids": [
       "ktgis-population-growth-density",

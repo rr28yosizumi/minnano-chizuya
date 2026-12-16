@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 834,
+  "count": 835,
   "entries": [
     {
       "id": "gsi",
@@ -9507,6 +9507,16 @@
       "region": "日本",
       "type": "表示範囲から等高線を描く",
       "description": "谷謙二研究室のWebツール。国土地理院の標高タイルをもとに、表示範囲と間隔を指定して等高線を地図上に描ける。"
+    },
+    {
+      "id": "suwa-city-suwanavi",
+      "title": "すわなび（諏訪市公開型GIS）",
+      "url": "https://webgis.alandis.jp/suwa20/portal/",
+      "hostname": "webgis.alandis.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "温泉台帳も見られる諏訪市の地図",
+      "description": "長野県諏訪市の公開型GIS。水道・温泉台帳の管路や、観光スポット、都市計画、防災情報などをテーマ別に閲覧できる。"
     }
   ]
 }
