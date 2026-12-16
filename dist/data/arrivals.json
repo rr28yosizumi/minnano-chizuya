@@ -1,5 +1,11 @@
 [
   {
+    "revision": "github-issue-48-owid-life-expectancy",
+    "ids": [
+      "owid-life-expectancy-map"
+    ]
+  },
+  {
     "revision": "github-issue-45-shunan",
     "ids": [
       "shunan-city-digital-map"
