@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 835,
+  "count": 836,
   "entries": [
     {
       "id": "gsi",
@@ -9517,6 +9517,16 @@
       "region": "日本",
       "type": "温泉台帳も見られる諏訪市の地図",
       "description": "長野県諏訪市の公開型GIS。水道・温泉台帳の管路や、観光スポット、都市計画、防災情報などをテーマ別に閲覧できる。"
+    },
+    {
+      "id": "shunan-city-digital-map",
+      "title": "しゅうなんデジタルまっぷ（周南市）",
+      "url": "https://webgis.alandis.jp/shunan35/portal/index.html",
+      "hostname": "webgis.alandis.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "指定道路と道路台帳を探せる周南市の地図",
+      "description": "山口県周南市がALANDISで公開する地図。建築基準法上の指定道路を種別ごとに見られ、市道路線網・道路台帳、住居表示台帳、都市計画などもテーマ別に閲覧できる。"
     }
   ]
 }

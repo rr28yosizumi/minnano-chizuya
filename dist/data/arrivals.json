@@ -1,5 +1,11 @@
 [
   {
+    "revision": "github-issue-45-shunan",
+    "ids": [
+      "shunan-city-digital-map"
+    ]
+  },
+  {
     "revision": "github-issue-45-suwanavi",
     "ids": [
       "suwa-city-suwanavi"
