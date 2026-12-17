@@ -1,5 +1,11 @@
 [
   {
+    "revision": "local-2026-12-17",
+    "ids": [
+      "flightaware"
+    ]
+  },
+  {
     "revision": "local-2026-12-16",
     "ids": [
       "riyadh-isometric",
