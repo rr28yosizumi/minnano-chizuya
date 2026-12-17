@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 839,
+  "count": 840,
   "entries": [
     {
       "id": "gsi",
@@ -9557,6 +9557,16 @@
       "region": "世界",
       "type": "インドの作物・農産物市場の地図",
       "description": "Harvesting Farmer Network（HFN）が運営するインドの農業地図。地区ごとの主要作物を作付け年で切り替え、農産物市場（mandi）の位置を重ねて見られる。"
+    },
+    {
+      "id": "flightaware",
+      "title": "FlightAware",
+      "url": "https://ja.flightaware.com/",
+      "hostname": "ja.flightaware.com",
+      "category": "航空・船舶",
+      "region": "世界",
+      "type": "航空便の運航状況と世界の航空交通地図",
+      "description": "FlightAwareが提供する民間航空のフライト情報サービス。便名や路線から運航状況を調べられ、トップページの地図では航空便・空港と気象情報を一緒に見られる。"
     }
   ]
 }

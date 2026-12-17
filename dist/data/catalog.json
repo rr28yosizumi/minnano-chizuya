@@ -10068,6 +10068,18 @@
       "https://maps.hfn.ag/",
       "https://maps.hfn.ag/terms",
       "インド 農業 作物 農地 農産物市場 マンディ mandi 土壌 UPAg HFN"
+    ],
+    [
+      "flightaware",
+      "FlightAware",
+      "航空・船舶",
+      "世界",
+      "航空便の運航状況と世界の航空交通地図",
+      "FlightAwareが提供する民間航空のフライト情報サービス。便名や路線から運航状況を調べられ、トップページの地図では航空便・空港と気象情報を一緒に見られる。",
+      "公開地図の閲覧はログイン不要。表示はすべての便を網羅せず、遅延や欠測もある。搭乗や運航の判断は航空会社・空港の案内を確認。",
+      "https://ja.flightaware.com/",
+      "https://www.flightaware.com/about/terms-of-use/",
+      "航空 航空便 空港 フライト 運航状況 気象 FlightAware"
     ]
   ],
   "platforms": {
