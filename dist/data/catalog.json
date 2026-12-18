@@ -10080,6 +10080,18 @@
       "https://ja.flightaware.com/",
       "https://www.flightaware.com/about/terms-of-use/",
       "航空 航空便 空港 フライト 運航状況 気象 FlightAware"
+    ],
+    [
+      "hkd-snowplow",
+      "北海道開発局除雪情報システム",
+      "インフラ・通信",
+      "日本",
+      "国の道路管理機関が提供する除雪作業地図",
+      "国土交通省北海道開発局が管理する高速道路と国道の除雪作業状況を、地域別に地図で確認できる。作業中の区間と完了後の経過時間を色分けし、作業状況は10分間隔で更新される。",
+      "対象は北海道開発局の管理路線のみ。除雪後も積雪が残る場合があり、表示は道路の安全や通行可否を保証しない。",
+      "https://info-road.hdb.hkd.mlit.go.jp/snowplow/",
+      "https://www.hkd.mlit.go.jp/",
+      "北海道 除雪 雪道 国道 冬期道路 北海道開発局 Leaflet"
     ]
   ],
   "platforms": {
