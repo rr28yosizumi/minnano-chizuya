@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 840,
+  "count": 841,
   "entries": [
     {
       "id": "gsi",
@@ -9567,6 +9567,16 @@
       "region": "世界",
       "type": "航空便の運航状況と世界の航空交通地図",
       "description": "FlightAwareが提供する民間航空のフライト情報サービス。便名や路線から運航状況を調べられ、トップページの地図では航空便・空港と気象情報を一緒に見られる。"
+    },
+    {
+      "id": "hkd-snowplow",
+      "title": "北海道開発局除雪情報システム",
+      "url": "https://info-road.hdb.hkd.mlit.go.jp/snowplow/",
+      "hostname": "info-road.hdb.hkd.mlit.go.jp",
+      "category": "インフラ・通信",
+      "region": "日本",
+      "type": "国の道路管理機関が提供する除雪作業地図",
+      "description": "国土交通省北海道開発局が管理する高速道路と国道の除雪作業状況を、地域別に地図で確認できる。作業中の区間と完了後の経過時間を色分けし、作業状況は10分間隔で更新される。"
     }
   ]
 }
