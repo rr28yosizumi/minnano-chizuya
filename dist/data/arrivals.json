@@ -1,5 +1,11 @@
 [
   {
+    "revision": "local-2026-12-19",
+    "ids": [
+      "chizu-puzzle"
+    ]
+  },
+  {
     "revision": "local-2026-12-18",
     "ids": [
       "hkd-snowplow"

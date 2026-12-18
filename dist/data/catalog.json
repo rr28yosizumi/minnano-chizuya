@@ -10092,6 +10092,18 @@
       "https://info-road.hdb.hkd.mlit.go.jp/snowplow/",
       "https://www.hkd.mlit.go.jp/",
       "北海道 除雪 雪道 国道 冬期道路 北海道開発局 Leaflet"
+    ],
+    [
+      "chizu-puzzle",
+      "地図パズル製作所",
+      "地図で遊ぶ",
+      "世界",
+      "地形図などを組み合わせるブラウザー地図パズル",
+      "世界地図や都道府県、観光地などの地図を四角いピースで組み立てる。広島県の「因島」では、等高線や道路、海岸線を手がかりに遊べる。運営は株式会社日本ユニテック。",
+      "「因島」はログインなしで開始できる。ランキング参加やプレイ記録の管理にはログインが必要。",
+      "https://chizu-puzzle.com/",
+      "https://chizu-puzzle.com/about/",
+      "地図パズル 因島 尾道 瀬戸内海 地理院地図 ジグソーパズル 日本ユニテック"
     ]
   ],
   "platforms": {
@@ -11259,6 +11271,9 @@
     },
     "suzuka-city-map": {
       "web": "https://www.sonicweb-asp.jp/city_suzuka/"
+    },
+    "chizu-puzzle": {
+      "web": "https://chizu-puzzle.com/"
     }
   }
 }

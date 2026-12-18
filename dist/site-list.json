@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 841,
+  "count": 842,
   "entries": [
     {
       "id": "gsi",
@@ -9577,6 +9577,19 @@
       "region": "日本",
       "type": "国の道路管理機関が提供する除雪作業地図",
       "description": "国土交通省北海道開発局が管理する高速道路と国道の除雪作業状況を、地域別に地図で確認できる。作業中の区間と完了後の経過時間を色分けし、作業状況は10分間隔で更新される。"
+    },
+    {
+      "id": "chizu-puzzle",
+      "title": "地図パズル製作所",
+      "url": "https://chizu-puzzle.com/",
+      "hostname": "chizu-puzzle.com",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "地形図などを組み合わせるブラウザー地図パズル",
+      "description": "世界地図や都道府県、観光地などの地図を四角いピースで組み立てる。広島県の「因島」では、等高線や道路、海岸線を手がかりに遊べる。運営は株式会社日本ユニテック。",
+      "platforms": {
+        "web": "https://chizu-puzzle.com/"
+      }
     }
   ]
 }
