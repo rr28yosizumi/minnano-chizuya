@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 842,
+  "count": 843,
   "entries": [
     {
       "id": "gsi",
@@ -9589,6 +9589,19 @@
       "description": "世界地図や都道府県、観光地などの地図を四角いピースで組み立てる。広島県の「因島」では、等高線や道路、海岸線を手がかりに遊べる。運営は株式会社日本ユニテック。",
       "platforms": {
         "web": "https://chizu-puzzle.com/"
+      }
+    },
+    {
+      "id": "gapminder-tools",
+      "title": "Gapminder Tools",
+      "url": "https://www.gapminder.org/tools/",
+      "hostname": "www.gapminder.org",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "人口・所得・平均寿命などの国別統計を年ごとに比較",
+      "description": "スウェーデンの独立財団Gapminderによる統計可視化。地図では国別の人口などを円の大きさで表示し、年スライダーで変化を比べられる。バブルチャートや順位表示にも切り替えられる。",
+      "platforms": {
+        "web": "https://www.gapminder.org/tools/"
       }
     }
   ]
