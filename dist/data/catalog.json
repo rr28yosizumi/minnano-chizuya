@@ -10104,6 +10104,18 @@
       "https://chizu-puzzle.com/",
       "https://chizu-puzzle.com/about/",
       "地図パズル 因島 尾道 瀬戸内海 地理院地図 ジグソーパズル 日本ユニテック"
+    ],
+    [
+      "gapminder-tools",
+      "Gapminder Tools",
+      "地理・シミュレーション",
+      "世界",
+      "人口・所得・平均寿命などの国別統計を年ごとに比較",
+      "スウェーデンの独立財団Gapminderによる統計可視化。地図では国別の人口などを円の大きさで表示し、年スライダーで変化を比べられる。バブルチャートや順位表示にも切り替えられる。",
+      "無料で閲覧でき、ログイン不要。指標によって対象年・出典・推計の扱いが異なる。",
+      "https://www.gapminder.org/tools/",
+      "https://www.gapminder.org/about/",
+      "Gapminder 人口 所得 平均寿命 世界統計 時系列 バブルチャート"
     ]
   ],
   "platforms": {
@@ -11274,6 +11286,9 @@
     },
     "chizu-puzzle": {
       "web": "https://chizu-puzzle.com/"
+    },
+    "gapminder-tools": {
+      "web": "https://www.gapminder.org/tools/"
     }
   }
 }
