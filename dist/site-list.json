@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 843,
+  "count": 844,
   "entries": [
     {
       "id": "gsi",
@@ -9602,6 +9602,19 @@
       "description": "スウェーデンの独立財団Gapminderによる統計可視化。地図では国別の人口などを円の大きさで表示し、年スライダーで変化を比べられる。バブルチャートや順位表示にも切り替えられる。",
       "platforms": {
         "web": "https://www.gapminder.org/tools/"
+      }
+    },
+    {
+      "id": "mom-metric-world-mapping",
+      "title": "MoM: Metric World Mapping on Maps",
+      "url": "https://nianticspatial.github.io/mom/",
+      "hostname": "nianticspatial.github.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "街歩き映像から復元した3Dと道路地図を並べて再生",
+      "description": "Niantic Spatialなどの研究デモ。既存の2D道路地図を手がかりに単眼映像から実寸スケールの3Dを復元し、地図上に位置を合わせる。World Tourでは銀座や中目黒などの収録済み事例を切り替え、3Dと地図上の軌跡を見比べられる。",
+      "platforms": {
+        "web": "https://nianticspatial.github.io/mom/"
       }
     }
   ]
