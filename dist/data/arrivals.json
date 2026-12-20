@@ -1,5 +1,12 @@
 [
   {
+    "revision": "local-2026-12-20",
+    "ids": [
+      "noaa-nowcoast",
+      "globalbuildingatlas"
+    ]
+  },
+  {
     "revision": "local-2026-12-19",
     "ids": [
       "chizu-puzzle",

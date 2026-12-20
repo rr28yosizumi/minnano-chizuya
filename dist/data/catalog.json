@@ -10128,6 +10128,30 @@
       "https://nianticspatial.github.io/mom/",
       "https://arxiv.org/abs/2612.28885",
       "Niantic Spatial 3D復元 位置推定 単眼SLAM 街歩き 銀座 中目黒"
+    ],
+    [
+      "noaa-nowcoast",
+      "NOAA nowCOAST",
+      "気象・海洋",
+      "世界",
+      "米国沿岸の気象・海洋観測と予報",
+      "米国海洋大気庁（NOAA）の公開地図。米国沿岸を中心に、気象レーダー、衛星画像、警報、水位などを重ねて確認できる。",
+      "閲覧は無料・ログイン不要。観測値とモデル予測を区別し、航行判断には公式の海図や最新の警報も確認する。",
+      "https://nowcoast.noaa.gov/",
+      "https://oceanservice.noaa.gov/facts/nowcoast.html",
+      "NOAA NOS 米国 米沿岸 気象 海洋 レーダー 潮位 水位 予報 警報"
+    ],
+    [
+      "globalbuildingatlas",
+      "GlobalBuildingAtlas",
+      "街並み・3D",
+      "世界",
+      "衛星画像から推定した世界の3D建物",
+      "ミュンヘン工科大学の研究ビューア。複数のデータ源を統合した建物の輪郭に、主に2019年の衛星画像から推定した高さを組み合わせ、簡略化した立体モデル（LoD1）で表示する。和歌山やミュンヘンなどの都市を選べる。",
+      "閲覧には利用条件への同意が必要。機械学習による推定のため、誤差や欠落があり、現在の建物状況とは異なる。データの再利用条件は公式の利用規約を参照。",
+      "https://tubvsig-so2sat-vm1.srv.mwn.de/",
+      "https://essd.copernicus.org/articles/17/6647/2025/",
+      "TUM 3D建物 LoD1 衛星画像 建物高さ 和歌山 ミュンヘン"
     ]
   ],
   "platforms": {
@@ -11304,6 +11328,12 @@
     },
     "mom-metric-world-mapping": {
       "web": "https://nianticspatial.github.io/mom/"
+    },
+    "noaa-nowcoast": {
+      "web": "https://nowcoast.noaa.gov/"
+    },
+    "globalbuildingatlas": {
+      "web": "https://tubvsig-so2sat-vm1.srv.mwn.de/"
     }
   }
 }
