@@ -10116,6 +10116,18 @@
       "https://www.gapminder.org/tools/",
       "https://www.gapminder.org/about/",
       "Gapminder 人口 所得 平均寿命 世界統計 時系列 バブルチャート"
+    ],
+    [
+      "mom-metric-world-mapping",
+      "MoM: Metric World Mapping on Maps",
+      "地図づくり・開発",
+      "世界",
+      "街歩き映像から復元した3Dと道路地図を並べて再生",
+      "Niantic Spatialなどの研究デモ。既存の2D道路地図を手がかりに単眼映像から実寸スケールの3Dを復元し、地図上に位置を合わせる。World Tourでは銀座や中目黒などの収録済み事例を切り替え、3Dと地図上の軌跡を見比べられる。",
+      "公開デモはログイン不要。収録済みの例を再生するもので、任意の場所のライブ再構築や映像アップロードには対応しない。",
+      "https://nianticspatial.github.io/mom/",
+      "https://arxiv.org/abs/2612.28885",
+      "Niantic Spatial 3D復元 位置推定 単眼SLAM 街歩き 銀座 中目黒"
     ]
   ],
   "platforms": {
@@ -11289,6 +11301,9 @@
     },
     "gapminder-tools": {
       "web": "https://www.gapminder.org/tools/"
+    },
+    "mom-metric-world-mapping": {
+      "web": "https://nianticspatial.github.io/mom/"
     }
   }
 }
