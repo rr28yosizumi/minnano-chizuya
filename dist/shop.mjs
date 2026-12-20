@@ -1,6 +1,7 @@
 import { openBook, closeBook, restoreShelf } from "./reader.mjs";
 import { createPortrait } from "./lyuka.mjs";
-import { createSelector, japanDay, untilMidnight, themes } from "./daily.mjs";
+import { createSelector, japanDay, untilMidnight } from "./daily.mjs";
+import { createFeed } from "./feed.mjs";
 import {
   CatalogRepository,
   SearchService,
@@ -80,7 +81,7 @@ let catalog,
   arrivals,
   recommendations,
   selectDaily,
-  dailyThemes = themes,
+  seasonalConfig,
   current,
   params,
   shown = pageSize;
@@ -340,142 +341,188 @@ function showBook(trigger) {
 
 // Only the mounted homepage owns a timer and global visibility listeners.
 let stopCarousel;
-function enableRotation(section, advance) {
-  const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  const control = button("", () => {
-    paused = !paused;
-    update();
-  }, "atlas-play");
-  let paused = motion.matches;
-  let timer;
-  let visible = false;
-  let hovering = false;
-  let touching = false;
-  function update() {
-    clearTimeout(timer);
-    control.textContent = paused ? "▶" : "Ⅱ";
-    control.ariaLabel = paused ? "自動送りを再開" : "自動送りを一時停止";
-    control.title = control.ariaLabel;
-    if (paused || !visible || document.hidden || hovering || touching ||
-        section.querySelector(":focus-visible:not(.atlas-play)") ||
-        document.querySelector("#reader").open) return;
-    timer = setTimeout(() => {
-      advance();
-      update();
-    }, 8000);
-  }
-  const observer = new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
-    update();
-  });
-  observer.observe(section);
-  section.append(control);
-  const controller = new AbortController();
-  const options = {signal: controller.signal};
-  section.addEventListener("pointerenter", e => { hovering = e.pointerType === "mouse"; update(); });
-  section.addEventListener("pointerleave", () => { hovering = false; update(); });
-  section.addEventListener("touchstart", () => { touching = true; update(); }, {passive:true});
-  for (const event of ["touchend", "touchcancel"]) {
-    section.addEventListener(event, () => { touching = false; update(); });
-  }
-  section.addEventListener("focusin", update);
-  section.addEventListener("focusout", () => queueMicrotask(update));
-  document.addEventListener("visibilitychange", update, options);
-  document.querySelector("#reader").addEventListener("close", update, options);
-  motion.addEventListener("change", () => { paused = motion.matches; update(); }, options);
-  update();
-  return () => {
-    controller.abort();
-    observer.disconnect();
-    clearTimeout(timer);
-  };
-}
-
 function showcase(host, clerkPortrait) {
   const line = host.querySelector(".line");
   const rail = node("div", "atlas-rail");
-  const position = node("span", "atlas-index");
-  const title = node("h2", "atlas-title", "今日のおすすめ", position);
+  rail.tabIndex = 0;
+  rail.setAttribute("aria-label", "おすすめの地図を縦にスクロール");
+  const title = node("h2", "atlas-title", "リュカのおすすめ");
+  const end = node("div", "atlas-end");
   const section = node("section", "atlas-show", title, rail);
-  section.setAttribute("aria-label", "今日のおすすめ");
-  section.setAttribute("aria-roledescription", "カルーセル");
-  let slides = [], daily, displayedDay;
-  let selected = 0;
-  function selectSlide(index) {
-    selected = index;
-    position.textContent = (index + 1) + " / " + slides.length;
-    slides.forEach((slide, i) => { slide.inert = i !== index; });
-    const entry = daily[index];
-    // Finish any temporary favourite reaction before writing the new line.
-    clerkPortrait.setState("welcome");
-    line.textContent = recommendations[entry.id] || `「${entry.title.split("｜")[0]}」を開いてみませんか？`;
+  section.setAttribute("aria-label", "リュカのおすすめ");
+  const reader = document.querySelector("#reader");
+  const events = new AbortController();
+  const options = {signal: events.signal};
+  const byId = new Map(catalog.entries.map(e => [e.id, e]));
+  const fresh = arrivals.flatMap(group => group.ids).slice(0, 24);
+  const sessionKey = "map-atlas-feed-v2", recentKey = "map-atlas-feed-recent-v1";
+  let feed, slides = [], displayedDay, selected = -1, introduced = -1, settled, midnight, restoring = false;
+  let recent = [];
+  try {
+    const saved = JSON.parse(storage.getItem(recentKey) || "[]");
+    if (Array.isArray(saved)) recent = saved.filter(id => byId.has(id)).slice(-100);
+  } catch {}
+  function save() {
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({day: displayedDay, order: feed.sequence, selectedId: feed.sequence[selected]}));
+    } catch {}
   }
-  function go(index) {
-    const next = (index + slides.length) % slides.length;
-    rail.scrollTo({left: next * rail.clientWidth, behavior: "auto"});
+  function selectSlide(index) {
+    if (!slides[index] || selected === index) return;
+    slides[selected]?.removeAttribute("data-active");
+    selected = index;
+    slides[index].setAttribute("data-active", "");
+    save();
+  }
+  function introduce(index) {
+    if (!slides[index] || introduced === index) return;
+    introduced = index;
+    const entry = byId.get(feed.sequence[index]);
+    clerkPortrait.setState(index === 0 || fresh.includes(entry.id) ? "recommend" : "idle");
+    line.textContent = recommendations[entry.id] || `「${entry.title.split("｜")[0]}」を開いてみませんか？`;
+    recent = [...recent.filter(id => id !== entry.id), entry.id].slice(-100);
+    try { storage.setItem(recentKey, JSON.stringify(recent)); } catch {}
+    save();
   }
   function makeSlide(entry, i) {
     const book = bookCard(entry);
     const label = book.querySelector(".book-label");
-    label.prepend(node("strong", "daily-index", dailyThemes[i] ?? entry.category));
+    label.prepend(node("strong", "daily-index", i === 0 ? "今日の一冊" : entry.category));
     const slide = node("div", "atlas-page daily-book", book);
-    slide.setAttribute("role", "group");
-    slide.setAttribute("aria-label", (i + 1) + "冊目　" + entry.title);
-    return slide;
+    slides.push(slide);
+    rail.insertBefore(slide, end);
   }
-  const prev = button("‹", () => go(selected - 1), "atlas-prev");
-  const next = button("›", () => go(selected + 1), "atlas-next");
+  function appendBatch() {
+    const start = slides.length;
+    for (let i = start; i < start + 12; i++) {
+      const entry = byId.get(feed.sequence[i]) || feed.next();
+      if (!entry) break;
+      makeSlide(entry, i);
+    }
+    end.replaceChildren();
+    if (slides.length === catalog.entries.length) {
+      end.append(node("p", "", "すべての地図を紹介しました。"),
+        button("もう一度めぐる", () => reset(japanDay(), false), "atlas-restart"));
+    } else {
+      end.append(button("もっと見る", appendBatch, "atlas-more"));
+    }
+    save();
+  }
+  function go(index) {
+    if (index >= slides.length && slides.length < catalog.entries.length) appendBatch();
+    const target = Math.max(0, Math.min(index, slides.length - 1));
+    const slide = slides[target];
+    if (slide) {
+      selectSlide(target);
+      rail.scrollTo({top: slide.offsetTop, behavior: "instant"});
+      scheduleIntroduction();
+    }
+  }
+  const prev = button("↑", () => go(selected - 1), "atlas-prev");
+  const next = button("↓", () => go(selected + 1), "atlas-next");
   prev.ariaLabel = "前のおすすめ";
   next.ariaLabel = "次のおすすめ";
-  section.append(prev, next);
-  section.addEventListener("keydown", ev => {
-    if (!["ArrowLeft", "ArrowRight"].includes(ev.key)) return;
+  const controls = node("div", "atlas-controls", prev, node("span", "", "スクロールで次の地図"), next);
+  const shortcuts = node("div", "atlas-shortcuts");
+  function jumpTo(selector) {
+    const target = main.querySelector(selector);
+    if (!target) return;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: "start", behavior: "instant"});
+  }
+  shortcuts.append(button("地図を検索", () => jumpTo(".home-tools #search"), "atlas-search"),
+    button("本棚を見る", () => jumpTo(".guide-shelf.categories"), "atlas-shelves"));
+  section.append(controls, shortcuts);
+  rail.addEventListener("keydown", ev => {
+    if (ev.target !== rail || !["ArrowUp", "ArrowDown"].includes(ev.key)) return;
     ev.preventDefault();
-    go(selected + (ev.key === "ArrowLeft" ? -1 : 1));
-    (ev.key === "ArrowLeft" ? prev : next).focus({preventScroll:true});
+    go(selected + (ev.key === "ArrowUp" ? -1 : 1));
   });
-  // Introduce only the book that settles into view, even when wrapping.
-  function introduceVisibleBook() {
-    if (!rail.isConnected) return;
-    const index = Math.round(rail.scrollLeft / rail.clientWidth);
-    if (slides[index] && index !== selected) selectSlide(index);
+  function visibleIndex() {
+    // Fixed card aspect ratio makes a nearest-page lookup independent of content.
+    const first = slides[0], second = slides[1];
+    if (!second) return 0;
+    return Math.max(0, Math.min(slides.length - 1, Math.round(rail.scrollTop / (second.offsetTop - first.offsetTop))));
   }
-  if ("onscrollend" in rail) {
-    rail.addEventListener("scrollend", introduceVisibleBook);
-  } else {
-    let settled;
-    rail.addEventListener("scroll", () => {
-      clearTimeout(settled);
-      settled = setTimeout(introduceVisibleBook, 100);
-    }, {passive:true});
+  function scheduleIntroduction() {
+    clearTimeout(settled);
+    settled = setTimeout(() => {
+      if (!rail.isConnected || reader.open) return;
+      introduce(selected);
+      if (selected >= slides.length - 3 && slides.length < catalog.entries.length) appendBatch();
+    }, 180);
   }
-  const reader = document.querySelector("#reader");
-  const events = new AbortController();
-  const options = {signal:events.signal};
-  let midnight;
+  rail.addEventListener("scroll", () => {
+    if (restoring || reader.open) return;
+    selectSlide(visibleIndex());
+    scheduleIntroduction();
+  }, {passive: true});
+  // Capture the clicked cover before the global link handler opens the reader.
+  // A partly visible next book may be clicked before scrolling has settled.
+  rail.addEventListener("click", ev => {
+    const detail = ev.target.closest("a[href]");
+    if (!detail || detail.target === "_blank" || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey ||
+        new URL(detail.href).searchParams.get("page") !== "detail") return;
+    const index = slides.indexOf(detail.closest(".daily-book"));
+    if (index < 0) return;
+    clearTimeout(settled);
+    go(index);
+    clearTimeout(settled);
+    introduce(index);
+  }, {capture: true});
+  const observer = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting && !restoring && slides.length < catalog.entries.length) appendBatch();
+  }, {root: rail, rootMargin: "0px 0px 100px 0px"});
+  observer.observe(end);
+  const resize = new ResizeObserver(() => {
+    if (!restoring && selected >= 0) go(selected);
+  });
+  resize.observe(rail);
+  function reset(day, restore) {
+    restoring = true;
+    clearTimeout(settled);
+    displayedDay = day;
+    let saved;
+    try { if (restore) saved = JSON.parse(sessionStorage.getItem(sessionKey)); } catch {}
+    const first = selectDaily(day)[0];
+    const order = saved?.day === day && Array.isArray(saved.order) && saved.order[0] === first?.id
+      ? saved.order : (first ? [first.id] : []);
+    const month = new Date(day * 86400000).getUTCMonth();
+    const season = ["winter", "spring", "summer", "autumn"][Math.floor(((month + 1) % 12) / 3)];
+    feed = createFeed(catalog.entries, {order, recent, fresh, seasonal: seasonalConfig?.[season]});
+    const target = order === saved?.order ? Math.max(0, feed.sequence.indexOf(saved.selectedId)) : 0;
+    slides = [];
+    selected = -1;
+    introduced = -1;
+    rail.replaceChildren(end);
+    do { appendBatch(); } while (slides.length <= target && slides.length < catalog.entries.length);
+    selectSlide(target);
+    introduce(target);
+    requestAnimationFrame(() => {
+      if (!events.signal.aborted) {
+        go(target);
+        restoring = false;
+      }
+    });
+  }
   function refreshDay() {
     clearTimeout(midnight);
-    const now = +new Date();
+    const now = +new Date(), day = japanDay(now);
     midnight = setTimeout(refreshDay, untilMidnight(now));
-    const day = japanDay(now);
-    // Keep the originating cover in place until the reader finishes closing.
-    if (day === displayedDay || reader.open || (displayedDay != null && document.hidden)) return;
-    displayedDay = day;
-    daily = selectDaily(day);
-    slides = daily.map(makeSlide);
-    rail.replaceChildren(...slides);
-    rail.scrollTo({left:0, behavior:"instant"});
-    selectSlide(0);
+    // A visitor already browsing can finish without losing their place at midnight.
+    if (day === displayedDay || reader.open || (displayedDay != null && (document.hidden || selected > 0))) return;
+    reset(day, displayedDay == null);
   }
   refreshDay();
   document.addEventListener("visibilitychange", refreshDay, options);
   window.addEventListener("pageshow", refreshDay, options);
   reader.addEventListener("close", refreshDay, options);
-  const stopRotation = enableRotation(section, () => go(selected + 1));
   stopCarousel = () => {
     clearTimeout(midnight);
+    clearTimeout(settled);
     events.abort();
-    stopRotation();
+    observer.disconnect();
+    resize.disconnect();
   };
   return section;
 }
@@ -490,7 +537,9 @@ function homeShelf(title, kind, items, more) {
     move.ariaLabel = title + (direction < 0 ? "を左に移動" : "を右に移動");
     header.append(move);
   }
-  return node("section", "wrap shelf-section " + kind, header, shelf);
+  const section = node("section", "wrap shelf-section " + kind, header, shelf);
+  if (kind.includes("categories")) section.tabIndex = -1;
+  return section;
 }
 
 function guideBook(category, title, index, href, caption, label) {
@@ -1079,10 +1128,11 @@ try {
   try {
     if (!dailyConfig) throw Error("選書設定を取得できませんでした");
     selectDaily = createSelector(catalog.entries, arrivals, dailyConfig);
+    seasonalConfig = dailyConfig.seasons;
   } catch (error) {
     // A stale catalog or missing settings must not block search or navigation.
     console.warn("今日のおすすめをカタログから選びます", error);
-    dailyThemes = [];
+
     const entries = catalog.entries;
     selectDaily = day => Array.from({length: Math.min(6, entries.length)},
       (_, i) => entries[(day + i) % entries.length]);
