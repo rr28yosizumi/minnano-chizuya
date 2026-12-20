@@ -18,7 +18,7 @@ const browser = await openBrowser();
 const {call,evaluate} = browser;
 async function checkRecommendation() {
   const [id, line] = await evaluate(`[
-    document.querySelector('.daily-book:not([inert]) [data-entry]').dataset.entry,
+    document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry,
     document.querySelector('.hero-clerk .line').textContent
   ]`);
   assert.equal(line, recommendations[id]);
@@ -149,14 +149,21 @@ try {
   const navLabels = () => evaluate("Array.from(document.querySelectorAll('.mast nav a'),a=>a.innerText)");
   const homeNav = await navLabels();
   assert.ok(await evaluate("document.querySelector('footer').offsetHeight <= 46"));
-  assert.equal(await evaluate("document.querySelectorAll('.daily-book').length"),6);
-  assert.equal(await evaluate("document.querySelector('.atlas-index').textContent"),'1 / 6');
+  assert.ok(await evaluate("document.querySelectorAll('.daily-book').length >= 12"));
   await checkRecommendation();
-  assert.ok(await evaluate("document.querySelector('.atlas-title').textContent.startsWith('今日のおすすめ')"));
+  assert.ok(await evaluate("document.querySelector('.atlas-title').textContent.startsWith('リュカのおすすめ')"));
   await click('.atlas-next');
-  await until(async()=>await evaluate("document.querySelector('.atlas-index').textContent==='2 / 6' && Math.abs(document.querySelector('.atlas-rail').scrollLeft-document.querySelector('.atlas-rail').clientWidth)<2"),'next daily book');
+  await until(async()=>await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[1] && document.querySelector('.atlas-rail').scrollTop>0"),'next daily book');
   await checkRecommendation();
-  await click('.daily-book:not([inert]) .cover');
+  const firstBatch = await evaluate("document.querySelectorAll('.daily-book').length");
+  await evaluate("document.querySelector('.atlas-rail').scrollTop = document.querySelector('.atlas-rail').scrollHeight");
+  await until(async()=>await evaluate("document.querySelectorAll('.daily-book').length")>firstBatch,'additional recommendations');
+  const ids = await evaluate("Array.from(document.querySelectorAll('.daily-book [data-entry]'), e=>e.dataset.entry)");
+  assert.equal(new Set(ids).size, ids.length);
+  await until(async()=>await evaluate("Array.from(document.querySelectorAll('.daily-book')).indexOf(document.querySelector('.daily-book[data-active]')) >=  "+firstBatch+"-3"),'visible recommendation');
+  await checkRecommendation();
+  const beforeReader = await evaluate("document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry");
+  await click('.daily-book[data-active] .cover');
   await until(async()=>await evaluate("document.querySelector('#reader').open"),'homepage reader');
   assert.ok(await evaluate(`(()=>{
     const reader=document.querySelector('#reader').getBoundingClientRect();
@@ -165,6 +172,7 @@ try {
   })()`),'reader fits between persistent menus');
   await evaluate('history.back()');
   await until(async()=>await evaluate("!document.querySelector('#reader').open"),'return to homepage');
+  assert.equal(await evaluate("document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry"),beforeReader);
   await measure('1365x900');
   assert.deepEqual(await navLabels(),homeNav);
   await layout(1672,941,false);
@@ -309,6 +317,7 @@ try {
   // Simulate a visitor outside Japan crossing midnight with the home page open.
   await call('Emulation.setTimezoneOverride',{timezoneId:'America/New_York'});
   await call('Page.addScriptToEvaluateOnNewDocument',{source:`
+    sessionStorage.removeItem('map-atlas-feed-v1');
     const Clock = Date;
     const started = performance.now();
     globalThis.Date = class extends Clock {
@@ -319,9 +328,9 @@ try {
   await visit('');
   const lineup = () => evaluate("Array.from(document.querySelectorAll('.daily-book [data-entry]'),e=>e.dataset.entry)");
   const previous = await lineup();
-  assert.equal(previous.length,6);
-  await until(async () => (await lineup()).every(id=>!previous.includes(id)), 'JST midnight refresh');
-  assert.equal((await lineup()).length,6);
+  assert.ok(previous.length>=12);
+  await until(async () => (await lineup())[0] !== previous[0], 'JST midnight refresh');
+  assert.ok((await lineup()).length>=12);
   await checkRecommendation();
   // Repeat visitors can have an older catalog while the new shelf config is already live.
   await call('Page.addScriptToEvaluateOnNewDocument',{source:`
@@ -338,7 +347,9 @@ try {
     };`});
   for (const [query, expected] of [['?stale',474],['?missing',total]]) {
     await visit(query);
-    assert.equal(new Set(await lineup()).size,6);
+    const ids = await lineup();
+    assert.ok(ids.length>=12);
+    assert.equal(new Set(ids).size,ids.length);
     await click('.hero-actions a');
     await count(expected,expected);
   }
