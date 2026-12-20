@@ -13,14 +13,14 @@
     <link rel="stylesheet" href="interior.css" />
     <link rel="stylesheet" href="books.css" />
     <link rel="stylesheet" href="reader.css" />
-    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="home.css?v=horizontal-1" />
     <link rel="alternate" type="application/json" href="site-list.json" title="登録サイト全件一覧 JSON" />
     <script>
       const exportFormat = new URLSearchParams(location.search).get("export");
       if (exportFormat === "html") location.replace("./site-list.html");
       if (exportFormat === "json") location.replace("./site-list.json");
     </script>
-    <script type="module" src="shop.mjs?v=daily-2"></script>
+    <script type="module" src="shop.mjs?v=horizontal-1"></script>
   </head>
   <body>
     <a class="skip" href="#main">本文へ移動</a>
