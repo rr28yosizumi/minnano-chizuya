@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 export const files = [
   'index.html', 'navigation.svg',
   'shop.css', 'interior.css', 'home.css', 'books.css', 'reader.css',
-  'shop.mjs', 'domain.mjs', 'lyuka.mjs', 'reader.mjs', 'daily.mjs'
+  'shop.mjs', 'domain.mjs', 'lyuka.mjs', 'reader.mjs', 'daily.mjs', 'feed.mjs'
 ];
 
 // Include static URLs and the two sets of images whose names are built at runtime.
