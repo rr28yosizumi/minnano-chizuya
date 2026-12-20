@@ -145,7 +145,7 @@ try {
       .observe({type:'event',durationThreshold:16,buffered:true});`});
   await layout(1365,900,false);
   await visit('');
-  assert.equal(await evaluate("document.querySelectorAll('.categories .volume .cover').length"),12);
+  assert.equal(await evaluate("document.querySelectorAll('.categories').length"),0);
   assert.equal(await evaluate("document.querySelectorAll('.arrivals .edition-book .book-label').length"),3);
   await snapshot('desktop-home');
   const navLabels = () => evaluate("Array.from(document.querySelectorAll('.mast nav a'),a=>a.innerText)");
@@ -155,7 +155,7 @@ try {
   await checkRecommendation();
   assert.ok(await evaluate("document.querySelector('.atlas-title').textContent.startsWith('リュカのおすすめ')"));
   await click('.atlas-next');
-  await until(async()=>await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[1] && document.querySelector('.atlas-rail').scrollTop>0"),'next daily book');
+  await until(async()=>await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[1] && document.querySelector('.atlas-rail').scrollLeft>0"),'next daily book');
   await checkRecommendation();
   // Rapid clicks must advance every time, before the debounced clerk line changes.
   await evaluate("for(let i=0;i<3;i++)document.querySelector('.atlas-next').click()");
@@ -165,7 +165,7 @@ try {
   assert.ok(await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[2]"));
   await checkRecommendation();
   const firstBatch = await evaluate("document.querySelectorAll('.daily-book').length");
-  await evaluate("document.querySelector('.atlas-rail').scrollTop = document.querySelector('.atlas-rail').scrollHeight");
+  await evaluate("document.querySelector('.atlas-rail').scrollLeft = document.querySelector('.atlas-rail').scrollWidth");
   await until(async()=>await evaluate("document.querySelectorAll('.daily-book').length")>firstBatch,'additional recommendations');
   const ids = await evaluate("Array.from(document.querySelectorAll('.daily-book [data-entry]'), e=>e.dataset.entry)");
   assert.equal(new Set(ids).size, ids.length);
@@ -176,7 +176,7 @@ try {
     const cards = [...document.querySelectorAll('.daily-book')];
     const index = Math.min(cards.length-1, cards.indexOf(document.querySelector('.daily-book[data-active]'))+1);
     const card = cards[index];
-    document.querySelector('.atlas-rail').scrollTop = card.offsetTop;
+    document.querySelector('.atlas-rail').scrollLeft = index * card.clientWidth;
     card.querySelector('.cover').click();
     return card.querySelector('[data-entry]').dataset.entry;
   })()`);
@@ -190,10 +190,7 @@ try {
   await evaluate('history.back()');
   await until(async()=>await evaluate("!document.querySelector('#reader').open"),'return to homepage');
   assert.equal(await evaluate("document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry"),beforeReader);
-  await click('.atlas-search');
-  assert.equal(await evaluate("document.activeElement.id"),"search");
-  await click('.atlas-shelves');
-  assert.ok(await evaluate("document.activeElement.matches('.guide-shelf.categories')"));
+  await assertReachable(".home-tools #search");
   await measure('1365x900');
   assert.deepEqual(await navLabels(),homeNav);
   await layout(1672,941,false);
@@ -295,7 +292,13 @@ try {
   await input('#character-mode','hidden','change');await visit('');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.hero-clerk')).display"),'none');
   await input('#character-mode','full','change');
-  await layout(390,844,true);await visit('');await snapshot('mobile-home');await assertReachable('.atlas-search');await click('.atlas-search');assert.equal(await evaluate("document.activeElement.id"),'search');await assertReachable('.atlas-shelves');await click('.atlas-shelves');assert.ok(await evaluate("document.activeElement.matches('.guide-shelf.categories')"));await measure('390x844');
+  await layout(390,844,true);await visit('');await snapshot('mobile-home');
+  const mobileIndex = await evaluate("Array.from(document.querySelectorAll('.daily-book')).indexOf(document.querySelector('.daily-book[data-active]'))");
+  await evaluate("document.querySelector('.atlas-rail').scrollBy({left:innerWidth,behavior:'instant'})");
+  await until(()=>evaluate(`document.querySelectorAll('.daily-book')[${mobileIndex+1}].hasAttribute('data-active')`),'mobile horizontal scroll');
+  await checkRecommendation();
+  assert.ok(await evaluate("document.querySelector('.atlas-rail').scrollTop === 0 && scrollY === 0"));
+  await measure('390x844');
   await snapshot('mobile-maps');
   for(const selector of ['#search','#cards h3 a','#cards [data-favorite]'])await assertReachable(selector);
   await layout(320,640,true);await visit('?page=maps');await count(total);
@@ -313,8 +316,8 @@ try {
   await visit('?page=detail&id=gsi');await snapshot('mobile-detail');
   assert.equal(await evaluate("document.querySelector('.scroll-case').inert"),false);
   await layout(768,1024,true);await visit('');await snapshot('tablet-home');
-  await click('.categories .round:last-child');
-  await until(()=>evaluate("document.querySelector('.categories .home-shelf').scrollLeft>100"),'browse categories');
+  await click('.purposes .round:last-child');
+  await until(()=>evaluate("document.querySelector('.purposes .home-shelf').scrollLeft>100"),'browse purposes');
   await assertReachable('.arrivals .cover');
   const newestTitle = await evaluate("document.querySelector('.arrivals .cover strong').textContent");
   await click('.arrivals .cover');
@@ -322,8 +325,8 @@ try {
   assert.equal(await evaluate("document.querySelector('#reader h2').textContent"),newestTitle);
   await click('#reader .return');
   await until(()=>evaluate("!document.querySelector('#reader').open"),'return to new arrivals');
-  await click('.categories .cover');
-  await count(data.entries.filter(row=>row[2]==='基本地図').length);
+  await click('.purposes .cover');
+  await until(()=>evaluate("document.body.dataset.page === 'consult'"),'purpose opens consultation');
   await visit('?page=detail&id=missing-map');
   assert.match(await screenId(),/見つかりません/);
   await visit('');
