@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 845,
+  "count": 846,
   "entries": [
     {
       "id": "gsi",
@@ -9605,6 +9605,19 @@
       }
     },
     {
+      "id": "mom-metric-world-mapping",
+      "title": "MoM: Metric World Mapping on Maps",
+      "url": "https://nianticspatial.github.io/mom/",
+      "hostname": "nianticspatial.github.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "街歩き映像から復元した3Dと道路地図を並べて再生",
+      "description": "Niantic Spatialなどの研究デモ。既存の2D道路地図を手がかりに単眼映像から実寸スケールの3Dを復元し、地図上に位置を合わせる。World Tourでは銀座や中目黒などの収録済み事例を切り替え、3Dと地図上の軌跡を見比べられる。",
+      "platforms": {
+        "web": "https://nianticspatial.github.io/mom/"
+      }
+    },
+    {
       "id": "noaa-nowcoast",
       "title": "NOAA nowCOAST",
       "url": "https://nowcoast.noaa.gov/",
@@ -9625,7 +9638,7 @@
       "category": "街並み・3D",
       "region": "世界",
       "type": "衛星画像から推定した世界の3D建物",
-      "description": "ミュンヘン工科大学の研究ビューア。2019年の衛星画像を基にした建物の輪郭と推定高さを、簡略化した立体モデル（LoD1）で見られる。和歌山やミュンヘンなどの都市を選べる。",
+      "description": "ミュンヘン工科大学の研究ビューア。複数のデータ源を統合した建物の輪郭に、主に2019年の衛星画像から推定した高さを組み合わせ、簡略化した立体モデル（LoD1）で表示する。和歌山やミュンヘンなどの都市を選べる。",
       "platforms": {
         "web": "https://tubvsig-so2sat-vm1.srv.mwn.de/"
       }
