@@ -841,5 +841,7 @@
   "flightaware": "「FlightAware」を開いてみませんか？",
   "hkd-snowplow": "国道の除雪状況を地図で確認できます",
   "chizu-puzzle": "海岸線と等高線を頼りに、因島を組み立てよう。",
-  "gapminder-tools": "人口の変化を年ごとに見比べてみよう。"
+  "gapminder-tools": "人口の変化を年ごとに見比べてみよう。",
+  "noaa-nowcoast": "米国沿岸の天気や水位を重ねてみましょう。",
+  "globalbuildingatlas": "衛星画像から起こした街を立体で見られます。"
 }

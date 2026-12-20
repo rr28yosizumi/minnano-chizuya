@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 843,
+  "count": 845,
   "entries": [
     {
       "id": "gsi",
@@ -9602,6 +9602,32 @@
       "description": "スウェーデンの独立財団Gapminderによる統計可視化。地図では国別の人口などを円の大きさで表示し、年スライダーで変化を比べられる。バブルチャートや順位表示にも切り替えられる。",
       "platforms": {
         "web": "https://www.gapminder.org/tools/"
+      }
+    },
+    {
+      "id": "noaa-nowcoast",
+      "title": "NOAA nowCOAST",
+      "url": "https://nowcoast.noaa.gov/",
+      "hostname": "nowcoast.noaa.gov",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "米国沿岸の気象・海洋観測と予報",
+      "description": "米国海洋大気庁（NOAA）の公開地図。米国沿岸を中心に、気象レーダー、衛星画像、警報、水位などを重ねて確認できる。",
+      "platforms": {
+        "web": "https://nowcoast.noaa.gov/"
+      }
+    },
+    {
+      "id": "globalbuildingatlas",
+      "title": "GlobalBuildingAtlas",
+      "url": "https://tubvsig-so2sat-vm1.srv.mwn.de/",
+      "hostname": "tubvsig-so2sat-vm1.srv.mwn.de",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "衛星画像から推定した世界の3D建物",
+      "description": "ミュンヘン工科大学の研究ビューア。2019年の衛星画像を基にした建物の輪郭と推定高さを、簡略化した立体モデル（LoD1）で見られる。和歌山やミュンヘンなどの都市を選べる。",
+      "platforms": {
+        "web": "https://tubvsig-so2sat-vm1.srv.mwn.de/"
       }
     }
   ]
