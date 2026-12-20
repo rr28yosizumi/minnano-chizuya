@@ -355,8 +355,8 @@ function showcase(host, clerkPortrait) {
   const options = {signal: events.signal};
   const byId = new Map(catalog.entries.map(e => [e.id, e]));
   const fresh = arrivals.flatMap(group => group.ids).slice(0, 24);
-  const sessionKey = "map-atlas-feed-v1", recentKey = "map-atlas-feed-recent-v1";
-  let feed, slides = [], displayedDay, selected = -1, settled, midnight, restoring = false;
+  const sessionKey = "map-atlas-feed-v2", recentKey = "map-atlas-feed-recent-v1";
+  let feed, slides = [], displayedDay, selected = -1, introduced = -1, settled, midnight, restoring = false;
   let recent = [];
   try {
     const saved = JSON.parse(storage.getItem(recentKey) || "[]");
@@ -364,16 +364,21 @@ function showcase(host, clerkPortrait) {
   } catch {}
   function save() {
     try {
-      sessionStorage.setItem(sessionKey, JSON.stringify({day: displayedDay, order: feed.sequence, selected}));
+      sessionStorage.setItem(sessionKey, JSON.stringify({day: displayedDay, order: feed.sequence, selectedId: feed.sequence[selected]}));
     } catch {}
   }
-  function introduce(index) {
+  function selectSlide(index) {
     if (!slides[index] || selected === index) return;
     slides[selected]?.removeAttribute("data-active");
     selected = index;
     slides[index].setAttribute("data-active", "");
+    save();
+  }
+  function introduce(index) {
+    if (!slides[index] || introduced === index) return;
+    introduced = index;
     const entry = byId.get(feed.sequence[index]);
-    clerkPortrait.setState("recommend");
+    clerkPortrait.setState(index === 0 || fresh.includes(entry.id) ? "recommend" : "idle");
     line.textContent = recommendations[entry.id] || `「${entry.title.split("｜")[0]}」を開いてみませんか？`;
     recent = [...recent.filter(id => id !== entry.id), entry.id].slice(-100);
     try { storage.setItem(recentKey, JSON.stringify(recent)); } catch {}
@@ -405,15 +410,29 @@ function showcase(host, clerkPortrait) {
   }
   function go(index) {
     if (index >= slides.length && slides.length < catalog.entries.length) appendBatch();
-    const slide = slides[Math.max(0, Math.min(index, slides.length - 1))];
-    if (slide) rail.scrollTo({top: slide.offsetTop, behavior: "instant"});
+    const target = Math.max(0, Math.min(index, slides.length - 1));
+    const slide = slides[target];
+    if (slide) {
+      selectSlide(target);
+      rail.scrollTo({top: slide.offsetTop, behavior: "instant"});
+      scheduleIntroduction();
+    }
   }
   const prev = button("↑", () => go(selected - 1), "atlas-prev");
   const next = button("↓", () => go(selected + 1), "atlas-next");
   prev.ariaLabel = "前のおすすめ";
   next.ariaLabel = "次のおすすめ";
   const controls = node("div", "atlas-controls", prev, node("span", "", "スクロールで次の地図"), next);
-  section.append(controls);
+  const shortcuts = node("div", "atlas-shortcuts");
+  function jumpTo(selector) {
+    const target = main.querySelector(selector);
+    if (!target) return;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: "start", behavior: "instant"});
+  }
+  shortcuts.append(button("地図を検索", () => jumpTo(".home-tools #search"), "atlas-search"),
+    button("本棚を見る", () => jumpTo(".guide-shelf.categories"), "atlas-shelves"));
+  section.append(controls, shortcuts);
   rail.addEventListener("keydown", ev => {
     if (ev.target !== rail || !["ArrowUp", "ArrowDown"].includes(ev.key)) return;
     ev.preventDefault();
@@ -425,15 +444,32 @@ function showcase(host, clerkPortrait) {
     if (!second) return 0;
     return Math.max(0, Math.min(slides.length - 1, Math.round(rail.scrollTop / (second.offsetTop - first.offsetTop))));
   }
-  rail.addEventListener("scroll", () => {
-    if (restoring) return;
+  function scheduleIntroduction() {
     clearTimeout(settled);
     settled = setTimeout(() => {
       if (!rail.isConnected || reader.open) return;
-      introduce(visibleIndex());
+      introduce(selected);
       if (selected >= slides.length - 3 && slides.length < catalog.entries.length) appendBatch();
     }, 180);
+  }
+  rail.addEventListener("scroll", () => {
+    if (restoring || reader.open) return;
+    selectSlide(visibleIndex());
+    scheduleIntroduction();
   }, {passive: true});
+  // Capture the clicked cover before the global link handler opens the reader.
+  // A partly visible next book may be clicked before scrolling has settled.
+  rail.addEventListener("click", ev => {
+    const detail = ev.target.closest("a[href]");
+    if (!detail || detail.target === "_blank" || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey ||
+        new URL(detail.href).searchParams.get("page") !== "detail") return;
+    const index = slides.indexOf(detail.closest(".daily-book"));
+    if (index < 0) return;
+    clearTimeout(settled);
+    go(index);
+    clearTimeout(settled);
+    introduce(index);
+  }, {capture: true});
   const observer = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting && !restoring && slides.length < catalog.entries.length) appendBatch();
   }, {root: rail, rootMargin: "0px 0px 100px 0px"});
@@ -454,11 +490,13 @@ function showcase(host, clerkPortrait) {
     const month = new Date(day * 86400000).getUTCMonth();
     const season = ["winter", "spring", "summer", "autumn"][Math.floor(((month + 1) % 12) / 3)];
     feed = createFeed(catalog.entries, {order, recent, fresh, seasonal: seasonalConfig?.[season]});
-    const target = order === saved?.order ? Math.max(0, Math.min(Number(saved.selected) || 0, feed.sequence.length - 1)) : 0;
+    const target = order === saved?.order ? Math.max(0, feed.sequence.indexOf(saved.selectedId)) : 0;
     slides = [];
     selected = -1;
+    introduced = -1;
     rail.replaceChildren(end);
     do { appendBatch(); } while (slides.length <= target && slides.length < catalog.entries.length);
+    selectSlide(target);
     introduce(target);
     requestAnimationFrame(() => {
       if (!events.signal.aborted) {
@@ -499,7 +537,9 @@ function homeShelf(title, kind, items, more) {
     move.ariaLabel = title + (direction < 0 ? "を左に移動" : "を右に移動");
     header.append(move);
   }
-  return node("section", "wrap shelf-section " + kind, header, shelf);
+  const section = node("section", "wrap shelf-section " + kind, header, shelf);
+  if (kind.includes("categories")) section.tabIndex = -1;
+  return section;
 }
 
 function guideBook(category, title, index, href, caption, label) {
