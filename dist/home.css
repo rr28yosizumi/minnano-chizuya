@@ -316,3 +316,14 @@ body .shop-layout .shop-book .finder {
   .atlas-rail { height:max(210px,calc(var(--room) - 80px)) }
   .atlas-page { height:max(190px,calc(var(--room) - 95px)) }
 }
+.atlas-shortcuts {
+  display:flex; justify-content:center; gap:.5rem; padding:3px;
+  background:#44200e url(assets/book-wood.webp) center/cover;
+  border-radius:6px;
+}
+.atlas-show .atlas-shortcuts button:not(.star) {
+  min-height:34px; width:auto; height:auto; padding:5px 12px;
+  font-size:clamp(12px,1.2cqi,16px); letter-spacing:.02em;
+}
+.atlas-end { overflow-anchor:none }
+.home-tools #search, .guide-shelf.categories { scroll-margin-top:calc(var(--header-height, 70px) + 12px) }
