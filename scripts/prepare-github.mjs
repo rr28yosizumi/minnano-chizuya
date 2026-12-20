@@ -16,7 +16,7 @@ const allowed = [
   ...['desktop-home','desktop-maps','desktop-search','desktop-detail','desktop-favorites',
     'desktop-consult','desktop-about','mobile-home','mobile-maps','mobile-detail','tablet-home']
     .map(n=>'docs/visual-baselines/'+n+'.webp'),
-  ...['browser.mjs','site.test.mjs','catalog.test.cjs','sync.test.mjs','daily.test.mjs'].map(n=>'tests/'+n),
+  ...['browser.mjs','site.test.mjs','catalog.test.cjs','sync.test.mjs','daily.test.mjs','feed.test.mjs'].map(n=>'tests/'+n),
   ...['catalog-data','build','check','export-catalog','prepare-github','production','sync'].map(n=>'scripts/'+n+'.mjs'),
   ...files.map(n=>'dist/'+n),
   'dist/site-list.html','dist/site-list.json','dist/LICENSE.txt',
@@ -44,7 +44,7 @@ for(const name of allowed) {
   await copyFile(join(root,name),target,constants.COPYFILE_EXCL);
 }
 await writeFile(join(output,manifestPath),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});
-for(const args of [['scripts/check.mjs'],['scripts/build.mjs'],['--test','tests/catalog.test.cjs','tests/sync.test.mjs','tests/daily.test.mjs']]) {
+for(const args of [['scripts/check.mjs'],['scripts/build.mjs'],['--test','tests/catalog.test.cjs','tests/sync.test.mjs','tests/daily.test.mjs','tests/feed.test.mjs']]) {
   execFileSync(process.execPath,args,{cwd:output,stdio:'inherit'});
 }
 for (const file of ['dist/site-list.json','dist/site-list.html','dist/LICENSE.txt']) {
