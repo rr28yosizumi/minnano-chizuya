@@ -3,7 +3,11 @@
     "revision": "local-2026-12-20",
     "ids": [
       "noaa-nowcoast",
-      "globalbuildingatlas"
+      "globalbuildingatlas",
+      "geopinning-map-quizzes",
+      "kenchiku-tool-lab-gml-dxf",
+      "rocktopo-crag-map",
+      "roomradar-india"
     ]
   },
   {

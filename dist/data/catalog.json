@@ -10152,6 +10152,54 @@
       "https://tubvsig-so2sat-vm1.srv.mwn.de/",
       "https://essd.copernicus.org/articles/17/6647/2025/",
       "TUM 3D建物 LoD1 衛星画像 建物高さ 和歌山 ミュンヘン"
+    ],
+    [
+      "geopinning-map-quizzes",
+      "GeoGuessrの攻略めも｜地理クイズ集",
+      "地図で遊ぶ",
+      "世界",
+      "地図上で答える地理クイズ",
+      "地図をクリックして地名を回答。山梨県版では現行27市町村と、合併前の2000年版64市町村を切り替えて学べる。",
+      "nanjakorewaによる非公式サイト。出題範囲や参照時点はクイズごとに異なる。",
+      "https://geopinning.space/quiz/",
+      "https://geopinning.space/about/",
+      "地理クイズ 市町村 行政界 合併 山梨 GeoGuessr"
+    ],
+    [
+      "kenchiku-tool-lab-gml-dxf",
+      "ケンチクツールラボ｜基盤地図情報DXF変換",
+      "地図づくり・開発",
+      "日本",
+      "地図の範囲をCAD用DXFに変換",
+      "地理院地図Vectorから範囲を選び、建物や道路などをDXFに変換できる。基盤地図情報のGML ZIPを読み込む別モードもある。",
+      "地図からの出力は範囲の中心が原点の実寸mm。基本測量成果ではなく、境界の確定には使わない。",
+      "https://kenchiku-tool-lab.com/tools/gml-to-dxf",
+      "https://kenchiku-tool-lab.com/tools/gml-to-dxf?guide=1",
+      "地理院地図 国土地理院 基盤地図情報 ベクトルタイル DXF CAD GML"
+    ],
+    [
+      "rocktopo-crag-map",
+      "ROCKTOPO｜地図から岩場を探す",
+      "基本地図",
+      "日本",
+      "クライミング・ボルダリングの岩場地図",
+      "地図上のピンから岩場を探し、エリア詳細やルート情報へ移動できる。",
+      "利用できない岩場もある。訪問前に現地の最新のルールと利用可否を確認。",
+      "https://www.rocktopo.net/map",
+      "https://www.rocktopo.net/general_pages/terms",
+      "クライミング ボルダリング 岩場 トポ アウトドア"
+    ],
+    [
+      "roomradar-india",
+      "RoomRadar｜インドの賃貸物件地図",
+      "基本地図",
+      "世界",
+      "賃貸物件・地下鉄の地図",
+      "インドの賃貸住宅やPG（下宿・住居）を地図から探し、物件ピンから掲載元へ移動できる。",
+      "NoBroker・Magicbricksの掲載情報を参照。ピンは概算で、募集状況・価格は掲載元で要確認。",
+      "https://roomradar.online/",
+      "https://roomradar.online/terms.html",
+      "インド 住宅 不動産 賃貸 下宿 地下鉄 Room Radar"
     ]
   ],
   "platforms": {
@@ -11334,6 +11382,18 @@
     },
     "globalbuildingatlas": {
       "web": "https://tubvsig-so2sat-vm1.srv.mwn.de/"
+    },
+    "geopinning-map-quizzes": {
+      "web": "https://geopinning.space/quiz/"
+    },
+    "kenchiku-tool-lab-gml-dxf": {
+      "web": "https://kenchiku-tool-lab.com/tools/gml-to-dxf"
+    },
+    "rocktopo-crag-map": {
+      "web": "https://www.rocktopo.net/map"
+    },
+    "roomradar-india": {
+      "web": "https://roomradar.online/"
     }
   }
 }

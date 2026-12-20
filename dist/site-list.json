@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 846,
+  "count": 850,
   "entries": [
     {
       "id": "gsi",
@@ -9641,6 +9641,58 @@
       "description": "ミュンヘン工科大学の研究ビューア。複数のデータ源を統合した建物の輪郭に、主に2019年の衛星画像から推定した高さを組み合わせ、簡略化した立体モデル（LoD1）で表示する。和歌山やミュンヘンなどの都市を選べる。",
       "platforms": {
         "web": "https://tubvsig-so2sat-vm1.srv.mwn.de/"
+      }
+    },
+    {
+      "id": "geopinning-map-quizzes",
+      "title": "GeoGuessrの攻略めも｜地理クイズ集",
+      "url": "https://geopinning.space/quiz/",
+      "hostname": "geopinning.space",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "地図上で答える地理クイズ",
+      "description": "地図をクリックして地名を回答。山梨県版では現行27市町村と、合併前の2000年版64市町村を切り替えて学べる。",
+      "platforms": {
+        "web": "https://geopinning.space/quiz/"
+      }
+    },
+    {
+      "id": "kenchiku-tool-lab-gml-dxf",
+      "title": "ケンチクツールラボ｜基盤地図情報DXF変換",
+      "url": "https://kenchiku-tool-lab.com/tools/gml-to-dxf",
+      "hostname": "kenchiku-tool-lab.com",
+      "category": "地図づくり・開発",
+      "region": "日本",
+      "type": "地図の範囲をCAD用DXFに変換",
+      "description": "地理院地図Vectorから範囲を選び、建物や道路などをDXFに変換できる。基盤地図情報のGML ZIPを読み込む別モードもある。",
+      "platforms": {
+        "web": "https://kenchiku-tool-lab.com/tools/gml-to-dxf"
+      }
+    },
+    {
+      "id": "rocktopo-crag-map",
+      "title": "ROCKTOPO｜地図から岩場を探す",
+      "url": "https://www.rocktopo.net/map",
+      "hostname": "www.rocktopo.net",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "クライミング・ボルダリングの岩場地図",
+      "description": "地図上のピンから岩場を探し、エリア詳細やルート情報へ移動できる。",
+      "platforms": {
+        "web": "https://www.rocktopo.net/map"
+      }
+    },
+    {
+      "id": "roomradar-india",
+      "title": "RoomRadar｜インドの賃貸物件地図",
+      "url": "https://roomradar.online/",
+      "hostname": "roomradar.online",
+      "category": "基本地図",
+      "region": "世界",
+      "type": "賃貸物件・地下鉄の地図",
+      "description": "インドの賃貸住宅やPG（下宿・住居）を地図から探し、物件ピンから掲載元へ移動できる。",
+      "platforms": {
+        "web": "https://roomradar.online/"
       }
     }
   ]

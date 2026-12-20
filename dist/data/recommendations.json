@@ -844,5 +844,9 @@
   "gapminder-tools": "人口の変化を年ごとに見比べてみよう。",
   "mom-metric-world-mapping": "銀座と中目黒を、街歩き映像から復元した3Dで見比べよう。",
   "noaa-nowcoast": "米国沿岸の天気や水位を重ねてみましょう。",
-  "globalbuildingatlas": "衛星画像から起こした街を立体で見られます。"
+  "globalbuildingatlas": "衛星画像から起こした街を立体で見られます。",
+  "geopinning-map-quizzes": "今と合併前の市町村を地図で当てよう。",
+  "kenchiku-tool-lab-gml-dxf": "地図で選んだ範囲をDXFにできます。",
+  "rocktopo-crag-map": "気になる岩場を地図から探してみよう。",
+  "roomradar-india": "インドの賃貸物件を地図で探せます。"
 }
