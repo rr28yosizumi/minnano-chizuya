@@ -17,11 +17,13 @@ for (const [id] of data.entries) {
 const browser = await openBrowser();
 const {call,evaluate} = browser;
 async function checkRecommendation() {
-  const [id, line] = await evaluate(`[
-    document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry,
-    document.querySelector('.hero-clerk .line').textContent
-  ]`);
-  assert.equal(line, recommendations[id]);
+  await until(async () => {
+    const [id, line] = await evaluate(`[
+      document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry,
+      document.querySelector('.hero-clerk .line').textContent
+    ]`);
+    return line === recommendations[id];
+  }, 'clerk introduces selected book');
 }
 const total=data.entries.length;
 const quake=data.entries.filter(e=>e[2]==='防災・地震');
@@ -155,6 +157,13 @@ try {
   await click('.atlas-next');
   await until(async()=>await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[1] && document.querySelector('.atlas-rail').scrollTop>0"),'next daily book');
   await checkRecommendation();
+  // Rapid clicks must advance every time, before the debounced clerk line changes.
+  await evaluate("for(let i=0;i<3;i++)document.querySelector('.atlas-next').click()");
+  assert.ok(await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[4]"));
+  await checkRecommendation();
+  await evaluate("document.querySelector('.atlas-prev').click();document.querySelector('.atlas-prev').click()");
+  assert.ok(await evaluate("document.querySelector('.daily-book[data-active]')===document.querySelectorAll('.daily-book')[2]"));
+  await checkRecommendation();
   const firstBatch = await evaluate("document.querySelectorAll('.daily-book').length");
   await evaluate("document.querySelector('.atlas-rail').scrollTop = document.querySelector('.atlas-rail').scrollHeight");
   await until(async()=>await evaluate("document.querySelectorAll('.daily-book').length")>firstBatch,'additional recommendations');
@@ -162,8 +171,16 @@ try {
   assert.equal(new Set(ids).size, ids.length);
   await until(async()=>await evaluate("Array.from(document.querySelectorAll('.daily-book')).indexOf(document.querySelector('.daily-book[data-active]')) >=  "+firstBatch+"-3"),'visible recommendation');
   await checkRecommendation();
-  const beforeReader = await evaluate("document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry");
-  await click('.daily-book[data-active] .cover');
+  // Click a different, partially visible recommendation before the 180ms debounce.
+  const beforeReader = await evaluate(`(()=>{
+    const cards = [...document.querySelectorAll('.daily-book')];
+    const index = Math.min(cards.length-1, cards.indexOf(document.querySelector('.daily-book[data-active]'))+1);
+    const card = cards[index];
+    document.querySelector('.atlas-rail').scrollTop = card.offsetTop;
+    card.querySelector('.cover').click();
+    return card.querySelector('[data-entry]').dataset.entry;
+  })()`);
+  assert.equal(await evaluate("JSON.parse(sessionStorage.getItem('map-atlas-feed-v2')).selectedId"),beforeReader);
   await until(async()=>await evaluate("document.querySelector('#reader').open"),'homepage reader');
   assert.ok(await evaluate(`(()=>{
     const reader=document.querySelector('#reader').getBoundingClientRect();
@@ -173,6 +190,10 @@ try {
   await evaluate('history.back()');
   await until(async()=>await evaluate("!document.querySelector('#reader').open"),'return to homepage');
   assert.equal(await evaluate("document.querySelector('.daily-book[data-active] [data-entry]').dataset.entry"),beforeReader);
+  await click('.atlas-search');
+  assert.equal(await evaluate("document.activeElement.id"),"search");
+  await click('.atlas-shelves');
+  assert.ok(await evaluate("document.activeElement.matches('.guide-shelf.categories')"));
   await measure('1365x900');
   assert.deepEqual(await navLabels(),homeNav);
   await layout(1672,941,false);
@@ -274,7 +295,7 @@ try {
   await input('#character-mode','hidden','change');await visit('');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.hero-clerk')).display"),'none');
   await input('#character-mode','full','change');
-  await layout(390,844,true);await visit('');await snapshot('mobile-home');await measure('390x844');
+  await layout(390,844,true);await visit('');await snapshot('mobile-home');await assertReachable('.atlas-search');await click('.atlas-search');assert.equal(await evaluate("document.activeElement.id"),'search');await assertReachable('.atlas-shelves');await click('.atlas-shelves');assert.ok(await evaluate("document.activeElement.matches('.guide-shelf.categories')"));await measure('390x844');
   await snapshot('mobile-maps');
   for(const selector of ['#search','#cards h3 a','#cards [data-favorite]'])await assertReachable(selector);
   await layout(320,640,true);await visit('?page=maps');await count(total);
@@ -317,7 +338,7 @@ try {
   // Simulate a visitor outside Japan crossing midnight with the home page open.
   await call('Emulation.setTimezoneOverride',{timezoneId:'America/New_York'});
   await call('Page.addScriptToEvaluateOnNewDocument',{source:`
-    sessionStorage.removeItem('map-atlas-feed-v1');
+    sessionStorage.removeItem('map-atlas-feed-v2');
     const Clock = Date;
     const started = performance.now();
     globalThis.Date = class extends Clock {
