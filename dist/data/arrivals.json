@@ -1,5 +1,12 @@
 [
   {
+    "revision": "local-2026-12-21",
+    "ids": [
+      "orbis-roman-world",
+      "copernicus-ghsl-visualisation"
+    ]
+  },
+  {
     "revision": "local-2026-12-20",
     "ids": [
       "noaa-nowcoast",
