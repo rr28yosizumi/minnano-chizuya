@@ -10260,6 +10260,18 @@
       "https://your-earth.madebytaro.com/",
       "https://your-earth.madebytaro.com/about",
       "旅 旅行 訪問地 世界遺産 国立公園 3D 地球儀 taro"
+    ],
+    [
+      "latest-imagery-checker",
+      "Latest Imagery Checker｜衛星画像の撮影日を探す",
+      "地理・シミュレーション",
+      "世界",
+      "Google Earthの高解像度衛星画像を撮影日から探す",
+      "Ben Strickが制作した非公式の衛星画像索引。3か月・6か月・2026年の範囲を切り替え、地図上の地点から撮影日を確認してGoogle Earthを開ける。",
+      "全地点を調査した地図ではなく、空白は画像がないことを示さない。撮影日はGoogle Earthで確認し、画像の再利用条件は別途確認する。",
+      "https://benjaminstrick.com/latest-imagery-checker/",
+      "https://benjaminstrick.com/latest-imagery-checker/",
+      "衛星画像 撮影日 時系列 Google Earth リモートセンシング"
     ]
   ],
   "platforms": {
@@ -11460,6 +11472,9 @@
     },
     "copernicus-ghsl-visualisation": {
       "web": "https://human-settlement.emergency.copernicus.eu/visualisation.php"
+    },
+    "latest-imagery-checker": {
+      "web": "https://benjaminstrick.com/latest-imagery-checker/"
     }
   }
 }
