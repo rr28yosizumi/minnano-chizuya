@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 850,
+  "count": 852,
   "entries": [
     {
       "id": "gsi",
@@ -9693,6 +9693,32 @@
       "description": "インドの賃貸住宅やPG（下宿・住居）を地図から探し、物件ピンから掲載元へ移動できる。",
       "platforms": {
         "web": "https://roomradar.online/"
+      }
+    },
+    {
+      "id": "orbis-roman-world",
+      "title": "ORBIS｜ローマ帝国の交通・移動シミュレーション",
+      "url": "https://orbis.stanford.edu/",
+      "hostname": "orbis.stanford.edu",
+      "category": "歴史・古地図",
+      "region": "世界",
+      "type": "古代ローマの経路と移動時間・費用",
+      "description": "スタンフォード大学の研究地図。道路・河川・海路を使い、季節や移動手段、速さ・費用などの優先条件から古代の旅を試算できる。",
+      "platforms": {
+        "web": "https://orbis.stanford.edu/"
+      }
+    },
+    {
+      "id": "copernicus-ghsl-visualisation",
+      "title": "Global Human Settlement Layer｜世界の集落と人口",
+      "url": "https://human-settlement.emergency.copernicus.eu/visualisation.php",
+      "hostname": "human-settlement.emergency.copernicus.eu",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "世界の人口・建築面積・都市化度の比較",
+      "description": "欧州委員会共同研究センター（JRC）の地図。1975年から2030年まで、5年ごとの人口や建築面積、都市化度などのレイヤーを切り替えられる。",
+      "platforms": {
+        "web": "https://human-settlement.emergency.copernicus.eu/visualisation.php"
       }
     }
   ]

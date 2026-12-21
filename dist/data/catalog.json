@@ -10200,6 +10200,30 @@
       "https://roomradar.online/",
       "https://roomradar.online/terms.html",
       "インド 住宅 不動産 賃貸 下宿 地下鉄 Room Radar"
+    ],
+    [
+      "orbis-roman-world",
+      "ORBIS｜ローマ帝国の交通・移動シミュレーション",
+      "歴史・古地図",
+      "世界",
+      "古代ローマの経路と移動時間・費用",
+      "スタンフォード大学の研究地図。道路・河川・海路を使い、季節や移動手段、速さ・費用などの優先条件から古代の旅を試算できる。",
+      "西暦200年頃の交通網を簡略化したモデル。表示する日数や費用は推計で、実測値ではない。",
+      "https://orbis.stanford.edu/",
+      "https://history.stanford.edu/publications/orbis-stanford-geospatial-network-model-roman-world",
+      "古代ローマ スタンフォード 地中海 海路 道路 経路探索 歴史"
+    ],
+    [
+      "copernicus-ghsl-visualisation",
+      "Global Human Settlement Layer｜世界の集落と人口",
+      "地理・シミュレーション",
+      "世界",
+      "世界の人口・建築面積・都市化度の比較",
+      "欧州委員会共同研究センター（JRC）の地図。1975年から2030年まで、5年ごとの人口や建築面積、都市化度などのレイヤーを切り替えられる。",
+      "人口は格子に配分した推計値。2025年・2030年の人口は将来推計で、現地の実測値や現在の人口ではない。",
+      "https://human-settlement.emergency.copernicus.eu/visualisation.php",
+      "https://human-settlement.emergency.copernicus.eu/visLanding.php",
+      "欧州委員会 JRC Copernicus GHSL 人口 都市化 建築面積 グリッド"
     ]
   ],
   "platforms": {
@@ -11394,6 +11418,12 @@
     },
     "roomradar-india": {
       "web": "https://roomradar.online/"
+    },
+    "orbis-roman-world": {
+      "web": "https://orbis.stanford.edu/"
+    },
+    "copernicus-ghsl-visualisation": {
+      "web": "https://human-settlement.emergency.copernicus.eu/visualisation.php"
     }
   }
 }
