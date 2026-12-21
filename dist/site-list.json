@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 855,
+  "count": 856,
   "entries": [
     {
       "id": "gsi",
@@ -9750,6 +9750,19 @@
       "region": "世界",
       "type": "訪問先と行ってみたい場所を記録",
       "description": "taroが運営する旅の地球儀。都市や国立公園、世界遺産などを探し、訪れた場所や次に行きたい場所を記録する。"
+    },
+    {
+      "id": "latest-imagery-checker",
+      "title": "Latest Imagery Checker｜衛星画像の撮影日を探す",
+      "url": "https://benjaminstrick.com/latest-imagery-checker/",
+      "hostname": "benjaminstrick.com",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "Google Earthの高解像度衛星画像を撮影日から探す",
+      "description": "Ben Strickが制作した非公式の衛星画像索引。3か月・6か月・2026年の範囲を切り替え、地図上の地点から撮影日を確認してGoogle Earthを開ける。",
+      "platforms": {
+        "web": "https://benjaminstrick.com/latest-imagery-checker/"
+      }
     }
   ]
 }
