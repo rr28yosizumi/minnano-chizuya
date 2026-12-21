@@ -1,5 +1,13 @@
 [
   {
+    "revision": "local-2026-12-21",
+    "ids": [
+      "zip-code-similarity",
+      "shadcnmaps",
+      "your-earth-travel-atlas"
+    ]
+  },
+  {
     "revision": "local-2026-12-20",
     "ids": [
       "noaa-nowcoast",

@@ -10200,6 +10200,42 @@
       "https://roomradar.online/",
       "https://roomradar.online/terms.html",
       "インド 住宅 不動産 賃貸 下宿 地下鉄 Room Radar"
+    ],
+    [
+      "zip-code-similarity",
+      "ZIP Code Similarity｜米国の似た地域を探す",
+      "地理・シミュレーション",
+      "世界",
+      "米国の郵便番号に近い統計区域を比較",
+      "What’s the Latest? の地図。米国の地域を検索して選ぶと、人口・所得・住宅など104の指標で似た区域を順位表と地図で比較できる。",
+      "比較単位は国勢調査のZCTAで、郵便配達区域そのものではない。類似度は採用された指標と集計時点に依存する。",
+      "https://whatsthelatest.ai/county-similarity/zip/",
+      "https://whatsthelatest.ai/county-similarity/zip/",
+      "米国 アメリカ ZCTA 郵便番号 類似度 人口 所得 住宅"
+    ],
+    [
+      "shadcnmaps",
+      "shadcnmaps｜React用SVG地図コンポーネント",
+      "地図づくり・開発",
+      "世界",
+      "地域を選べるSVG地図の実装例",
+      "React向けのSVG地図コンポーネント。世界や日本などのプレビューを見ながら、地域の選択やスタイルの違いを試せる。",
+      "地図を作る開発者向け。行政界の正確さを保証する地図ではなく、地図データの利用条件はコードと別に確認する。",
+      "https://www.shadcnmaps.com/maps/japan",
+      "https://www.shadcnmaps.com/overview/getting-started",
+      "React shadcn UI SVG コンポーネント 地図 開発 都道府県"
+    ],
+    [
+      "your-earth-travel-atlas",
+      "Your Earth｜旅の記録を地球儀に",
+      "地理・シミュレーション",
+      "世界",
+      "訪問先と行ってみたい場所を記録",
+      "taroが運営する旅の地球儀。都市や国立公園、世界遺産などを探し、訪れた場所や次に行きたい場所を記録する。",
+      "記録はブラウザーに保存される。公開すると閲覧用リンクを知る人に見えるため、編集用リンクとは区別する。",
+      "https://your-earth.madebytaro.com/",
+      "https://your-earth.madebytaro.com/about",
+      "旅 旅行 訪問地 世界遺産 国立公園 3D 地球儀 taro"
     ]
   ],
   "platforms": {
@@ -11394,6 +11430,15 @@
     },
     "roomradar-india": {
       "web": "https://roomradar.online/"
+    },
+    "zip-code-similarity": {
+      "web": "https://whatsthelatest.ai/county-similarity/zip/"
+    },
+    "shadcnmaps": {
+      "web": "https://www.shadcnmaps.com/maps/japan"
+    },
+    "your-earth-travel-atlas": {
+      "web": "https://your-earth.madebytaro.com/"
     }
   }
 }
