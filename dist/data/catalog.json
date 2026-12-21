@@ -10272,6 +10272,54 @@
       "https://benjaminstrick.com/latest-imagery-checker/",
       "https://benjaminstrick.com/latest-imagery-checker/",
       "衛星画像 撮影日 時系列 Google Earth リモートセンシング"
+    ],
+    [
+      "kofun-explorer-map",
+      "古墳探索マップ｜墳形と時代で古墳を探す",
+      "歴史・古地図",
+      "日本",
+      "近畿・岡山の古墳と全国の天皇陵を地図で探す",
+      "株式会社MICHIが制作。ピンの形と色で墳形と築造時期を示し、時代や地域などで絞り込める。個別の解説から出典をたどれる。",
+      "推定位置を含む。地図の掲載は立ち入り可能という意味ではない。見学条件は現地管理者の案内を確認する。",
+      "https://kofun-map.com/",
+      "https://kofun-map.com/",
+      "古墳 前方後円墳 考古学 世界遺産 文化財"
+    ],
+    [
+      "miya-municipality-documents-map",
+      "自治体マップ｜会議録・例規集の収集状況",
+      "基本地図",
+      "日本",
+      "自治体の公開文書を地図から探す",
+      "宮部たつひこ氏が運営。会議録・例規集の収集状況を地図と一覧で確認し、自治体ごとに元資料をたどれる。事務事業評価もサイト内で検索できる。",
+      "すべての自治体や文書を網羅しているわけではない。正式な記録は自治体の公開元で確認する。",
+      "https://tools.miya.be/#map",
+      "https://tools.miya.be/",
+      "自治体 議会 会議録 例規集 条例 行政文書"
+    ],
+    [
+      "yatsushiro-digital-map",
+      "やつしろデジタルマップ｜八代市公開型GIS",
+      "基本地図",
+      "日本",
+      "八代市の都市計画・指定道路・公共施設を調べる",
+      "熊本県八代市の公開型GIS。用途地域などの都市計画、上下水道、指定道路、避難場所、埋蔵文化財をテーマ別に閲覧できる。",
+      "地図を見るには利用規約への同意が必要。図は参考情報で、境界や権利を証明するものではない。",
+      "https://www.sonicweb-asp.jp/yatsushiro/",
+      "https://www.city.yatsushiro.lg.jp/kiji00325699/index.html",
+      "八代市 熊本 行政地図 都市計画 用途地域 道路 防災"
+    ],
+    [
+      "otaru-digital-map",
+      "でじ樽なび｜小樽市地理情報システム",
+      "基本地図",
+      "日本",
+      "小樽市の施設・防災・地番図をテーマ別に見る",
+      "北海道小樽市の公開型GIS。市の施設、洪水・土砂災害などの防災地図、都市計画、地番図、認定路線、AEDを閲覧できる。",
+      "主題図によって閲覧条件への同意が必要。洪水図は浸水想定を示すもので、実況ではない。",
+      "https://otaru.geocloud.jp/",
+      "https://www.city.otaru.lg.jp/docs/2025031700024/",
+      "小樽市 北海道 行政地図 洪水 都市計画 地番図 認定路線 AED"
     ]
   ],
   "platforms": {
@@ -11475,6 +11523,18 @@
     },
     "latest-imagery-checker": {
       "web": "https://benjaminstrick.com/latest-imagery-checker/"
+    },
+    "kofun-explorer-map": {
+      "web": "https://kofun-map.com/"
+    },
+    "miya-municipality-documents-map": {
+      "web": "https://tools.miya.be/#map"
+    },
+    "yatsushiro-digital-map": {
+      "web": "https://www.sonicweb-asp.jp/yatsushiro/"
+    },
+    "otaru-digital-map": {
+      "web": "https://otaru.geocloud.jp/"
     }
   }
 }

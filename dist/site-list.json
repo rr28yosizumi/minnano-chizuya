@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 856,
+  "count": 860,
   "entries": [
     {
       "id": "gsi",
@@ -9762,6 +9762,58 @@
       "description": "Ben Strickが制作した非公式の衛星画像索引。3か月・6か月・2026年の範囲を切り替え、地図上の地点から撮影日を確認してGoogle Earthを開ける。",
       "platforms": {
         "web": "https://benjaminstrick.com/latest-imagery-checker/"
+      }
+    },
+    {
+      "id": "kofun-explorer-map",
+      "title": "古墳探索マップ｜墳形と時代で古墳を探す",
+      "url": "https://kofun-map.com/",
+      "hostname": "kofun-map.com",
+      "category": "歴史・古地図",
+      "region": "日本",
+      "type": "近畿・岡山の古墳と全国の天皇陵を地図で探す",
+      "description": "株式会社MICHIが制作。ピンの形と色で墳形と築造時期を示し、時代や地域などで絞り込める。個別の解説から出典をたどれる。",
+      "platforms": {
+        "web": "https://kofun-map.com/"
+      }
+    },
+    {
+      "id": "miya-municipality-documents-map",
+      "title": "自治体マップ｜会議録・例規集の収集状況",
+      "url": "https://tools.miya.be/#map",
+      "hostname": "tools.miya.be",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "自治体の公開文書を地図から探す",
+      "description": "宮部たつひこ氏が運営。会議録・例規集の収集状況を地図と一覧で確認し、自治体ごとに元資料をたどれる。事務事業評価もサイト内で検索できる。",
+      "platforms": {
+        "web": "https://tools.miya.be/#map"
+      }
+    },
+    {
+      "id": "yatsushiro-digital-map",
+      "title": "やつしろデジタルマップ｜八代市公開型GIS",
+      "url": "https://www.sonicweb-asp.jp/yatsushiro/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "八代市の都市計画・指定道路・公共施設を調べる",
+      "description": "熊本県八代市の公開型GIS。用途地域などの都市計画、上下水道、指定道路、避難場所、埋蔵文化財をテーマ別に閲覧できる。",
+      "platforms": {
+        "web": "https://www.sonicweb-asp.jp/yatsushiro/"
+      }
+    },
+    {
+      "id": "otaru-digital-map",
+      "title": "でじ樽なび｜小樽市地理情報システム",
+      "url": "https://otaru.geocloud.jp/",
+      "hostname": "otaru.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "小樽市の施設・防災・地番図をテーマ別に見る",
+      "description": "北海道小樽市の公開型GIS。市の施設、洪水・土砂災害などの防災地図、都市計画、地番図、認定路線、AEDを閲覧できる。",
+      "platforms": {
+        "web": "https://otaru.geocloud.jp/"
       }
     }
   ]
