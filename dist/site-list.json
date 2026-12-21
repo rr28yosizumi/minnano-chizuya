@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 853,
+  "count": 855,
   "entries": [
     {
       "id": "gsi",
@@ -9696,6 +9696,32 @@
       }
     },
     {
+      "id": "orbis-roman-world",
+      "title": "ORBIS｜ローマ帝国の交通・移動シミュレーション",
+      "url": "https://orbis.stanford.edu/",
+      "hostname": "orbis.stanford.edu",
+      "category": "歴史・古地図",
+      "region": "世界",
+      "type": "古代ローマの経路と移動時間・費用",
+      "description": "スタンフォード大学の研究地図。道路・河川・海路を使い、季節や移動手段、速さ・費用などの優先条件から古代の旅を試算できる。",
+      "platforms": {
+        "web": "https://orbis.stanford.edu/"
+      }
+    },
+    {
+      "id": "copernicus-ghsl-visualisation",
+      "title": "Global Human Settlement Layer｜世界の集落と人口",
+      "url": "https://human-settlement.emergency.copernicus.eu/visualisation.php",
+      "hostname": "human-settlement.emergency.copernicus.eu",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "世界の人口・建築面積・都市化度の比較",
+      "description": "欧州委員会共同研究センター（JRC）の地図。1975年から2030年まで、5年ごとの人口や建築面積、都市化度などのレイヤーを切り替えられる。",
+      "platforms": {
+        "web": "https://human-settlement.emergency.copernicus.eu/visualisation.php"
+      }
+    },
+    {
       "id": "zip-code-similarity",
       "title": "ZIP Code Similarity｜米国の似た地域を探す",
       "url": "https://whatsthelatest.ai/county-similarity/zip/",
@@ -9703,10 +9729,7 @@
       "category": "地理・シミュレーション",
       "region": "世界",
       "type": "米国の郵便番号に近い統計区域を比較",
-      "description": "What’s the Latest? の地図。米国の地域を検索して選ぶと、人口・所得・住宅など104の指標で似た区域を順位表と地図で比較できる。",
-      "platforms": {
-        "web": "https://whatsthelatest.ai/county-similarity/zip/"
-      }
+      "description": "What’s the Latest? の地図。米国の地域を検索して選ぶと、人口・所得・住宅など104の指標で似た区域を順位表と地図で比較できる。"
     },
     {
       "id": "shadcnmaps",
@@ -9716,10 +9739,7 @@
       "category": "地図づくり・開発",
       "region": "世界",
       "type": "地域を選べるSVG地図の実装例",
-      "description": "React向けのSVG地図コンポーネント。世界や日本などのプレビューを見ながら、地域の選択やスタイルの違いを試せる。",
-      "platforms": {
-        "web": "https://www.shadcnmaps.com/maps/japan"
-      }
+      "description": "React向けのSVG地図コンポーネント。世界や日本などのプレビューを見ながら、地域の選択やスタイルの違いを試せる。"
     },
     {
       "id": "your-earth-travel-atlas",
@@ -9729,10 +9749,7 @@
       "category": "地理・シミュレーション",
       "region": "世界",
       "type": "訪問先と行ってみたい場所を記録",
-      "description": "taroが運営する旅の地球儀。都市や国立公園、世界遺産などを探し、訪れた場所や次に行きたい場所を記録する。",
-      "platforms": {
-        "web": "https://your-earth.madebytaro.com/"
-      }
+      "description": "taroが運営する旅の地球儀。都市や国立公園、世界遺産などを探し、訪れた場所や次に行きたい場所を記録する。"
     }
   ]
 }

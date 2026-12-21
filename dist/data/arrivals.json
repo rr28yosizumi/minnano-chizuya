@@ -2,6 +2,8 @@
   {
     "revision": "local-2026-12-21",
     "ids": [
+      "orbis-roman-world",
+      "copernicus-ghsl-visualisation",
       "zip-code-similarity",
       "shadcnmaps",
       "your-earth-travel-atlas"
