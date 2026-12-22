@@ -2,6 +2,10 @@
   {
     "revision": "local-2026-12-22",
     "ids": [
+      "kofun-explorer-map",
+      "miya-municipality-documents-map",
+      "yatsushiro-digital-map",
+      "otaru-digital-map",
       "latest-imagery-checker"
     ]
   },

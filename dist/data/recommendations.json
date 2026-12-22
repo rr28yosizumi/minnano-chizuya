@@ -854,5 +854,9 @@
   "zip-code-similarity": "数字が似ている街を、地図で見つけましょう。",
   "shadcnmaps": "地域を選べるSVG地図を試してみましょう。",
   "your-earth-travel-atlas": "次の旅で訪れたい場所を探してみましょう。",
-  "latest-imagery-checker": "衛星写真がいつ撮られたか、探してみませんか？"
+  "latest-imagery-checker": "衛星写真がいつ撮られたか、探してみませんか？",
+  "kofun-explorer-map": "古墳の形と時代を見比べてみませんか？",
+  "miya-municipality-documents-map": "まちの会議録を地図から探しましょう。",
+  "yatsushiro-digital-map": "八代の用途地域を地図で見てみましょう。",
+  "otaru-digital-map": "小樽の防災地図をのぞいてみませんか？"
 }
