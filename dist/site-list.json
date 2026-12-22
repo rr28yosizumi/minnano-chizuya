@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 860,
+  "count": 862,
   "entries": [
     {
       "id": "gsi",
@@ -9815,6 +9815,26 @@
       "platforms": {
         "web": "https://otaru.geocloud.jp/"
       }
+    },
+    {
+      "id": "copernicus-myocean-pro",
+      "title": "Copernicus Marine MyOcean Pro｜海洋データビューア",
+      "url": "https://data.marine.copernicus.eu/viewer/expert",
+      "hostname": "data.marine.copernicus.eu",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "海水温・海流・深度・時系列",
+      "description": "欧州委員会のCopernicus Marine Serviceを実施するMercator Ocean Internationalの公開ビューア。海水温や海流などを地図で重ね、時刻や深度を変えて海の状態を比較できる。"
+    },
+    {
+      "id": "telegeography-internet-exchange-map",
+      "title": "Internet Exchange Map｜世界のインターネット交換点",
+      "url": "https://www.internetexchangemap.com/",
+      "hostname": "www.internetexchangemap.com",
+      "category": "インフラ・通信",
+      "region": "世界",
+      "type": "インターネット交換点・接続拠点",
+      "description": "TeleGeographyが公開する世界のインターネット交換点（IX）の地図。交換点を選ぶと、通信事業者などがネットワークを相互接続する拠点を地図と施設一覧で確認できる。"
     }
   ]
 }

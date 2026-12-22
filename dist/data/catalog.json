@@ -10320,6 +10320,30 @@
       "https://otaru.geocloud.jp/",
       "https://www.city.otaru.lg.jp/docs/2025031700024/",
       "小樽市 北海道 行政地図 洪水 都市計画 地番図 認定路線 AED"
+    ],
+    [
+      "copernicus-myocean-pro",
+      "Copernicus Marine MyOcean Pro｜海洋データビューア",
+      "気象・海洋",
+      "世界",
+      "海水温・海流・深度・時系列",
+      "欧州委員会のCopernicus Marine Serviceを実施するMercator Ocean Internationalの公開ビューア。海水温や海流などを地図で重ね、時刻や深度を変えて海の状態を比較できる。",
+      "閲覧は無料・登録不要。ダウンロードなど一部機能には登録が必要。観測・モデル解析・予報はデータセットごとに区別する。",
+      "https://data.marine.copernicus.eu/viewer/expert",
+      "https://help.marine.copernicus.eu/en/articles/6482737-introduction-to-myocean-pro-viewer",
+      "Copernicus Marine MyOcean Pro Mercator Ocean 海洋 海水温 海流 クロロフィル 深度 時系列 観測 予報"
+    ],
+    [
+      "telegeography-internet-exchange-map",
+      "Internet Exchange Map｜世界のインターネット交換点",
+      "インフラ・通信",
+      "世界",
+      "インターネット交換点・接続拠点",
+      "TeleGeographyが公開する世界のインターネット交換点（IX）の地図。交換点を選ぶと、通信事業者などがネットワークを相互接続する拠点を地図と施設一覧で確認できる。",
+      "閲覧は無料・登録不要。掲載施設の情報であり、現在の通信経路や障害状況を示す地図ではない。",
+      "https://www.internetexchangemap.com/",
+      "https://www2.telegeography.com/map-services",
+      "TeleGeography Internet Exchange Map IX IXP インターネット 交換点 ピアリング 相互接続 通信"
     ]
   ],
   "platforms": {
