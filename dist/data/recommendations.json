@@ -854,5 +854,7 @@
   "zip-code-similarity": "数字が似ている街を、地図で見つけましょう。",
   "shadcnmaps": "地域を選べるSVG地図を試してみましょう。",
   "your-earth-travel-atlas": "次の旅で訪れたい場所を探してみましょう。",
-  "latest-imagery-checker": "衛星写真がいつ撮られたか、探してみませんか？"
+  "latest-imagery-checker": "衛星写真がいつ撮られたか、探してみませんか？",
+  "copernicus-myocean-pro": "海の表面から深いところまで、見比べてみませんか？",
+  "telegeography-internet-exchange-map": "インターネットがつながる場所を探せます。"
 }
