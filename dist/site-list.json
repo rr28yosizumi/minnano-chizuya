@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 864,
+  "count": 867,
   "entries": [
     {
       "id": "gsi",
@@ -9855,6 +9855,36 @@
       "region": "世界",
       "type": "公開統計を地域別に色分け表示",
       "description": "GoogleのData Commonsによる統計地図。人口・所得・年齢などの統計変数と地域単位を選び、行政区域ごとの分布や順位を比較できる。"
+    },
+    {
+      "id": "kitahiroshima-open-map",
+      "title": "北広島市オープンマップ",
+      "url": "https://city.kitahiroshima.geocloud.jp/",
+      "hostname": "city.kitahiroshima.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "都市計画・地番図・道路台帳を調べる",
+      "description": "北海道北広島市の公開型GIS。都市計画の指定状況、地番図、防災、道路台帳、上下水道台帳などをテーマ別に閲覧できる。"
+    },
+    {
+      "id": "mishima-public-gis",
+      "title": "三島市地図情報提供システム",
+      "url": "https://webgis.alandis.jp/mishima22/portal/index.html",
+      "hostname": "webgis.alandis.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "道路・上下水道台帳・住居表示街区図",
+      "description": "静岡県三島市の公開型GIS。道路台帳図、水道台帳図、下水道台帳図、住居表示街区図を選んで閲覧できる。道路台帳図では地図を拡大し、道路の位置や名称などを調べられる。"
+    },
+    {
+      "id": "musashino-map",
+      "title": "むさしのマップ｜武蔵野市公開型GIS",
+      "url": "https://musashino.geocloud.jp/",
+      "hostname": "musashino.geocloud.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "緑・公園と行政情報を地図で閲覧",
+      "description": "東京都武蔵野市の公開型GIS。緑・公園のテーマでは緑被の範囲、保存樹木、公園、街路樹などを地図で閲覧し、表示を切り替えられる。"
     }
   ]
 }

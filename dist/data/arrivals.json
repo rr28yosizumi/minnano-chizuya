@@ -2,6 +2,14 @@
   {
     "revision": "local-2026-12-23",
     "ids": [
+      "kitahiroshima-open-map",
+      "mishima-public-gis",
+      "musashino-map"
+    ]
+  },
+  {
+    "revision": "local-2026-12-23",
+    "ids": [
       "wikimapia",
       "data-commons-map-explorer"
     ]
