@@ -1,5 +1,12 @@
 [
   {
+    "revision": "local-2026-12-23",
+    "ids": [
+      "wikimapia",
+      "data-commons-map-explorer"
+    ]
+  },
+  {
     "revision": "local-2026-12-22",
     "ids": [
       "copernicus-myocean-pro",

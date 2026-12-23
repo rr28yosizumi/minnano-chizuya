@@ -10344,6 +10344,30 @@
       "https://www.internetexchangemap.com/",
       "https://www2.telegeography.com/map-services",
       "TeleGeography Internet Exchange Map IX IXP インターネット 交換点 ピアリング 相互接続 通信"
+    ],
+    [
+      "wikimapia",
+      "Wikimapia",
+      "基本地図",
+      "世界",
+      "利用者が場所の情報を書き込む世界地図",
+      "Wikimapiaの共同編集地図。地域名や施設などの場所タグを地図で探し、利用者が地物の輪郭や説明を登録できる。",
+      "投稿情報の精度・鮮度は場所ごとに異なる。投稿データと背景地図の再利用条件は別に確認する。",
+      "https://wikimapia.org/",
+      "https://wikimapia.org/team/",
+      "Wikimapia 世界地図 共同編集 場所タグ 地名 POI"
+    ],
+    [
+      "data-commons-map-explorer",
+      "Data Commons｜Map Explorer",
+      "地理・シミュレーション",
+      "世界",
+      "公開統計を地域別に色分け表示",
+      "GoogleのData Commonsによる統計地図。人口・所得・年齢などの統計変数と地域単位を選び、行政区域ごとの分布や順位を比較できる。",
+      "統計ごとに対象地域・年次・出典が異なる。最新の実況値ではなく、地図の表示年と出典を確認する。",
+      "https://datacommons.org/tools/map",
+      "https://docs.datacommons.org/what_is.html",
+      "Data Commons Google 統計 コロプレス 人口 所得 年齢 行政区域"
     ]
   ],
   "platforms": {

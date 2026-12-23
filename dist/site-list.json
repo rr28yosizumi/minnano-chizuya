@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 862,
+  "count": 864,
   "entries": [
     {
       "id": "gsi",
@@ -9835,6 +9835,26 @@
       "region": "世界",
       "type": "インターネット交換点・接続拠点",
       "description": "TeleGeographyが公開する世界のインターネット交換点（IX）の地図。交換点を選ぶと、通信事業者などがネットワークを相互接続する拠点を地図と施設一覧で確認できる。"
+    },
+    {
+      "id": "wikimapia",
+      "title": "Wikimapia",
+      "url": "https://wikimapia.org/",
+      "hostname": "wikimapia.org",
+      "category": "基本地図",
+      "region": "世界",
+      "type": "利用者が場所の情報を書き込む世界地図",
+      "description": "Wikimapiaの共同編集地図。地域名や施設などの場所タグを地図で探し、利用者が地物の輪郭や説明を登録できる。"
+    },
+    {
+      "id": "data-commons-map-explorer",
+      "title": "Data Commons｜Map Explorer",
+      "url": "https://datacommons.org/tools/map",
+      "hostname": "datacommons.org",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "公開統計を地域別に色分け表示",
+      "description": "GoogleのData Commonsによる統計地図。人口・所得・年齢などの統計変数と地域単位を選び、行政区域ごとの分布や順位を比較できる。"
     }
   ]
 }
