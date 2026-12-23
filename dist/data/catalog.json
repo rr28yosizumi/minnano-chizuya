@@ -10368,6 +10368,42 @@
       "https://datacommons.org/tools/map",
       "https://docs.datacommons.org/what_is.html",
       "Data Commons Google 統計 コロプレス 人口 所得 年齢 行政区域"
+    ],
+    [
+      "kitahiroshima-open-map",
+      "北広島市オープンマップ",
+      "基本地図",
+      "日本",
+      "都市計画・地番図・道路台帳を調べる",
+      "北海道北広島市の公開型GIS。都市計画の指定状況、地番図、防災、道路台帳、上下水道台帳などをテーマ別に閲覧できる。",
+      "主題図ごとの利用規約に従う。道路台帳は参考情報で、境界や権利を証明するものではない。詳細な操作はPC・タブレット推奨。",
+      "https://city.kitahiroshima.geocloud.jp/",
+      "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00158743.html",
+      "北広島市 北海道 行政地図 道路台帳 地番 都市計画 防災 GeoCloud"
+    ],
+    [
+      "mishima-public-gis",
+      "三島市地図情報提供システム",
+      "基本地図",
+      "日本",
+      "道路・上下水道台帳・住居表示街区図",
+      "静岡県三島市の公開型GIS。道路台帳図、水道台帳図、下水道台帳図、住居表示街区図を選んで閲覧できる。道路台帳図では地図を拡大し、道路の位置や名称などを調べられる。",
+      "主題図ごとの利用規約に従う。台帳図は参考情報であり、現地や権利関係を確定するものではない。",
+      "https://webgis.alandis.jp/mishima22/portal/index.html",
+      "https://www.city.mishima.shizuoka.jp/page/28623.html",
+      "三島市 静岡 行政地図 道路台帳 水道 下水道 住居表示 ALANDIS"
+    ],
+    [
+      "musashino-map",
+      "むさしのマップ｜武蔵野市公開型GIS",
+      "基本地図",
+      "日本",
+      "緑・公園と行政情報を地図で閲覧",
+      "東京都武蔵野市の公開型GIS。緑・公園のテーマでは緑被の範囲、保存樹木、公園、街路樹などを地図で閲覧し、表示を切り替えられる。",
+      "主題図ごとに利用条件が異なる。道路情報などは私的利用のみの条件があるため、各規約を確認する。地図は参考情報で、無断転載・商用利用はしない。",
+      "https://musashino.geocloud.jp/",
+      "https://www.city.musashino.lg.jp/shiseijoho/shisaku_keikaku/somubu_shisaku_keikaku/1053502.html",
+      "武蔵野市 東京 行政地図 緑被 公園 街路樹 保存樹木 GeoCloud"
     ]
   ],
   "platforms": {
