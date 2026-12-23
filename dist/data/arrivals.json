@@ -2,6 +2,14 @@
   {
     "revision": "local-2026-12-23",
     "ids": [
+      "shikuty",
+      "genzu-maker",
+      "signa-ign-spain"
+    ]
+  },
+  {
+    "revision": "local-2026-12-23",
+    "ids": [
       "ikaruga-web-map",
       "kasuga-digital-map",
       "kikuchi-map"
