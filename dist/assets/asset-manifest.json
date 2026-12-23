@@ -589,6 +589,23 @@
     "status": "ready"
   },
   {
+    "assetId": "lyuka-v2-sleep",
+    "filename": "lyuka-v2-sleep.webp",
+    "purpose": "リュカの居眠り専用差分（伏せた両目と小さな口、ロスレス）",
+    "dimensions": [
+      432,
+      352
+    ],
+    "format": "WebP",
+    "transparent": true,
+    "referenceImage": "dist/assets/lyuka-v2-900.webp",
+    "generationPrompt": "Precisely edit the existing Lyuka portrait. Preserve the exact original face geometry, head angle, glasses rims and reflections, hair, pose, outfit, lighting and alignment. Change only the eyes and mouth: fully closed, softly relaxed eyelids, no visible iris or sclera, tiny gently parted neutral mouth, subtle warm blush. Peacefully asleep, not smiling or frowning. Do not change any other area.\nImage 1 is the source. Image 2 shows only the intended sleeping expression. Maintain image 1's complete 3:4 framing. Thin delicate dark brown downward resting eyelashes in shallow U curves following the tilted head, no smiling arcs. Tiny soft oval lips, no teeth, no tongue, no symbols.",
+    "dependencies": [],
+    "attribution": "本プロジェクトのリュカ原画をImageGenで部分編集。表情の参考は作者提供の居眠りイメージ",
+    "license": "本サイト用の生成素材",
+    "status": "ready"
+  },
+  {
     "assetId": "lyuka-v2-parts",
     "filename": "lyuka-v2-parts.webp",
     "purpose": "リュカの閉眼・半眼・口・眉・視線の差分",

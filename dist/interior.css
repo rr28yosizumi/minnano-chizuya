@@ -239,14 +239,24 @@ body {
   height: 100%;
 }
 /* Each atlas cell is the same 432 × 352 crop at (288,312) on 1086 × 1448. */
-.lyuka-stage > span {
+.lyuka-stage > span,
+.lyuka-stage > img.lyuka-sleep {
   position: absolute;
   left: calc(100% * 288 / 1086);
   top: calc(100% * 312 / 1448);
   width: calc(100% * 432 / 1086);
   height: calc(100% * 352 / 1448);
-  background: var(--parts, none) center top / 100% 300% no-repeat;
   opacity: 0;
+}
+.lyuka-stage > span {
+  background: var(--parts, none) center top / 100% 300% no-repeat;
+}
+/* Single transparent crop above the blink layer, with no cross-fade. */
+.lyuka-stage > img.lyuka-sleep {
+  z-index: 2;
+}
+.lyuka-stage[data-face="sleepy"] > img.lyuka-sleep {
+  opacity: 1;
 }
 .lyuka-stage {
   --left-eye: radial-gradient(ellipse 20% 18% at 24% 60%, black 82%, transparent);
@@ -286,7 +296,6 @@ body {
 .lyuka-stage :is(.lyuka-mouth, .lyuka-frown) {
   mask-image: radial-gradient(ellipse 17% 14% at 63% 84%, black 80%, transparent);
 }
-.lyuka-stage[data-face="sleepy"] .lyuka-half,
 .lyuka-stage[data-face="troubled"] :is(.lyuka-frown, .lyuka-brows),
 .lyuka-stage[data-face="smile"] :is(.lyuka-closed, .lyuka-mouth),
 .lyuka-stage[data-face="wink"] .lyuka-mouth,

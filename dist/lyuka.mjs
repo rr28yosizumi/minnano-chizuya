@@ -1,4 +1,4 @@
-// All facial features share one atlas registered to the original portrait.
+// The atlas and the optional sleep overlay share the portrait's crop coordinates.
 const expressions = {
   happy: "smile",
   recommend: "smile",
@@ -49,6 +49,17 @@ export function createPortrait(assets, initialState) {
       base.src = assets.get("lyuka-v2-360.webp");
     }
     if (parts.src) return;
+    const sleepUrl = assets.get("lyuka-v2-sleep.webp");
+    if (sleepUrl) {
+      const sleep = new Image();
+      sleep.alt = "";
+      sleep.className = "lyuka-sleep";
+      sleep.src = sleepUrl;
+      // Keep the base visible even with an old manifest or a missing overlay.
+      sleep.decode().then(() => {
+        if (!events.signal.aborted) stage.append(sleep);
+      }).catch(() => {});
+    }
     parts.src = assets.get("lyuka-v2-parts.webp");
     Promise.all([base.decode(), parts.decode()]).then(() => {
       if (events.signal.aborted) return;
@@ -109,6 +120,10 @@ export function createPortrait(assets, initialState) {
     idleTimer = setTimeout(() => {
       if (state !== "idle" && state !== "welcome") return;
       sleeping = true;
+      // A blink already in progress must not show through the transparent crop.
+      for (const layer of stage.querySelectorAll(".lyuka-half, .lyuka-closed")) {
+        for (const animation of layer.getAnimations()) animation.cancel();
+      }
       resetLook();
       showFace();
     }, 45000);
