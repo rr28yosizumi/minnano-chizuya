@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 867,
+  "count": 870,
   "entries": [
     {
       "id": "gsi",
@@ -9885,6 +9885,36 @@
       "region": "日本",
       "type": "緑・公園と行政情報を地図で閲覧",
       "description": "東京都武蔵野市の公開型GIS。緑・公園のテーマでは緑被の範囲、保存樹木、公園、街路樹などを地図で閲覧し、表示を切り替えられる。"
+    },
+    {
+      "id": "ikaruga-web-map",
+      "title": "いかるがWEBマップ",
+      "url": "https://www.sonicweb-asp.jp/ikaruga/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "文化財・公共施設と行政地図",
+      "description": "奈良県斑鳩町の公開型GIS。公共施設や文化財を地図上で検索・切り替えできるほか、都市計画、道路、地番図、防災などのテーマを選べる。"
+    },
+    {
+      "id": "kasuga-digital-map",
+      "title": "かすがデジタルマップ",
+      "url": "https://www.sonicweb-asp.jp/kasuga/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "生活施設・道路・都市計画",
+      "description": "福岡県春日市の公開型GIS。赤ちゃんの駅、涼み処、図書館や介護サービスなどの生活施設を地図で表示し、分類ごとに切り替えられる。道路台帳・都市計画・下水道のテーマもある。"
+    },
+    {
+      "id": "kikuchi-map",
+      "title": "きくちまっぷ",
+      "url": "https://www.sonicweb-asp.jp/kikuchi/",
+      "hostname": "www.sonicweb-asp.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "都市計画・道路・航空写真の行政GIS",
+      "description": "熊本県菊池市の公開型GIS。用途地域など都市計画情報を色分けして閲覧できる。航空写真、道路・農道台帳、森林や下水道、地番の各テーマも用意されている。"
     }
   ]
 }
