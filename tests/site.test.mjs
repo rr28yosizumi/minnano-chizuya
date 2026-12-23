@@ -377,6 +377,34 @@ try {
     await click('.hero-actions a');
     await count(expected,expected);
   }
+  // Trigger the registered idle callback without adding 45 seconds to every CI run.
+  await call('Emulation.setEmulatedMedia',{features:[]});
+  await call('Page.addScriptToEvaluateOnNewDocument',{source:`
+    const schedule = window.setTimeout.bind(window);
+    window.setTimeout = (fn, ms, ...args) => {
+      if (ms === 45000) window.enterSleep = fn;
+      return schedule(fn, ms, ...args);
+    };`});
+  for (const [width,height,mobile] of [[1365,900,false],[390,844,true]]) {
+    await layout(width,height,mobile);
+    await visit('?page=about');
+    await until(()=>evaluate("!!window.enterSleep && !!document.querySelector('.lyuka-sleep')"),'sleep overlay decoded');
+    const face = () => evaluate("document.querySelector('.lyuka-stage').dataset.face");
+    const opacity = () => evaluate("getComputedStyle(document.querySelector('.lyuka-sleep')).opacity");
+    assert.equal(await face(),'normal');
+    assert.equal(await opacity(),'0');
+    await evaluate('window.enterSleep()');
+    assert.equal(await face(),'sleepy');
+    assert.equal(await opacity(),'1');
+    assert.ok(await evaluate(`['half','closed','gaze','mouth'].every(part =>
+      getComputedStyle(document.querySelector('.lyuka-'+part)).opacity === '0')`));
+    assert.equal(await evaluate(`(() => {
+      document.dispatchEvent(new Event('pointerdown'));
+      return document.querySelector('.lyuka-stage').dataset.face;
+    })()`),'waking');
+    assert.equal(await opacity(),'0');
+    await until(async()=>await face()==='normal','wake completed');
+  }
   assert.deepEqual(browser.errors,[]);
   console.log(JSON.stringify({browser:(await call('Browser.getVersion')).product,figures,status:'PASS'},null,2));
 } finally {await browser.close();}
