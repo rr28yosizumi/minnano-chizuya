@@ -10404,6 +10404,42 @@
       "https://musashino.geocloud.jp/",
       "https://www.city.musashino.lg.jp/shiseijoho/shisaku_keikaku/somubu_shisaku_keikaku/1053502.html",
       "武蔵野市 東京 行政地図 緑被 公園 街路樹 保存樹木 GeoCloud"
+    ],
+    [
+      "ikaruga-web-map",
+      "いかるがWEBマップ",
+      "基本地図",
+      "日本",
+      "文化財・公共施設と行政地図",
+      "奈良県斑鳩町の公開型GIS。公共施設や文化財を地図上で検索・切り替えできるほか、都市計画、道路、地番図、防災などのテーマを選べる。",
+      "主題図ごとの利用条件を確認。地図は参考情報であり、無断転載や営利利用はしない。",
+      "https://www.sonicweb-asp.jp/ikaruga/",
+      "https://www.town.ikaruga.nara.jp/0000003256.html",
+      "斑鳩町 奈良 文化財 法隆寺 公共施設 道路 都市計画 防災 SonicWeb"
+    ],
+    [
+      "kasuga-digital-map",
+      "かすがデジタルマップ",
+      "基本地図",
+      "日本",
+      "生活施設・道路・都市計画",
+      "福岡県春日市の公開型GIS。赤ちゃんの駅、涼み処、図書館や介護サービスなどの生活施設を地図で表示し、分類ごとに切り替えられる。道路台帳・都市計画・下水道のテーマもある。",
+      "主題図ごとの利用条件に従う。地図は参考情報であり、無断転載・営利利用はしない。",
+      "https://www.sonicweb-asp.jp/kasuga/",
+      "https://www.city.kasuga.fukuoka.jp/kurashi/digital/1007621.html",
+      "春日市 福岡 行政地図 公共施設 子育て 介護 道路台帳 都市計画 SonicWeb"
+    ],
+    [
+      "kikuchi-map",
+      "きくちまっぷ",
+      "基本地図",
+      "日本",
+      "都市計画・道路・航空写真の行政GIS",
+      "熊本県菊池市の公開型GIS。用途地域など都市計画情報を色分けして閲覧できる。航空写真、道路・農道台帳、森林や下水道、地番の各テーマも用意されている。",
+      "主題図ごとの利用条件に従う。参考情報であり、境界・権利関係を証明するものではない。無断転載・営利利用はしない。",
+      "https://www.sonicweb-asp.jp/kikuchi/",
+      "https://www.city.kikuchi.lg.jp/article/view/1019/16370.html",
+      "菊池市 熊本 行政地図 用途地域 都市計画 道路台帳 森林 地番 SonicWeb"
     ]
   ],
   "platforms": {
