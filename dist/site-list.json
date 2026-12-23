@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 870,
+  "count": 873,
   "entries": [
     {
       "id": "gsi",
@@ -9915,6 +9915,36 @@
       "region": "日本",
       "type": "都市計画・道路・航空写真の行政GIS",
       "description": "熊本県菊池市の公開型GIS。用途地域など都市計画情報を色分けして閲覧できる。航空写真、道路・農道台帳、森林や下水道、地番の各テーマも用意されている。"
+    },
+    {
+      "id": "shikuty",
+      "title": "シクティ",
+      "url": "https://shikuty.opus.riumu.net/",
+      "hostname": "shikuty.opus.riumu.net",
+      "category": "歴史・古地図",
+      "region": "日本",
+      "type": "市町村合併のタイムラインと地図パズル",
+      "description": "日本の市町村合併によって行政境界が変化した様子を時系列地図で再生する。都道府県・市町村・地方の地図パズルも探索できる。"
+    },
+    {
+      "id": "genzu-maker",
+      "title": "調査原図メーカー",
+      "url": "https://genzu-maker.pages.dev/",
+      "hostname": "genzu-maker.pages.dev",
+      "category": "地図づくり・開発",
+      "region": "日本",
+      "type": "等高線と地形図を調査用データに出力",
+      "description": "地理院標高データから範囲・縮尺を指定して等高線や地形表現を生成し、オリエンテーリングの調査原図をOCAD・OMAP・PNG・SHPなどで出力できる。"
+    },
+    {
+      "id": "signa-ign-spain",
+      "title": "SignA（スペイン国立地理情報システム）",
+      "url": "https://signa.ign.es/signa/",
+      "hostname": "signa.ign.es",
+      "category": "基本地図",
+      "region": "世界",
+      "type": "スペイン国立地理院の主題地図",
+      "description": "スペイン国立地理院の公開WebGIS。行政界・地名検索・地物属性の表示に加えて、交通、水系、保護地域、航空写真など多様な主題レイヤーを選べる。"
     }
   ]
 }

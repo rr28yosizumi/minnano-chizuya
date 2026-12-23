@@ -10440,6 +10440,42 @@
       "https://www.sonicweb-asp.jp/kikuchi/",
       "https://www.city.kikuchi.lg.jp/article/view/1019/16370.html",
       "菊池市 熊本 行政地図 用途地域 都市計画 道路台帳 森林 地番 SonicWeb"
+    ],
+    [
+      "shikuty",
+      "シクティ",
+      "歴史・古地図",
+      "日本",
+      "市町村合併のタイムラインと地図パズル",
+      "日本の市町村合併によって行政境界が変化した様子を時系列地図で再生する。都道府県・市町村・地方の地図パズルも探索できる。",
+      "歴史的境界は公開データ等に基づく再現で、小島などの省略がある。厳密な境界・合併日の確認には公式資料を参照。",
+      "https://shikuty.opus.riumu.net/",
+      "https://github.com/torifo/shikuty",
+      "行政界 市町村合併 時系列 パズル 地形 歴史"
+    ],
+    [
+      "genzu-maker",
+      "調査原図メーカー",
+      "地図づくり・開発",
+      "日本",
+      "等高線と地形図を調査用データに出力",
+      "地理院標高データから範囲・縮尺を指定して等高線や地形表現を生成し、オリエンテーリングの調査原図をOCAD・OMAP・PNG・SHPなどで出力できる。",
+      "試作版。調査用の下図であり現地測量や完成した競技地図ではない。標高データや出力物の利用条件を確認。",
+      "https://genzu-maker.pages.dev/",
+      "https://genzu-maker.pages.dev/",
+      "オリエンテーリング 調査原図 等高線 DEM OCAD OMAP SHP 地理院"
+    ],
+    [
+      "signa-ign-spain",
+      "SignA（スペイン国立地理情報システム）",
+      "基本地図",
+      "世界",
+      "スペイン国立地理院の主題地図",
+      "スペイン国立地理院の公開WebGIS。行政界・地名検索・地物属性の表示に加えて、交通、水系、保護地域、航空写真など多様な主題レイヤーを選べる。",
+      "各データの出典・更新時期・利用条件を確認。画面は主にスペイン語。",
+      "https://signa.ign.es/signa/",
+      "https://www.ign.es/web/preguntas-frecuentes",
+      "スペイン IGN SIGNA WebGIS 行政界 航空写真 主題図"
     ]
   ],
   "platforms": {
