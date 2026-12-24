@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 873,
+  "count": 877,
   "entries": [
     {
       "id": "gsi",
@@ -9945,6 +9945,46 @@
       "region": "世界",
       "type": "スペイン国立地理院の主題地図",
       "description": "スペイン国立地理院の公開WebGIS。行政界・地名検索・地物属性の表示に加えて、交通、水系、保護地域、航空写真など多様な主題レイヤーを選べる。"
+    },
+    {
+      "id": "map11-football",
+      "title": "Map11",
+      "url": "https://map11.net/",
+      "hostname": "map11.net",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "世界のサッカークラブと本拠地",
+      "description": "Afonso Nóbregaによるコミュニティ型サッカークラブ地図。クラブ名・競技場名や国・リーグ階層から探し、本拠地、対戦ライバル、スタジアムの変遷などを調べられる。"
+    },
+    {
+      "id": "tabilabo-zoomap",
+      "title": "たビラボ全国動物園水族館MAP",
+      "url": "https://tabilabo.pages.dev/tabimap/",
+      "hostname": "tabilabo.pages.dev",
+      "category": "地理・シミュレーション",
+      "region": "日本",
+      "type": "動物園・水族館を都道府県から探索",
+      "description": "全国の園館を都道府県別の模式地図で探し、施設種別、ビーバー飼育、料金などで絞り込める。施設の詳細には営業案内や公式サイトへのリンクもある。"
+    },
+    {
+      "id": "edo-han-ryoseikoku-overlay",
+      "title": "江戸の藩 × 令制国 × 現代都道府県",
+      "url": "https://ok2nd.github.io/leaflet/han/map.html",
+      "hostname": "ok2nd.github.io",
+      "category": "歴史・古地図",
+      "region": "日本",
+      "type": "藩・旧国・現在の都道府県を比較",
+      "description": "藩と旧国名、現代の都道府県の境界をレイヤーで切り替え、地名や藩を探して関連する説明を閲覧できる個人制作の地図。"
+    },
+    {
+      "id": "kamaishi-e-map",
+      "title": "かまいしe-マップ",
+      "url": "https://www2.wagmap.jp/kamaishi/Portal",
+      "hostname": "www2.wagmap.jp",
+      "category": "基本地図",
+      "region": "日本",
+      "type": "釜石市の都市計画・道路等の行政地図",
+      "description": "岩手県釜石市の公開型GIS。用途地域・都市施設・津波防災拠点市街地形成施設などの都市計画情報、道路関連、下水道、公衆無線LANの各地図を閲覧できる。"
     }
   ]
 }

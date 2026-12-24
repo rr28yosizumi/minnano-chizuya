@@ -1,5 +1,14 @@
 [
   {
+    "revision": "local-2026-12-24",
+    "ids": [
+      "map11-football",
+      "tabilabo-zoomap",
+      "edo-han-ryoseikoku-overlay",
+      "kamaishi-e-map"
+    ]
+  },
+  {
     "revision": "local-2026-12-23",
     "ids": [
       "shikuty",
