@@ -875,5 +875,10 @@
   "map11-football": "世界のサッカークラブを探しましょう。",
   "tabilabo-zoomap": "気になる動物園や水族館を探しましょう。",
   "edo-han-ryoseikoku-overlay": "昔の藩と今の県境を比べてみましょう。",
-  "kamaishi-e-map": "釜石のまちづくりの地図を見ましょう。"
+  "kamaishi-e-map": "釜石のまちづくりの地図を見ましょう。",
+  "procedural-tokyo": "東京の街を空から眺めてみましょう。",
+  "shinjuku-station-tps": "新宿の地下街を歩いてみましょう。",
+  "c109-3d-map": "即売会の会場を立体で下見しましょう。",
+  "city-generator-knt5": "標高から街が立ち上がる様子を見ましょう。",
+  "csmap-on-maplibre": "地形の細かな起伏を見比べましょう。"
 }

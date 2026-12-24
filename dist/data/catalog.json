@@ -10524,6 +10524,66 @@
       "https://www2.wagmap.jp/kamaishi/Portal",
       "https://www.city.kamaishi.iwate.jp/docs/2025072900094/",
       "岩手県 釜石市 都市計画 道路 下水道 公開型GIS WAGMAP"
+    ],
+    [
+      "procedural-tokyo",
+      "Procedural Tokyo",
+      "街並み・3D",
+      "日本",
+      "東京の実在地形を再構成した3D街並み",
+      "jeantimexによるPLATEAU・地理院標高・OpenStreetMapを基にした3D都市探索デモ。写実的な外観と抽象的な建物モデルを切り替えられ、都市・時間帯などの設定を変更できる。",
+      "交通・列車・照明などには手続き生成表現が含まれ、実況ではない。作者はモバイル非推奨。PC・WebGL対応環境向け。",
+      "https://jeantimex.github.io/tokyo/",
+      "https://github.com/jeantimex/tokyo",
+      "Procedural Tokyo PLATEAU 東京 3D OSM WebGL three.js 街並み"
+    ],
+    [
+      "shinjuku-station-tps",
+      "Shinjuku Station TPS View",
+      "街並み・3D",
+      "日本",
+      "新宿駅地下街を三人称で探索",
+      "satoshi7190による新宿駅周辺の3D探索デモ。PLATEAU新宿区2023年度の都市モデルや歩行空間ネットワーク等を使い、人物をキーボードや画面の操作パッドで移動させて構内の立体構造を眺められる。",
+      "実験的な非公式デモ。現行の駅構内案内や通行可能性を保証しない。PCで描画・キーボード移動確認。",
+      "https://satoshi7190.github.io/three-plateau-tps/",
+      "https://github.com/satoshi7190/three-plateau-tps",
+      "新宿駅 地下街 TPS Three.js PLATEAU 歩行空間 3D"
+    ],
+    [
+      "c109-3d-map",
+      "C109 3Dマップ（非公式）",
+      "街並み・3D",
+      "日本",
+      "即売会の会場と机の配置を立体で見る",
+      "さーさーによる東京ビッグサイトのコミックマーケット109向け個人制作の会場地図。会場・周辺を3D表示し、階の切替や配置番号で個別スペースを探せる。会場建物にはOpenStreetMap、周辺建物にはPLATEAUを使用。",
+      "2026年12月29〜31日の開催回に対応する非公式試作。事前探索向けであり、当日は主催者・スタッフの案内を優先。配置情報は不完全な場合がある。",
+      "https://sokubai3d.textetc.net/",
+      "https://zenn.dev/sasasasasasa/articles/ad36a7fa503be7",
+      "C109 コミックマーケット 東京ビッグサイト 即売会 配置図 屋内 3D PLATEAU"
+    ],
+    [
+      "city-generator-knt5",
+      "City Generator",
+      "地図づくり・開発",
+      "日本",
+      "標高データと建物外周から3D市街地を生成",
+      "knt5によるブラウザー上の技術デモ。JAXAのALOS DSMと国土地理院の建物外周線・DEMを組み合わせ、選択した東京の地区の建物高さを推定して3D表示する。",
+      "実測の個別建物高さではなく推定値。過去のデータに基づく技術実験で現況や精度を保証しない。",
+      "https://knt5.github.io/demo/city-generator/",
+      "https://github.com/knt5/city-generator",
+      "JAXA ALOS DSM DEM 国土地理院 3D 建物 高さ推定 WebGL"
+    ],
+    [
+      "csmap-on-maplibre",
+      "CS立体図 on MapLibre",
+      "環境・衛星",
+      "日本",
+      "各地のCS立体図を重ねて微地形を見る",
+      "shi-worksによるWeb地図。作者資料にある全国各地のCS立体図41レイヤーを切り替え、透過度を調整できる。地理院の背景地図と産総研標高タイルによる地形表示等にも対応。",
+      "地域ごとに収録範囲・計測年度・解像度・利用条件が異なる。地形や追加レイヤーの全機能は未検証。",
+      "https://shiwaku.github.io/csmap-on-maplibre/",
+      "https://github.com/shiwaku/csmap-on-maplibre",
+      "CS立体図 MapLibre 標高 DEM 地形 森林 微地形 PLATEAU"
     ]
   ],
   "platforms": {
