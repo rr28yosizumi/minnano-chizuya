@@ -2,6 +2,16 @@
   {
     "revision": "local-2026-12-24",
     "ids": [
+      "procedural-tokyo",
+      "shinjuku-station-tps",
+      "c109-3d-map",
+      "city-generator-knt5",
+      "csmap-on-maplibre"
+    ]
+  },
+  {
+    "revision": "local-2026-12-24",
+    "ids": [
       "map11-football",
       "tabilabo-zoomap",
       "edo-han-ryoseikoku-overlay",

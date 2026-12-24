@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 877,
+  "count": 882,
   "entries": [
     {
       "id": "gsi",
@@ -9985,6 +9985,56 @@
       "region": "日本",
       "type": "釜石市の都市計画・道路等の行政地図",
       "description": "岩手県釜石市の公開型GIS。用途地域・都市施設・津波防災拠点市街地形成施設などの都市計画情報、道路関連、下水道、公衆無線LANの各地図を閲覧できる。"
+    },
+    {
+      "id": "procedural-tokyo",
+      "title": "Procedural Tokyo",
+      "url": "https://jeantimex.github.io/tokyo/",
+      "hostname": "jeantimex.github.io",
+      "category": "街並み・3D",
+      "region": "日本",
+      "type": "東京の実在地形を再構成した3D街並み",
+      "description": "jeantimexによるPLATEAU・地理院標高・OpenStreetMapを基にした3D都市探索デモ。写実的な外観と抽象的な建物モデルを切り替えられ、都市・時間帯などの設定を変更できる。"
+    },
+    {
+      "id": "shinjuku-station-tps",
+      "title": "Shinjuku Station TPS View",
+      "url": "https://satoshi7190.github.io/three-plateau-tps/",
+      "hostname": "satoshi7190.github.io",
+      "category": "街並み・3D",
+      "region": "日本",
+      "type": "新宿駅地下街を三人称で探索",
+      "description": "satoshi7190による新宿駅周辺の3D探索デモ。PLATEAU新宿区2023年度の都市モデルや歩行空間ネットワーク等を使い、人物をキーボードや画面の操作パッドで移動させて構内の立体構造を眺められる。"
+    },
+    {
+      "id": "c109-3d-map",
+      "title": "C109 3Dマップ（非公式）",
+      "url": "https://sokubai3d.textetc.net/",
+      "hostname": "sokubai3d.textetc.net",
+      "category": "街並み・3D",
+      "region": "日本",
+      "type": "即売会の会場と机の配置を立体で見る",
+      "description": "さーさーによる東京ビッグサイトのコミックマーケット109向け個人制作の会場地図。会場・周辺を3D表示し、階の切替や配置番号で個別スペースを探せる。会場建物にはOpenStreetMap、周辺建物にはPLATEAUを使用。"
+    },
+    {
+      "id": "city-generator-knt5",
+      "title": "City Generator",
+      "url": "https://knt5.github.io/demo/city-generator/",
+      "hostname": "knt5.github.io",
+      "category": "地図づくり・開発",
+      "region": "日本",
+      "type": "標高データと建物外周から3D市街地を生成",
+      "description": "knt5によるブラウザー上の技術デモ。JAXAのALOS DSMと国土地理院の建物外周線・DEMを組み合わせ、選択した東京の地区の建物高さを推定して3D表示する。"
+    },
+    {
+      "id": "csmap-on-maplibre",
+      "title": "CS立体図 on MapLibre",
+      "url": "https://shiwaku.github.io/csmap-on-maplibre/",
+      "hostname": "shiwaku.github.io",
+      "category": "環境・衛星",
+      "region": "日本",
+      "type": "各地のCS立体図を重ねて微地形を見る",
+      "description": "shi-worksによるWeb地図。作者資料にある全国各地のCS立体図41レイヤーを切り替え、透過度を調整できる。地理院の背景地図と産総研標高タイルによる地形表示等にも対応。"
     }
   ]
 }
