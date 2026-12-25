@@ -10584,6 +10584,90 @@
       "https://shiwaku.github.io/csmap-on-maplibre/",
       "https://github.com/shiwaku/csmap-on-maplibre",
       "CS立体図 MapLibre 標高 DEM 地形 森林 微地形 PLATEAU"
+    ],
+    [
+      "shinjuku-station-indoor",
+      "Shinjuku Station Indoor",
+      "街並み・3D",
+      "日本",
+      "新宿駅構内の階層を線画で立体表示",
+      "satoshi7190による新宿駅周辺屋内地図データ（国土交通省）の3D可視化実験。地上・地下の各階や歩行者ネットワークの表示を切り替え、新宿駅の複雑な立体構造を眺められる。",
+      "実験的な個人デモ。現行の駅構内案内・通行可能性を示すものではない。",
+      "https://satoshi7190.github.io/Shinjuku-indoor-threejs-demo/",
+      "https://github.com/satoshi7190/Shinjuku-indoor-threejs-demo",
+      "新宿駅 屋内地図 歩行者ネットワーク Three.js 3D 線画"
+    ],
+    [
+      "snow-city",
+      "Snow City",
+      "街並み・3D",
+      "日本",
+      "実在の街をスノードームに入れて鑑賞",
+      "チーム・シマエナガによるPLATEAUの3D都市モデルを利用した作品。ギャラリーで札幌・東京などの街を選び、スノードームの背景を切り替えて鑑賞できる。PLATEAU AWARD 2022グランプリ・UI/UXデザイン賞受賞。",
+      "降雪の実況ではない。ギャラリーの描画と操作を確認。オリジナル作品作成・対応範囲は未検証。",
+      "https://snow-city.vercel.app/",
+      "https://www.mlit.go.jp/plateau/journal/j029/",
+      "PLATEAU スノードーム 札幌 東京 3D 都市 鑑賞"
+    ],
+    [
+      "tokyo-cbd-1sqmi",
+      "Tokyo CBD · 1.00 sq mi",
+      "街並み・3D",
+      "日本",
+      "東京の約1平方マイルを3D探索",
+      "oherna25によるOpenStreetMapデータを使った単一HTMLの3D市街地デモ。飯田橋・市ヶ谷周辺の約1.6 km四方を探索でき、飛行視点や俯瞰地図などのカメラ、建物用途フィルターを切り替えられる。",
+      "建物高さにはタグ値や推定値を含み、実測値・現況を保証しない。交通表現は実際の運行ではない。",
+      "https://oherna25.github.io/tokyo-1sqmi/",
+      "https://github.com/oherna25/tokyo-1sqmi",
+      "東京 千代田 飯田橋 OSM 3D 市街地 カメラ"
+    ],
+    [
+      "nijigasaki-virtual-location-map",
+      "虹ヶ咲バーチャル聖地巡礼マップ",
+      "街並み・3D",
+      "日本",
+      "臨海副都心の3D都市モデルで作品の舞台探し",
+      "raokieyによる個人制作のWeb地図。東京・臨海副都心のPLATEAU 3D都市モデルにアニメの登場地点を重ね、マーカーを選択して場面の説明を確認できる。",
+      "非公式ファン作品。作者はPC表示を推奨。背景が暗い表示になる場合があり、全レイヤーや軽量版は未検証。",
+      "https://raokiey.github.io/nijigasaki-virtual-location-map/index.html",
+      "https://github.com/raokiey/nijigasaki-virtual-location-map",
+      "虹ヶ咲 アニメ 聖地巡礼 臨海副都心 PLATEAU Cesium 3D"
+    ],
+    [
+      "gsi-vector-3d-like-building",
+      "地理院地図Vector｜3D風建物サンプル",
+      "地図づくり・開発",
+      "日本",
+      "建物種別ごとの固定値で3D風表示",
+      "国土地理院によるベクトルタイルの実験的な表示サンプル。建物ポリゴンを立体風に描画し、標準地図・写真と注記・ダークモード風のスタイルを切り替えられる。",
+      "建物の高さは地物の種別ごとの固定値で、実測値や個別建物の高さ推定ではない。実験提供のため予告なく変更・終了する場合がある。",
+      "https://gsi-cyberjapan.github.io/gsivectortile-3d-like-building/index.html",
+      "https://github.com/gsi-cyberjapan/gsivectortile-3d-like-building",
+      "地理院地図Vector Mapbox GL JS ベクトルタイル 建物 立体風"
+    ],
+    [
+      "visualize-geojson-threejs",
+      "Visualize GeoJSON with Three.js",
+      "街並み・3D",
+      "日本",
+      "駅・地下街などの屋内地図を3D化",
+      "MurakawaTakuyaによるGeoJSONの立体表示デモ。国土交通省の屋内地図オープンデータを使い、名古屋ユニモール・新宿駅・東京駅・成田空港など7地点を選択できる。",
+      "名古屋ユニモールで描画と階レイヤー切替確認。その他の地点や現行の通行可否は未検証。公式の施設案内ではない。",
+      "https://visualize-geo-json-with-three-js.vercel.app/",
+      "https://github.com/MurakawaTakuya/Visualize-GeoJSON-with-Three-js",
+      "GeoJSON Three.js 屋内地図 ユニモール 駅 空港 立体"
+    ],
+    [
+      "plateau-tokyo-tower-art",
+      "Project PLATEAU Sample Tokyo Tower",
+      "街並み・3D",
+      "日本",
+      "東京タワー周辺を色彩豊かな3D作品に",
+      "長谷川氏によるクリエイティブコーディング作品。PLATEAUの東京タワー周辺の建物や道路を独特の色・縞模様で描画し、ドラッグで視点を変えて鑑賞できる。",
+      "実在の都市モデルを素材とした表現実験で、正確な属性・現況を示す地図ではない。その他の表現モードは未検証。",
+      "https://unshift.co.jp/labs/plateau-tokyo-tower/",
+      "https://www.mlit.go.jp/plateau/journal/j0101/",
+      "PLATEAU 東京タワー クリエイティブコーディング Three.js 3D 色彩"
     ]
   ],
   "platforms": {

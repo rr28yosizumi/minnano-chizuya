@@ -1,5 +1,17 @@
 [
   {
+    "revision": "local-2026-12-25",
+    "ids": [
+      "shinjuku-station-indoor",
+      "snow-city",
+      "tokyo-cbd-1sqmi",
+      "nijigasaki-virtual-location-map",
+      "gsi-vector-3d-like-building",
+      "visualize-geojson-threejs",
+      "plateau-tokyo-tower-art"
+    ]
+  },
+  {
     "revision": "local-2026-12-24",
     "ids": [
       "procedural-tokyo",

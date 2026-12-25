@@ -880,5 +880,12 @@
   "shinjuku-station-tps": "新宿の地下街を歩いてみましょう。",
   "c109-3d-map": "即売会の会場を立体で下見しましょう。",
   "city-generator-knt5": "標高から街が立ち上がる様子を見ましょう。",
-  "csmap-on-maplibre": "地形の細かな起伏を見比べましょう。"
+  "csmap-on-maplibre": "地形の細かな起伏を見比べましょう。",
+  "shinjuku-station-indoor": "新宿駅の立体構造を見てみましょう。",
+  "snow-city": "小さな街のスノードームを眺めましょう。",
+  "tokyo-cbd-1sqmi": "東京の街を上空から見てみましょう。",
+  "nijigasaki-virtual-location-map": "臨海副都心で作品の舞台を探しましょう。",
+  "gsi-vector-3d-like-building": "地形図の建物を立体風に見てみましょう。",
+  "visualize-geojson-threejs": "地下街の立体構造を見比べましょう。",
+  "plateau-tokyo-tower-art": "東京の街の色彩表現を楽しみましょう。"
 }
