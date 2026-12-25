@@ -2,6 +2,12 @@
   {
     "revision": "local-2026-12-25",
     "ids": [
+      "lotrproject-middle-earth"
+    ]
+  },
+  {
+    "revision": "local-2026-12-25",
+    "ids": [
       "caltopo",
       "interactive-earthquake-browser",
       "layers-of-london",
