@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 889,
+  "count": 890,
   "entries": [
     {
       "id": "gsi",
@@ -10105,6 +10105,16 @@
       "region": "日本",
       "type": "東京タワー周辺を色彩豊かな3D作品に",
       "description": "長谷川氏によるクリエイティブコーディング作品。PLATEAUの東京タワー周辺の建物や道路を独特の色・縞模様で描画し、ドラッグで視点を変えて鑑賞できる。"
+    },
+    {
+      "id": "3dbag",
+      "title": "3DBAG",
+      "url": "https://3dbag.nl/en/viewer",
+      "hostname": "3dbag.nl",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "オランダ全土の公的建物データを3Dで探索",
+      "description": "TU Delftの3D地理情報研究グループと3DGIによる全国規模の3D建物モデル。公的建物登録（BAG）と航空レーザー標高（AHN）を組み合わせたモデルを地図上に描画し、地域検索、建物の選択と属性確認ができる。"
     }
   ]
 }

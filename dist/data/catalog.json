@@ -10668,6 +10668,18 @@
       "https://unshift.co.jp/labs/plateau-tokyo-tower/",
       "https://www.mlit.go.jp/plateau/journal/j0101/",
       "PLATEAU 東京タワー クリエイティブコーディング Three.js 3D 色彩"
+    ],
+    [
+      "3dbag",
+      "3DBAG",
+      "街並み・3D",
+      "世界",
+      "オランダ全土の公的建物データを3Dで探索",
+      "TU Delftの3D地理情報研究グループと3DGIによる全国規模の3D建物モデル。公的建物登録（BAG）と航空レーザー標高（AHN）を組み合わせたモデルを地図上に描画し、地域検索、建物の選択と属性確認ができる。",
+      "無料・登録不要の閲覧。モデルの精度・鮮度・収録範囲は地点ごとに異なり、属性は測量結果を保証しない。データはCC BY 4.0（© 3DBAG by tudelft3d and 3DGI）。第三者の素材は別条件。",
+      "https://3dbag.nl/en/viewer",
+      "https://docs.3dbag.nl/en/overview/release_notes/#20261215",
+      "オランダ BAG AHN CityJSON LoD 3D 建物 標高 TU Delft 3DGI"
     ]
   ],
   "platforms": {
