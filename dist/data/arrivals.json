@@ -2,6 +2,12 @@
   {
     "revision": "local-2026-12-25",
     "ids": [
+      "3dbag"
+    ]
+  },
+  {
+    "revision": "local-2026-12-25",
+    "ids": [
       "shinjuku-station-indoor",
       "snow-city",
       "tokyo-cbd-1sqmi",
