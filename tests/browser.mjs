@@ -23,7 +23,7 @@ export async function openBrowser() {
   let buffer = '';
   let sessionId;
   const replies = new Map();
-  const errors = [];
+  const errors = [], external = [], headers = [];
   const root = path.resolve('dist');
   const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8',
     '.mjs':'text/javascript; charset=utf-8', '.js':'text/javascript; charset=utf-8',
@@ -44,6 +44,15 @@ export async function openBrowser() {
     const url = new URL(request.url);
     const filename = path.resolve(root, '.' + decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname));
     if (url.origin !== 'https://mapshop.test' || !filename.startsWith(root + path.sep)) {
+      external.push(url.href);
+      headers.push(request.headers);
+      if (url.href === 'https://maps.gsi.go.jp/approved.png') {
+        const bytes = await fs.readFile(path.join(root, 'assets/plate-0.webp'));
+        return call('Fetch.fulfillRequest', {requestId, responseCode:200,
+          responseHeaders:[{name:'Content-Type',value:'image/webp'},
+            {name:'Access-Control-Allow-Origin',value:'*'},{name:'Cache-Control',value:'no-store'}],
+          body:bytes.toString('base64')});
+      }
       return call('Fetch.failRequest', {requestId,errorReason:'BlockedByClient'});
     }
     let bytes;
@@ -64,6 +73,8 @@ export async function openBrowser() {
         // Full-page navigation can cancel an in-flight lazy image request.
         if (!e.message.includes('Invalid InterceptionId')) errors.push(e.message);
       });
+      if (message.method === 'Runtime.consoleAPICalled' && message.params.type === 'error')
+        errors.push(message.params.args.map(a=>a.value || a.description).join(' '));
       if (message.method === 'Runtime.exceptionThrown') errors.push(message.params.exceptionDetails.exception?.description || message.params.exceptionDetails.text);
     }
   });
@@ -75,12 +86,12 @@ export async function openBrowser() {
     const {targetInfos} = await call('Target.getTargets');
     ({sessionId} = await call('Target.attachToTarget',{targetId:targetInfos.find(t=>t.type==='page').targetId,flatten:true}));
     await call('Page.enable'); await call('Runtime.enable');
-    await call('Fetch.enable', {patterns:[{urlPattern:'https://*'}]});
+    await call('Fetch.enable', {patterns:[{urlPattern:'https://*'},{urlPattern:'http://*'}]});
   } catch (error) { await close(); throw error; }
   async function evaluate(expression) {
     const response = await call('Runtime.evaluate', {expression,awaitPromise:true,returnByValue:true,userGesture:true});
     if (response.exceptionDetails) throw new Error(response.exceptionDetails.exception?.description || response.exceptionDetails.text);
     return response.result.value;
   }
-  return {call, close, evaluate, errors};
+  return {call, close, evaluate, errors, external, headers};
 }

@@ -114,3 +114,26 @@ html:has(#reader[open]){overflow:hidden}
   #reader .entry-links a{font-size:13px}
   #reader .entry-links a:first-child{padding-inline:4px}
 }
+
+#reader .preview {
+  overflow-wrap:anywhere;
+  line-height:1.55;
+  border-top:3px double #976635;
+  padding:8px 3px;
+}
+#reader .preview :is(small,strong) { display:block; margin-block:6px }
+#reader .preview h3 { font:700 18px var(--serif); margin:4px auto 12px; text-align:center }
+#reader .preview img { display:block; width:100%; height:auto; max-height:24dvh; object-fit:contain }
+#reader .preview-settings { border-top:1px dotted #976635; margin-top:12px }
+#reader .preview-choice { display:flex; gap:8px; min-height:44px; align-items:center; cursor:pointer; font-size:14px; font-weight:700 }
+#reader .preview-choice input { flex:none; width:20px; height:20px; accent-color:#284e45 }
+#reader .preview-art a { display:block; min-height:44px }
+#reader .preview-art a::after { display:none }
+#reader .verso { pointer-events:auto }
+#reader .verso .preview { overflow:auto; overscroll-behavior:contain; scrollbar-width:thin }
+@media(max-width:719px) {
+  #reader .right { overflow:auto; overscroll-behavior:contain }
+  #reader .right > * { flex:none; overflow:visible; max-height:none }
+  #reader .entry-links { max-height:none; overflow:visible; margin-bottom:12px }
+  #reader .copy .plate { display:none }
+}

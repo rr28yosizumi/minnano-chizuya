@@ -236,7 +236,7 @@ try {
   const content=await evaluate("document.querySelector('#reader').innerText");
   for(const field of record.slice(1,7)) assert.ok(content.includes(field),field);
   assert.ok(content.includes(record[9]));
-  const links=await evaluate("Array.from(document.querySelectorAll('#reader a[target=_blank]'),a=>[a.href,a.rel])");
+  const links=await evaluate("Array.from(document.querySelectorAll('#reader .entry-links a[target=_blank]'),a=>[a.href,a.rel])");
   assert.deepEqual(links.map(l=>l[0]),record.slice(7,9));assert.ok(links.every(l=>l[1].includes('noopener')&&l[1].includes('noreferrer')));
   await click('#reader .return');
   await until(()=>evaluate("!document.querySelector('#reader').open"),'return to shelf');
@@ -377,6 +377,178 @@ try {
     await click('.hero-actions a');
     await count(expected,expected);
   }
+  for (const [width,height,mobile] of [[1365,900,false],[390,844,true]]) {
+    await layout(width,height,mobile);
+    await visit('?page=maps');
+    const before = browser.external.length;
+    await click('nav [data-page=stats]');
+    assert.equal(await screenId(),'蔵書の記録');
+    assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth"));
+    const row = '.ledger a.tally';
+    await assertReachable(row);
+    const n = await evaluate("parseInt(document.querySelector('.ledger a.tally strong').textContent)");
+    const point = await evaluate(`(() => {
+      const r = document.querySelector('.ledger a.tally').getBoundingClientRect();
+      return { x:r.left+r.width/2, y:r.top+r.height/2 };
+    })()`);
+    if (mobile) {
+      await call('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point]});
+      await call('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+    } else await click(row);
+    await count(n);
+    await evaluate("document.querySelector('#cards .cover').focus()");
+    for (const type of ['keyDown','keyUp'])
+      await call('Input.dispatchKeyEvent',{type,key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+    await until(()=>evaluate("document.querySelector('#reader[open] .preview') && !document.querySelector('#reader .right').inert"),'keyboard reader');
+    const preview = mobile ? '.right .preview' : '.verso .preview';
+    await assertReachable(preview);
+    assert.ok(await evaluate(`(async()=>{
+      const p=document.querySelector('.preview');
+      await p.querySelector('img').decode();
+      return !p.closest('[inert],[aria-hidden=true]') && p.scrollWidth<=p.clientWidth+1;
+    })()`));
+    await evaluate("history.back()");
+    await until(()=>evaluate("!document.querySelector('#reader').open && document.activeElement.matches('.cover')"),'restore cover focus');
+    await evaluate("history.back()");
+    await until(async()=>await screenId()==='蔵書の記録','back to ledger');
+    await visit('?page=maps&q=nasa-spot-the-station');
+    await click('[data-entry=nasa-spot-the-station] .cover');
+    await until(()=>evaluate("document.querySelector('.preview')?.textContent.includes('Spot The Station - NASA')"),'static OGP');
+    if (mobile) assert.ok(await evaluate("!!document.querySelector('.entry-body p + .entry-links')"));
+    await layout(mobile?1200:390,height,!mobile);
+    await until(()=>evaluate("!!document.querySelector('"+(mobile?'.verso':'.right')+" .preview')"),'move preview on resize');
+    await click('#reader .return');
+    await until(()=>evaluate("!document.querySelector('#reader').open"),'close resized book');
+    assert.deepEqual(browser.external.slice(before),[]);
+  }
+  const mock = await call('Page.addScriptToEvaluateOnNewDocument',{source:`
+    const broken = location.search.includes('broken');
+    const localFile = 'preview-gsi.webp';
+    const rights = {id:'gsi', url:'https://maps.gsi.go.jp/', file:localFile,
+      status:'approved', publicDisplay:true, reviewedOn:'2026-12-25',
+      basis:'Test fixture', attribution:'Test credit', sourceUrl:'https://example.org/art.webp',
+      licenseUrl:'https://example.org/permission'};
+    const getPreview = window.fetch.bind(window);
+    window.fetch = (path, options) => path === 'data/preview-images.json' && broken
+      ? Promise.resolve(Response.json([rights])) : path === 'data/previews.json'
+      ? Promise.resolve(Response.json([{ id:'gsi', url:'https://maps.gsi.go.jp/',
+          status:'ok', fetchedAt:'2026-01-01T00:00:00Z', title:'<img src=x onerror=alert(1)>',
+          image:broken ? localFile : 'https://example.org/unapproved.png' }]))
+      : getPreview(path, options);`});
+  const requests = browser.external.length;
+  await visit('?page=maps&q=gsi');
+  await click('[data-entry=gsi] .cover');
+  assert.equal(await evaluate("document.querySelector('.preview strong').textContent"),'<img src=x onerror=alert(1)>');
+  assert.ok(await evaluate("document.querySelector('.preview img').src.startsWith(location.origin+'/assets/')"));
+  await visit('?page=maps&q=gsi&broken');
+  await click('[data-entry=gsi] .cover');
+  await until(()=>evaluate("document.querySelector('.preview img')?.naturalWidth>0 && document.querySelector('.preview small').textContent.includes('分類挿絵')"),'broken approved fixture fallback');
+  assert.deepEqual(browser.external.slice(requests),[]);
+  await call('Page.removeScriptToEvaluateOnNewDocument',mock);
+  for (const [width,height,mobile] of [[1365,900,false],[390,844,true]]) {
+    await layout(width,height,mobile);
+    await visit('?page=stats');
+    const selector = '.tech-row[href$="tech=maplibre"]';
+    await assertReachable(selector);
+    assert.ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"));
+    const total = await evaluate("parseInt(document.querySelector('.tech-row[href$=maplibre] span').textContent)");
+    await click(selector);
+    await count(total);
+    assert.equal(await evaluate("document.querySelector('#tech').value"),'maplibre');
+    await input('#search','plateau-past-future-for-action');
+    await count(1);
+    await click('#cards .cover');
+    await until(()=>evaluate("document.querySelector('#reader[open] .tech-info') && !document.querySelector('#reader .right').inert"),'technology reader');
+    await click('#reader .tech-info summary');
+    await assertReachable('#reader .tech-info a');
+    assert.ok(await evaluate("document.querySelector('#reader .tech-info').innerText.includes('deck.gl')"));
+    await click('#reader .return');
+    await until(()=>evaluate("!document.querySelector('#reader').open"),'technology close');
+    await click('#reset');
+    await count(data.entries.length);
+  }
+  // Intercept every external request. Serve an existing local illustration for this exact test URL.
+  const externalMock = await call('Page.addScriptToEvaluateOnNewDocument',{source:`
+    const fixture = new URLSearchParams(location.search).get('fixture');
+    if (fixture === 'late') {
+      const original = window.Image;
+      window.Image = class extends original {
+        set src(url) {
+          if (url === 'https://maps.gsi.go.jp/approved.png') window.completeA = this.onload;
+          else super.src = url;
+        }
+        get src() { return super.src; }
+      };
+    }
+    const readLocal = window.fetch.bind(window);
+    const time = '2026-01-01T00:00:00Z';
+    const book = {id:'gsi', url:'https://maps.gsi.go.jp/'};
+    window.fetch = (path, options) => {
+      if (path === 'data/previews.json') return Promise.resolve(Response.json([
+        {...book,status:'pending',fetchedAt:time,title:'Example',description:'private'}
+      ]));
+      if (path === 'data/preview-images.json') return Promise.resolve(Response.json([{
+        ...book, mode:'external', observedAt:time, reviewedOn:'2026-01-02',
+        sourceUrl:'https://maps.gsi.go.jp/' + (fixture === 'error' ? 'failed' : 'approved') + '.png',
+        status:'approved', publicDisplay:true, allowHotlink:fixture !== 'denied', thirdPartyCleared:true,
+        licenseUrl:'https://example.org/license', basis:'Fixture only', attribution:'Fixture credit'
+      }]));
+      return readLocal(path, options);
+    };`});
+  for (const [width,height,mobile] of [[1365,900,false],[390,844,true]]) {
+    await layout(width,height,mobile);
+    const start = browser.external.length;
+    const open = async fixture => {
+      const before = browser.external.length;
+      await visit('?page=maps&q=gsi&fixture=' + fixture);
+      await sleep(160);
+      assert.equal(browser.external.length,before,'no requests on lists');
+      await click('[data-entry=gsi] .cover');
+      await until(()=>evaluate("!!document.querySelector('#reader[open] .preview-choice input') && !document.querySelector('.right').inert"),'external image choice');
+      assert.ok(await evaluate("!document.querySelector('.preview').textContent.includes('private')"));
+    };
+    await open('success');
+    assert.equal(await evaluate("document.querySelector('.preview-choice input').checked"),false);
+    assert.equal(browser.external.length,start);
+    await evaluate("document.querySelector('.preview-choice input').focus()");
+    for(const type of ['keyDown','keyUp'])
+      await call('Input.dispatchKeyEvent',{type,key:' ',code:'Space',windowsVirtualKeyCode:32});
+    await until(()=>evaluate("document.querySelector('.preview-art a img')?.naturalWidth > 0"),'opted in');
+    await assertReachable('.preview-art a');
+    assert.equal(await evaluate("document.querySelector('.preview-art a').href"),'https://maps.gsi.go.jp/');
+    assert.equal(await evaluate("document.querySelector('.preview-art img').referrerPolicy"),'no-referrer');
+    await open('late');
+    await until(()=>evaluate("typeof window.completeA === 'function'"),'image A pending');
+    await click('#reader .return');
+    await until(()=>evaluate("!document.querySelector('#reader').open"),'close A');
+    await click('#cards [data-entry]:not([data-entry=gsi]) .cover');
+    await until(()=>evaluate("document.querySelector('#reader[open] .preview-art img') && !document.querySelector('.right').inert"),'open B');
+    assert.ok(await evaluate(`(() => {
+      document.querySelector('#reader .return').focus();
+      const focused = document.activeElement, image = document.querySelector('.preview-art img');
+      window.completeA();
+      return document.activeElement === focused && document.querySelector('.preview-art img') === image && !document.querySelector('.preview-art a');
+    })()`));
+    await open('denied');
+    assert.ok(await evaluate("document.querySelector('.preview-choice input').checked"));
+    assert.equal(browser.external.length,start+1);
+    await open('error');
+    await until(()=>evaluate("document.querySelector('.preview [role=status]')?.textContent.includes('分類挿絵')"),'external fallback');
+    assert.ok(await evaluate("document.querySelector('.preview-art img').src.startsWith(location.origin+'/assets/')"));
+    await sleep(250);
+    assert.equal(browser.external.length,start+2,'no automatic retries');
+    await open('success');
+    await until(()=>evaluate("!!document.querySelector('.preview-art a img')"),'saved preference');
+    await click('.preview-choice input');
+    assert.ok(await evaluate("!document.querySelector('.preview-art a')"));
+    await open('success');
+    assert.equal(browser.external.length,start+3);
+    for (const headers of browser.headers.slice(start)) {
+      assert.ok(!Object.keys(headers).some(name=>/^(referer|cookie)$/i.test(name)));
+    }
+    await click('#reader .return');
+  }
+  await call('Page.removeScriptToEvaluateOnNewDocument',externalMock);
   // Trigger the registered idle callback without adding 45 seconds to every CI run.
   await call('Emulation.setEmulatedMedia',{features:[]});
   await call('Page.addScriptToEvaluateOnNewDocument',{source:`
