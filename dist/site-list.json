@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 890,
+  "count": 894,
   "entries": [
     {
       "id": "gsi",
@@ -10115,6 +10115,46 @@
       "region": "世界",
       "type": "オランダ全土の公的建物データを3Dで探索",
       "description": "TU Delftの3D地理情報研究グループと3DGIによる全国規模の3D建物モデル。公的建物登録（BAG）と航空レーザー標高（AHN）を組み合わせたモデルを地図上に描画し、地域検索、建物の選択と属性確認ができる。"
+    },
+    {
+      "id": "caltopo",
+      "title": "CalTopo",
+      "url": "https://caltopo.com/map.html",
+      "hostname": "caltopo.com",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "地形図・航空写真を重ねてアウトドア地図を探索",
+      "description": "CalTopoが提供するウェブ地図。米国を中心に地形図・衛星画像などの背景図を切り替え、山や地形を探索できる。ルート作成や計測などの機能も備える。"
+    },
+    {
+      "id": "interactive-earthquake-browser",
+      "title": "Interactive Earthquake Browser (IEB)",
+      "url": "https://www.earthscope.org/app/ieb/index.html",
+      "hostname": "www.earthscope.org",
+      "category": "防災・地震",
+      "region": "世界",
+      "type": "世界の過去の地震を震源・深さ・規模から探索",
+      "description": "EarthScopeが提供する地震カタログの対話型地図。地震点を深さ別に色分けし、期間・規模などの条件やプレート境界表示を切り替えて探索できる。"
+    },
+    {
+      "id": "layers-of-london",
+      "title": "Layers of London",
+      "url": "https://www.layersoflondon.org/map",
+      "hostname": "www.layersoflondon.org",
+      "category": "歴史・古地図",
+      "region": "世界",
+      "type": "ロンドンの歴史地図や地域の記憶を重ねる",
+      "description": "英国Institute of Historical Researchの歴史地図プロジェクト（基盤Humap）。ロンドンの時代別地図や地域の記録を切り替え、現代地図と重ねて探索できる。"
+    },
+    {
+      "id": "nasa-spot-the-station",
+      "title": "Spot the Station（NASA）",
+      "url": "https://www.nasa.gov/spot-the-station/#Tracker",
+      "hostname": "www.nasa.gov",
+      "category": "宇宙",
+      "region": "世界",
+      "type": "国際宇宙ステーションの軌道と昼夜を眺める",
+      "description": "NASAのISS観察案内。ページ内のESAによる軌道ビューアでISSの表示位置、軌道、昼夜の境界を地図上で確認できる。観測時刻の検索や公式アプリも案内される。"
     }
   ]
 }

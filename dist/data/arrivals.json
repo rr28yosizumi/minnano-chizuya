@@ -2,6 +2,15 @@
   {
     "revision": "local-2026-12-25",
     "ids": [
+      "caltopo",
+      "interactive-earthquake-browser",
+      "layers-of-london",
+      "nasa-spot-the-station"
+    ]
+  },
+  {
+    "revision": "local-2026-12-25",
+    "ids": [
       "3dbag"
     ]
   },
