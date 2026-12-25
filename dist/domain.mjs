@@ -1,3 +1,4 @@
+import { matchesTech } from "./technology.mjs";
 export const normalize = (s) =>
   String(s)
     .normalize("NFKC")
@@ -23,6 +24,7 @@ export const platformFilters = Object.freeze({
   web: "Web地図",
   mobile: "スマホアプリ",
   desktop: "PCアプリ",
+  unknown: "未記録",
 });
 export function platformLinkLabel(key, url) {
   const host = new URL(url).hostname;
@@ -104,15 +106,17 @@ export class CatalogRepository {
 export class SearchService {
   filter(
     entries,
-    { q = "", category = "", region = "", platform = "", favorites = false },
+    { q = "", category = "", region = "", platform = "", tech = "", favorites = false },
     saved = new Set(),
   ) {
     const terms = normalize(q).trim().split(/\s+/);
     return entries.filter(
       (e) =>
+        matchesTech(e, tech) &&
         (!category || category === e.category) &&
         (!region || region === e.region) &&
-        (!platform || (platform === "mobile"
+        (!platform || (platform === "unknown" ? !Object.keys(e.platforms ?? {}).length
+          : platform === "mobile"
           ? (e.platforms?.ios || e.platforms?.android)
           : (Object.hasOwn(platformFilters, platform) && e.platforms?.[platform]))) &&
         (!favorites || saved.has(e.id)) &&

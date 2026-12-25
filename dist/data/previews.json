@@ -1,0 +1,5145 @@
+[
+  {
+    "id": "gsi",
+    "url": "https://maps.gsi.go.jp/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T15:49:50Z"
+  },
+  {
+    "id": "osm",
+    "url": "https://www.openstreetmap.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:22Z",
+    "title": "OpenStreetMap"
+  },
+  {
+    "id": "openstreetbrowser",
+    "url": "https://www.openstreetbrowser.org/#map=10/39.6980/141.1750&basemap=osm-mapnik",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:24Z"
+  },
+  {
+    "id": "qchizu",
+    "url": "https://qchizu.jp/maps/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:22Z",
+    "title": "全国Q地図 地図ページ"
+  },
+  {
+    "id": "opentopo",
+    "url": "https://opentopomap.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:23Z"
+  },
+  {
+    "id": "open-hinata-3",
+    "url": "https://oh3lab.jp/oh3/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:21Z"
+  },
+  {
+    "id": "zenkoku-chiban-map",
+    "url": "https://chiban.koaza.net/#11/35.6845/139.754",
+    "status": "restricted"
+  },
+  {
+    "id": "overture-explorer",
+    "url": "https://explore.overturemaps.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:22Z"
+  },
+  {
+    "id": "indoorequal",
+    "url": "https://indoorequal.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:25Z",
+    "title": "indoor="
+  },
+  {
+    "id": "konjaku",
+    "url": "https://ktgis.net/kjmapw/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:24Z",
+    "title": "今昔マップ on the web"
+  },
+  {
+    "id": "rekichizu",
+    "url": "https://rekichizu.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:25Z"
+  },
+  {
+    "id": "oldmaps",
+    "url": "https://www.oldmapsonline.org/en",
+    "status": "restricted"
+  },
+  {
+    "id": "gsi-old",
+    "url": "https://service.gsi.go.jp/kochizu/app",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:25Z"
+  },
+  {
+    "id": "via-treverorum",
+    "url": "https://viatreverorum.kulturdb.de/en?reise=99046,246343&art=fuss&monat=11&wasser=1&fluss=0#2.61/30.88/2.51",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:28Z",
+    "title": "Via Treverorum – From Trier across the Roman Empire"
+  },
+  {
+    "id": "atlas-of-hillforts",
+    "url": "https://hillforts.arch.ox.ac.uk/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:28Z"
+  },
+  {
+    "id": "native-land-digital",
+    "url": "https://native-land.ca/maps/native-land",
+    "status": "unavailable"
+  },
+  {
+    "id": "native-land-constellation",
+    "url": "https://native-land.ca/maps/constellation",
+    "status": "unavailable"
+  },
+  {
+    "id": "queering-the-map",
+    "url": "https://www.queeringthemap.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "openhistoricalmap",
+    "url": "https://www.openhistoricalmap.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "chronas",
+    "url": "https://chronas.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "nypl-building-inspector",
+    "url": "https://github.com/nypl-spacetime/building-inspector",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:28Z"
+  },
+  {
+    "id": "allmaps",
+    "url": "https://allmaps.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:29Z"
+  },
+  {
+    "id": "zoom",
+    "url": "https://zoom.earth/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:29Z",
+    "title": "Zoom Earth | Weather Map & Hurricane Tracker"
+  },
+  {
+    "id": "windy",
+    "url": "https://www.windy.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:29Z"
+  },
+  {
+    "id": "nullschool",
+    "url": "https://earth.nullschool.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:30Z"
+  },
+  {
+    "id": "lightning",
+    "url": "https://www.lightningmaps.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "jma-rain",
+    "url": "https://www.jma.go.jp/bosai/nowc/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:30Z"
+  },
+  {
+    "id": "ventusky",
+    "url": "https://www.ventusky.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "rainviewer",
+    "url": "https://www.rainviewer.com/weather-radar-map-live.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:31Z",
+    "title": "Weather Radar Map | RainViewer"
+  },
+  {
+    "id": "fr24",
+    "url": "https://www.flightradar24.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "marine",
+    "url": "https://www.marinetraffic.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "adsb",
+    "url": "https://globe.adsbexchange.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "opensky",
+    "url": "https://map.opensky-network.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "airframes-coverage",
+    "url": "https://coverage.airframes.io/#mode=hexgrid&window=1h&lat=30.00&lon=-40.00&zoom=2.5",
+    "status": "unchecked"
+  },
+  {
+    "id": "vesselfinder",
+    "url": "https://www.vesselfinder.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "usgs",
+    "url": "https://earthquake.usgs.gov/earthquakes/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:32Z"
+  },
+  {
+    "id": "kikikuru",
+    "url": "https://www.jma.go.jp/bosai/risk/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:32Z"
+  },
+  {
+    "id": "hazard",
+    "url": "https://disaportal.gsi.go.jp/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:32Z"
+  },
+  {
+    "id": "river",
+    "url": "https://www.river.go.jp/portal/",
+    "status": "unchecked"
+  },
+  {
+    "id": "osiris-intelligence",
+    "url": "https://osirisai.live/",
+    "status": "unchecked"
+  },
+  {
+    "id": "japan-eq-locator",
+    "url": "https://nagix.github.io/japan-eq-locator/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:33Z",
+    "title": "Japan EQ Locator"
+  },
+  {
+    "id": "gnw",
+    "url": "https://globalnaturewatch.org/map/",
+    "status": "unchecked"
+  },
+  {
+    "id": "firms",
+    "url": "https://firms.modaps.eosdis.nasa.gov/map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:34Z",
+    "title": "NASA-FIRMS"
+  },
+  {
+    "id": "realearth",
+    "url": "https://re.ssec.wisc.edu/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:35Z"
+  },
+  {
+    "id": "worldview",
+    "url": "https://worldview.earthdata.nasa.gov/",
+    "status": "unchecked"
+  },
+  {
+    "id": "coastal-risk-finder",
+    "url": "https://coastal.climatecentral.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:36Z",
+    "title": "Coastal Risk Finder: Sea Level Rise & Coastal Flood Risk Maps"
+  },
+  {
+    "id": "half-earth-project",
+    "url": "https://map.half-earthproject.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "earth-index",
+    "url": "https://www.earthgenome.org/earth-index",
+    "status": "unchecked"
+  },
+  {
+    "id": "global-fishing-watch",
+    "url": "https://globalfishingwatch.org/map",
+    "status": "unchecked"
+  },
+  {
+    "id": "earth-engine-timelapse",
+    "url": "https://earthengine.google.com/timelapse/",
+    "status": "unchecked"
+  },
+  {
+    "id": "copernicus-browser",
+    "url": "https://browser.dataspace.copernicus.eu/",
+    "status": "restricted"
+  },
+  {
+    "id": "copernicus-data-space-gallery",
+    "url": "https://dataspace.copernicus.eu/gallery",
+    "status": "unavailable"
+  },
+  {
+    "id": "jaxa-satnavi-data-guide",
+    "url": "https://www.satnavi.jaxa.jp/ja/satellite-knowledge/data-site-list/index.html",
+    "status": "unavailable"
+  },
+  {
+    "id": "planet-insights-browser",
+    "url": "https://insights.planet.com/analyze/browser/",
+    "status": "unchecked"
+  },
+  {
+    "id": "eosda-landviewer",
+    "url": "https://eos.com/landviewer/",
+    "status": "unavailable"
+  },
+  {
+    "id": "usgs-earthexplorer",
+    "url": "https://earthexplorer.usgs.gov/",
+    "status": "unchecked"
+  },
+  {
+    "id": "tellus",
+    "url": "https://www.tellusxdp.com/ja/",
+    "status": "restricted"
+  },
+  {
+    "id": "global-wind-atlas",
+    "url": "https://globalwindatlas.info/",
+    "status": "unchecked"
+  },
+  {
+    "id": "global-solar-atlas",
+    "url": "https://globalsolaratlas.info/",
+    "status": "unchecked"
+  },
+  {
+    "id": "flood-map-net",
+    "url": "https://www.floodmap.net/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:38Z"
+  },
+  {
+    "id": "cables",
+    "url": "https://www.submarinecablemap.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "electric",
+    "url": "https://app.electricitymaps.com/map",
+    "status": "restricted"
+  },
+  {
+    "id": "kaspersky",
+    "url": "https://cybermap.kaspersky.com/en/",
+    "status": "unchecked"
+  },
+  {
+    "id": "openinframap",
+    "url": "https://openinframap.org/#2/26/12",
+    "status": "unchecked"
+  },
+  {
+    "id": "openrailwaymap",
+    "url": "https://www.openrailwaymap.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "yosooi",
+    "url": "https://maps.chizutodesign.com/yosooi/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mapillary",
+    "url": "https://www.mapillary.com/app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:40Z",
+    "title": "Mapillary"
+  },
+  {
+    "id": "mapcrunch",
+    "url": "https://www.mapcrunch.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "google-earth",
+    "url": "https://earth.google.com/web/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:40Z"
+  },
+  {
+    "id": "everycitymap",
+    "url": "https://everycitymap.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "doko-demo-rokehan",
+    "url": "https://tools.oyasumi-gamedev.com/rokehan/#ll=35.659500%2C139.700500&s=100&tod=mist&far=1&n=%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9",
+    "status": "restricted"
+  },
+  {
+    "id": "welt-karte",
+    "url": "https://maps.nenaj.at/#map=16/39.701366/141.134383",
+    "status": "unchecked"
+  },
+  {
+    "id": "mini-world",
+    "url": "https://miniworld.marceloeduardo.com/cidades/?city=amsterdam&place=anne-frank-house",
+    "status": "unchecked"
+  },
+  {
+    "id": "mini-tokyo-3d",
+    "url": "https://minitokyo3d.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:42Z",
+    "title": "Mini Tokyo 3D"
+  },
+  {
+    "id": "warsaw-vibe-voxel",
+    "url": "https://p.migdal.pl/warsaw-vibe-voxel/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:42Z"
+  },
+  {
+    "id": "plateau-view",
+    "url": "https://www.mlit.go.jp/plateau/plateau-view-app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:42Z"
+  },
+  {
+    "id": "gsi-3d-view",
+    "url": "https://gsi-cyberjapan.github.io/gsi-3d-2025/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:45Z"
+  },
+  {
+    "id": "f4map",
+    "url": "https://demo.f4map.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:46Z",
+    "title": "F4map Demo - Interactive 3D map"
+  },
+  {
+    "id": "streets-gl",
+    "url": "https://streets.gl/",
+    "status": "restricted"
+  },
+  {
+    "id": "tokyo-digital-twin-3d",
+    "url": "https://info.tokyo-digitaltwin.metro.tokyo.lg.jp/3dmodel/",
+    "status": "restricted"
+  },
+  {
+    "id": "helsinki-3d",
+    "url": "https://kartta.hel.fi/3d/",
+    "status": "unavailable"
+  },
+  {
+    "id": "space",
+    "url": "https://ajmas.github.io/StuffInSpace/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:44Z",
+    "title": "Stuff in Space"
+  },
+  {
+    "id": "nasa-eyes",
+    "url": "https://eyes.nasa.gov/apps/solar-system/",
+    "status": "unchecked"
+  },
+  {
+    "id": "stellarium",
+    "url": "https://stellarium-web.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "nasa-mars-trek",
+    "url": "https://trek.nasa.gov/mars/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:46Z"
+  },
+  {
+    "id": "nasa-moon-trek",
+    "url": "https://trek.nasa.gov/moon/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:49Z"
+  },
+  {
+    "id": "worldwide-telescope",
+    "url": "https://worldwidetelescope.org/webclient/",
+    "status": "restricted"
+  },
+  {
+    "id": "truesize",
+    "url": "https://thetruesize.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:47Z"
+  },
+  {
+    "id": "azmap",
+    "url": "https://maps.ontarget.cc/azmap/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:47Z"
+  },
+  {
+    "id": "shademap",
+    "url": "https://shademap.app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:48Z"
+  },
+  {
+    "id": "myoji",
+    "url": "https://www.myoji-atlas.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:50Z",
+    "title": "日本苗字アトラス｜地図から苗字を見るサイト"
+  },
+  {
+    "id": "webgl-layer-playground",
+    "url": "https://ceddc.ch/webgl-layer-playground/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:51Z"
+  },
+  {
+    "id": "kouteisa-map",
+    "url": "https://kouteisa.netlify.app/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:50Z"
+  },
+  {
+    "id": "radio-garden",
+    "url": "https://radio.garden/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:50Z"
+  },
+  {
+    "id": "peakfinder",
+    "url": "https://www.peakfinder.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:52Z"
+  },
+  {
+    "id": "ab-street",
+    "url": "https://www.abstreet.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "resas",
+    "url": "https://resas.go.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "the-pudding-human-terrain",
+    "url": "https://pudding.cool/2018/10/city_3d/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:53Z",
+    "title": "Human Terrain"
+  },
+  {
+    "id": "shadowmap-org",
+    "url": "https://app.shadowmap.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:53Z"
+  },
+  {
+    "id": "cities-and-memory",
+    "url": "https://citiesandmemory.com/sound-map/",
+    "status": "unchecked"
+  },
+  {
+    "id": "sounds-of-the-forest",
+    "url": "https://timberfestival.org.uk/soundsoftheforest-soundmap/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:53Z",
+    "title": "Sounds of the Forest - Soundmap :: Timber Festival"
+  },
+  {
+    "id": "hush-city",
+    "url": "https://map.opensourcesoundscapes.org/view-area",
+    "status": "unchecked"
+  },
+  {
+    "id": "macrostrat",
+    "url": "https://macrostrat.org/map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:57Z",
+    "title": "Map – Macrostrat"
+  },
+  {
+    "id": "all-streets-ben-fry",
+    "url": "https://benfry.com/allstreets/",
+    "status": "unchecked"
+  },
+  {
+    "id": "liveuamap",
+    "url": "https://liveuamap.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "river-runner",
+    "url": "https://river-runner-global.samlearner.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "traveltime-isochrone",
+    "url": "https://app.traveltime.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:57Z",
+    "title": "Travel Time Map & Drive Time Map Maker | TravelTime"
+  },
+  {
+    "id": "suncalc",
+    "url": "https://www.suncalc.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:58Z",
+    "title": "SunCalc sun position- und sun phases calculator"
+  },
+  {
+    "id": "cesium-stories",
+    "url": "https://cesium.com/platform/cesium-ion/cesium-stories/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:56Z",
+    "title": "Cesium Stories"
+  },
+  {
+    "id": "kepler-gl",
+    "url": "https://kepler.gl/demo",
+    "status": "unchecked"
+  },
+  {
+    "id": "felt",
+    "url": "https://felt.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:59Z"
+  },
+  {
+    "id": "maplibre-examples",
+    "url": "https://maplibre.org/maplibre-gl-js/docs/examples/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:58Z",
+    "title": "Overview - MapLibre GL JS"
+  },
+  {
+    "id": "fused-workbench",
+    "url": "https://www.fused.io/",
+    "status": "unchecked"
+  },
+  {
+    "id": "carto-builder",
+    "url": "https://carto.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:59Z"
+  },
+  {
+    "id": "deck-gl-showcase",
+    "url": "https://deck.gl/showcase",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:00Z",
+    "title": "Showcase | deck.gl"
+  },
+  {
+    "id": "stroly",
+    "url": "https://stroly.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:25:59Z"
+  },
+  {
+    "id": "source-cooperative",
+    "url": "https://source.coop/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mlit-national-human-flow",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/tochi_fudousan_kensetsugyo_fr17_000001_00006.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:25:58Z"
+  },
+  {
+    "id": "google-3d-maps-demos",
+    "url": "https://mapsplatform.google.com/demos/3d-maps/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:00Z",
+    "title": "Photorealistic 3D Maps - Google Maps Platform"
+  },
+  {
+    "id": "machgl-demos",
+    "url": "https://geolonia.github.io/machgl-apps/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:01Z",
+    "title": "MachGL デモ"
+  },
+  {
+    "id": "protomaps-viewer",
+    "url": "https://maps.protomaps.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:01Z"
+  },
+  {
+    "id": "atlas-co",
+    "url": "https://atlas.co/",
+    "status": "unchecked"
+  },
+  {
+    "id": "potree-examples",
+    "url": "https://potree.github.io/potree/examples/",
+    "status": "unavailable"
+  },
+  {
+    "id": "reearth-visualizer",
+    "url": "https://reearth.io/ja",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:02Z",
+    "title": "Re:Earth"
+  },
+  {
+    "id": "giraffe-design",
+    "url": "https://www.giraffe.build/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:03Z"
+  },
+  {
+    "id": "scaniverse-capture",
+    "url": "https://scaniverse.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "polycam-explore",
+    "url": "https://poly.cam/explore",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:03Z",
+    "title": "Polycam - LiDAR & 3D Scanner for iPhone & Android"
+  },
+  {
+    "id": "opentopography",
+    "url": "https://opentopography.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:14Z"
+  },
+  {
+    "id": "mapbox-studio",
+    "url": "https://www.mapbox.com/mapbox-studio",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:04Z"
+  },
+  {
+    "id": "maputnik",
+    "url": "https://maputnik.github.io/editor/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:04Z"
+  },
+  {
+    "id": "maptiler-customize",
+    "url": "https://www.maptiler.com/cloud/customize/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:04Z"
+  },
+  {
+    "id": "gsi-vector-style",
+    "url": "https://maps.gsi.go.jp/vector/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T15:49:50Z"
+  },
+  {
+    "id": "geojson-io",
+    "url": "https://geojson.io/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:05Z"
+  },
+  {
+    "id": "mapshaper",
+    "url": "https://mapshaper.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:05Z"
+  },
+  {
+    "id": "osm-rapid-editor",
+    "url": "https://rapideditor.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "touchterrain",
+    "url": "https://touchterrain.geol.iastate.edu/",
+    "status": "unavailable"
+  },
+  {
+    "id": "azgaar-fantasy-map",
+    "url": "https://azgaar.github.io/Fantasy-Map-Generator/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:07Z",
+    "title": "Azgaar's Fantasy Map Generator"
+  },
+  {
+    "id": "opengeofiction",
+    "url": "https://opengeofiction.net/#map=2/0.0/0.0",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:08Z",
+    "title": "OpenGeofiction"
+  },
+  {
+    "id": "inkarnate",
+    "url": "https://inkarnate.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:07Z"
+  },
+  {
+    "id": "datawrapper-maps",
+    "url": "https://www.datawrapper.de/maps",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:09Z"
+  },
+  {
+    "id": "flourish-maps",
+    "url": "https://flourish.studio/",
+    "status": "restricted"
+  },
+  {
+    "id": "projection-wizard",
+    "url": "https://projectionwizard.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:10Z"
+  },
+  {
+    "id": "d3-projection-transitions",
+    "url": "https://observablehq.com/@d3/projection-transitions",
+    "status": "restricted"
+  },
+  {
+    "id": "eduard-relief",
+    "url": "https://eduard.earth/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:11Z",
+    "title": "Eduard Relief Shading"
+  },
+  {
+    "id": "stamen-styles",
+    "url": "https://maps.stamen.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:11Z",
+    "title": "Stamen Maps"
+  },
+  {
+    "id": "maki-icons",
+    "url": "https://labs.mapbox.com/maki-icons/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:12Z"
+  },
+  {
+    "id": "mapray",
+    "url": "https://mapray.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:12Z",
+    "title": "Mapray デジタルツイン開発プラットフォーム"
+  },
+  {
+    "id": "cesium-ion",
+    "url": "https://ion.cesium.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "plateau-sdk-library",
+    "url": "https://www.mlit.go.jp/plateau/libraries/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:11Z",
+    "title": "Libraries | 資料ライブラリー | PLATEAU [プラトー]"
+  },
+  {
+    "id": "snazzy-maps",
+    "url": "https://snazzymaps.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:14Z",
+    "title": "Snazzy Maps - Free Styles for Google Maps"
+  },
+  {
+    "id": "city-roads",
+    "url": "https://anvaka.github.io/city-roads/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:13Z"
+  },
+  {
+    "id": "axis-maps-typographic-maps",
+    "url": "https://www.axismaps.com/typographic-maps",
+    "status": "unchecked"
+  },
+  {
+    "id": "peak-map-anvaka",
+    "url": "https://anvaka.github.io/peak-map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:15Z"
+  },
+  {
+    "id": "maplibre-tile-spec",
+    "url": "https://github.com/maplibre/maplibre-tile-spec",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:14Z"
+  },
+  {
+    "id": "maplibre-rs",
+    "url": "https://github.com/maplibre/maplibre-rs",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:16Z"
+  },
+  {
+    "id": "stratum-map",
+    "url": "https://github.com/wavesmeetu/stratum-map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:18Z",
+    "title": "GitHub - wavesMeetU/stratum-map"
+  },
+  {
+    "id": "martin-tile-server",
+    "url": "https://martin.maplibre.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "planetiler",
+    "url": "https://github.com/onthegomap/planetiler",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:20Z"
+  },
+  {
+    "id": "tilemaker",
+    "url": "https://tilemaker.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:18Z"
+  },
+  {
+    "id": "gisbox",
+    "url": "https://www.gisbox.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "cesium-3d-tiles-tools",
+    "url": "https://github.com/CesiumGS/3d-tiles-tools",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:22Z",
+    "title": "GitHub - CesiumGS/3d-tiles-tools"
+  },
+  {
+    "id": "py3dtiles",
+    "url": "https://py3dtiles.org/main/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:20Z"
+  },
+  {
+    "id": "duckdb-web-shell",
+    "url": "https://shell.duckdb.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mergin-maps",
+    "url": "https://merginmaps.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:20Z",
+    "title": "Mergin Maps: Field Data Collection & Team Collaboration for QGIS"
+  },
+  {
+    "id": "flypix-ai",
+    "url": "https://flypix.ai/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:21Z"
+  },
+  {
+    "id": "birdi",
+    "url": "https://www.birdi.io/",
+    "status": "unchecked"
+  },
+  {
+    "id": "webodm",
+    "url": "https://webodm.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:21Z",
+    "title": "WebODM - Free Open Source Drone Mapping Software"
+  },
+  {
+    "id": "umap",
+    "url": "https://umap.openstreetmap.fr/",
+    "status": "restricted"
+  },
+  {
+    "id": "maphub",
+    "url": "https://maphub.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:23Z"
+  },
+  {
+    "id": "g-spatial-catalog",
+    "url": "https://front.geospatial.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:23Z",
+    "title": "G空間情報センター"
+  },
+  {
+    "id": "arcgis-storymaps",
+    "url": "https://storymaps.arcgis.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:23Z",
+    "title": "ArcGIS StoryMaps"
+  },
+  {
+    "id": "mapbox-storytelling",
+    "url": "https://github.com/mapbox/storytelling",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:24Z"
+  },
+  {
+    "id": "faro-sphere-xg",
+    "url": "https://www.faro.com/en/Products/FARO-Sphere-XG",
+    "status": "restricted"
+  },
+  {
+    "id": "terriajs",
+    "url": "https://docs.terria.io/guide/getting-started/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:26Z"
+  },
+  {
+    "id": "arcgis-map-viewer",
+    "url": "https://www.arcgis.com/apps/mapviewer/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:29Z"
+  },
+  {
+    "id": "arcgis-scene-viewer",
+    "url": "https://www.arcgis.com/home/webscene/viewer.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:27Z",
+    "title": "Scene Viewer"
+  },
+  {
+    "id": "esri-virtual-map-gallery",
+    "url": "https://www.esri.com/en-us/about/events/uc/agenda/virtual-map-gallery",
+    "status": "unchecked"
+  },
+  {
+    "id": "qgis-cloud",
+    "url": "https://qgiscloud.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "concept3d",
+    "url": "https://concept3d.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mappedin",
+    "url": "https://www.mappedin.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "mygeodata-converter",
+    "url": "https://mygeodata.cloud/converter/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:30Z"
+  },
+  {
+    "id": "wktmap",
+    "url": "https://wktmap.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:28Z",
+    "title": "Well-known Text (WKT) visualization"
+  },
+  {
+    "id": "bbox-finder",
+    "url": "https://bboxfinder.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:29Z"
+  },
+  {
+    "id": "prettymaps",
+    "url": "https://github.com/marceloprates/prettymaps",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:29Z"
+  },
+  {
+    "id": "h3-index",
+    "url": "https://h3geo.org/docs/library/index/cell/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:31Z",
+    "title": "Cell mode | H3"
+  },
+  {
+    "id": "nextgis-web",
+    "url": "https://nextgis.com/nextgis-web/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:32Z",
+    "title": "NextGIS Web"
+  },
+  {
+    "id": "lizmap-web-client",
+    "url": "https://github.com/3liz/lizmap-web-client",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:32Z"
+  },
+  {
+    "id": "terra-draw",
+    "url": "https://terradraw.io/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:31Z"
+  },
+  {
+    "id": "arcgis-vector-tile-style-editor",
+    "url": "https://www.arcgis.com/apps/vtse/",
+    "status": "unavailable"
+  },
+  {
+    "id": "wemap",
+    "url": "https://getwemap.com/en/products/maps/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:32Z",
+    "title": "Wemap — Interactive maps · 2D, 3D, indoor and outdoor mapping"
+  },
+  {
+    "id": "city2graph",
+    "url": "https://github.com/c2g-dev/city2graph",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:34Z"
+  },
+  {
+    "id": "quickmapservices",
+    "url": "https://qms.nextgis.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "arcgis-living-atlas",
+    "url": "https://livingatlas.arcgis.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "scribble-maps",
+    "url": "https://www.scribblemaps.com/ja/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:35Z"
+  },
+  {
+    "id": "mierune-kumoy-30day-2026",
+    "url": "https://qgis.mierune.co.jp/posts/blog_30daymapchallenge_2026",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:35Z"
+  },
+  {
+    "id": "openlayers-examples",
+    "url": "https://openlayers.org/en/latest/examples/",
+    "status": "restricted"
+  },
+  {
+    "id": "tangram-play",
+    "url": "https://play.tangram.city/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:37Z"
+  },
+  {
+    "id": "ortho-earth",
+    "url": "https://www.ortho-earth.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:36Z"
+  },
+  {
+    "id": "geolibre-demos",
+    "url": "https://geolibre.app/demos/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:37Z"
+  },
+  {
+    "id": "mapbox-gl-examples",
+    "url": "https://docs.mapbox.com/mapbox-gl-js/example/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:37Z",
+    "title": "Examples | Mapbox GL JS"
+  },
+  {
+    "id": "loaders-gl",
+    "url": "https://loaders.gl/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:38Z",
+    "title": "Home | loaders.gl"
+  },
+  {
+    "id": "deck-gl-examples",
+    "url": "https://deck.gl/examples",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:35Z",
+    "title": "deck.gl"
+  },
+  {
+    "id": "make-with-maplibre-demos",
+    "url": "https://makewithmaplibre.com/demos/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:38Z",
+    "title": "Live demos - Make with MapLibre"
+  },
+  {
+    "id": "leaflet-tutorials",
+    "url": "https://leafletjs.com/examples.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:39Z"
+  },
+  {
+    "id": "cesiumjs-sandcastle",
+    "url": "https://sandcastle.cesium.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:39Z"
+  },
+  {
+    "id": "overpass-turbo",
+    "url": "https://overpass-turbo.eu/",
+    "status": "restricted"
+  },
+  {
+    "id": "geoguessr",
+    "url": "https://www.geoguessr.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:39Z"
+  },
+  {
+    "id": "worldguessr",
+    "url": "https://www.worldguessr.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:41Z"
+  },
+  {
+    "id": "globle",
+    "url": "https://globle-game.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:41Z",
+    "title": "Globle"
+  },
+  {
+    "id": "worldle",
+    "url": "https://worldle.teuteuf.fr/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:41Z",
+    "title": "Worldle - Guess the Country"
+  },
+  {
+    "id": "worldle-unlimited",
+    "url": "https://worldleunlimited.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:42Z",
+    "title": "🌎 WORLDLE UNLIMITED"
+  },
+  {
+    "id": "timeguessr",
+    "url": "https://timeguessr.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:41Z",
+    "title": "TimeGuessr"
+  },
+  {
+    "id": "drive-and-listen",
+    "url": "https://driveandlisten.app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:41Z",
+    "title": "Drive & Listen Original"
+  },
+  {
+    "id": "random-street-view",
+    "url": "https://randomstreetview.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:44Z"
+  },
+  {
+    "id": "geofs",
+    "url": "https://www.geo-fs.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:45Z",
+    "title": "GeoFS - The Accessible Flight Simulator"
+  },
+  {
+    "id": "wonders-of-street-view",
+    "url": "https://neal.fun/wonders-of-street-view/",
+    "status": "unchecked"
+  },
+  {
+    "id": "miru-lab",
+    "url": "https://miru-lab.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:43Z"
+  },
+  {
+    "id": "city-guesser",
+    "url": "https://virtualvacation.us/guess",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:44Z"
+  },
+  {
+    "id": "travle",
+    "url": "https://travle.earth/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:44Z",
+    "title": "travle"
+  },
+  {
+    "id": "back-of-your-hand",
+    "url": "https://backofyourhand.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:49Z",
+    "title": "Back Of Your Hand"
+  },
+  {
+    "id": "japan-prefecture-puzzle",
+    "url": "https://digital-gene.com/wgl/mp_japan/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:45Z"
+  },
+  {
+    "id": "ancient-earth-globe",
+    "url": "https://dinosaurpictures.org/ancient-earth",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:46Z",
+    "title": "Ancient Earth"
+  },
+  {
+    "id": "antipodes-map",
+    "url": "https://www.antipodesmap.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:47Z",
+    "title": "Antipodes Map - Tunnel to the other side of the world"
+  },
+  {
+    "id": "antipodes-map-ja",
+    "url": "https://antipodes-map.com/ja/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:49Z",
+    "title": "対蹠点マップ｜地球の反対側を調べるインタラクティブ地図"
+  },
+  {
+    "id": "virtual-vacation",
+    "url": "https://virtualvacation.us/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:45Z"
+  },
+  {
+    "id": "geops-transit",
+    "url": "https://mobility.portal.geops.io/world.geops.transit",
+    "status": "unchecked"
+  },
+  {
+    "id": "window-swap",
+    "url": "https://www.window-swap.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "world-explorer-3d",
+    "url": "https://worldexplorer3d.io/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:47Z",
+    "title": "World Explorer 3D"
+  },
+  {
+    "id": "noclip-website",
+    "url": "https://noclip.website/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:57Z"
+  },
+  {
+    "id": "mapgenie",
+    "url": "https://mapgenie.io/",
+    "status": "restricted"
+  },
+  {
+    "id": "playgeography",
+    "url": "https://www.playgeography.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:49Z"
+  },
+  {
+    "id": "geofungames",
+    "url": "https://www.geofungames.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:51Z"
+  },
+  {
+    "id": "chizubouken-lab",
+    "url": "https://chizubouken-lab.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:50Z",
+    "title": "地図ぼうけんラボ"
+  },
+  {
+    "id": "earthcam",
+    "url": "https://www.earthcam.com/mapsearch/",
+    "status": "unchecked"
+  },
+  {
+    "id": "jetpunk-yamanote",
+    "url": "https://www.jetpunk.com/user-quizzes/1710530/jr-10",
+    "status": "restricted"
+  },
+  {
+    "id": "openguessr",
+    "url": "https://openguessr.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:51Z",
+    "title": "OpenGuessr"
+  },
+  {
+    "id": "google-maps",
+    "url": "https://www.google.com/maps",
+    "status": "restricted"
+  },
+  {
+    "id": "yahoo-japan-map",
+    "url": "https://map.yahoo.co.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "mapion",
+    "url": "https://www.mapion.co.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:51Z",
+    "title": "地図 Mapion（マピオン）｜地図検索/ルート検索/天気予報"
+  },
+  {
+    "id": "mapfan",
+    "url": "https://mapfan.com/map/spots/search",
+    "status": "unchecked"
+  },
+  {
+    "id": "itsmo-navi",
+    "url": "https://dauth.its-mo.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "mapple-vector",
+    "url": "https://labs.mapple.com/mapplevt.html",
+    "status": "restricted"
+  },
+  {
+    "id": "apple-maps-web",
+    "url": "https://maps.apple.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "google-my-maps",
+    "url": "https://www.google.com/mymaps",
+    "status": "restricted"
+  },
+  {
+    "id": "gsi-globe",
+    "url": "https://maps.gsi.go.jp/globe/index_globe.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T15:49:50Z"
+  },
+  {
+    "id": "gsi-map-photos",
+    "url": "https://service.gsi.go.jp/map-photos/app/map",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:50Z"
+  },
+  {
+    "id": "miyazaki-hinata-gis",
+    "url": "https://hgis.pref.miyazaki.lg.jp/hinata/",
+    "status": "unchecked"
+  },
+  {
+    "id": "falconeye-webgis",
+    "url": "https://gisswlabo.com/webTile/webGis/mywebgis.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:52Z"
+  },
+  {
+    "id": "tenchijin-compass",
+    "url": "https://compass.tenchijin.co.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:53Z",
+    "title": "Tenchijin COMPASS - 株式会社天地人"
+  },
+  {
+    "id": "japonyol-maps",
+    "url": "https://japonyol.net/maps-index.html",
+    "status": "restricted"
+  },
+  {
+    "id": "numazu-kosen-webmaps",
+    "url": "https://user.numazu-ct.ac.jp/~tsato/webmap/",
+    "status": "restricted"
+  },
+  {
+    "id": "geoscope-jp",
+    "url": "https://geoscope.jp/",
+    "status": "unchecked"
+  },
+  {
+    "id": "gsj-geonavi",
+    "url": "https://gbank.gsj.jp/geonavi/",
+    "status": "unchecked"
+  },
+  {
+    "id": "gsj-seamless-geology",
+    "url": "https://gbank.gsj.jp/seamless/v2/viewer/",
+    "status": "unchecked"
+  },
+  {
+    "id": "emaff-farm-map",
+    "url": "https://map.maff.go.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "naro-soil-inventory",
+    "url": "https://soil-inventory.rad.naro.go.jp/",
+    "status": "unchecked"
+  },
+  {
+    "id": "forest-information-webgis",
+    "url": "https://webgis-rashinban-mori.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "kumoy-forest-plan",
+    "url": "https://app.kumoy.io/public/map/6ce6e36a-8581-49a4-b6cc-dedb2ca58be8",
+    "status": "restricted"
+  },
+  {
+    "id": "biodic-nature-webgis",
+    "url": "https://gis.biodic.go.jp/webgis/",
+    "status": "unavailable"
+  },
+  {
+    "id": "nies-gis-plus",
+    "url": "https://tenbou.nies.go.jp/gisplus/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:54Z"
+  },
+  {
+    "id": "eadas",
+    "url": "https://eadas.env.go.jp/eiadb/ebidbs/Service/About?title=Gis",
+    "status": "unchecked"
+  },
+  {
+    "id": "ecoris-tiles",
+    "url": "https://map.ecoris.info/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:55Z"
+  },
+  {
+    "id": "soramame-air",
+    "url": "https://soramame.env.go.jp/",
+    "status": "unchecked"
+  },
+  {
+    "id": "env-water-quality",
+    "url": "https://water-pub.env.go.jp/water-pub/mizu-site/",
+    "status": "restricted"
+  },
+  {
+    "id": "jaxa-himawari",
+    "url": "https://www.eorc.jaxa.jp/ptree/index_j",
+    "status": "unavailable"
+  },
+  {
+    "id": "gpv-weather",
+    "url": "https://weather-gpv.info/",
+    "status": "unchecked"
+  },
+  {
+    "id": "scw-weather",
+    "url": "https://supercweather.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:55Z",
+    "title": "SCW - 天気予報 / 観測情報"
+  },
+  {
+    "id": "windfinder",
+    "url": "https://www.windfinder.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:58Z",
+    "title": "Windfinder - wind, wave & weather reports, forecasts & statistics worldwide"
+  },
+  {
+    "id": "aplat-climate-webgis",
+    "url": "https://a-plat.nies.go.jp/webgis/national/index.html",
+    "status": "unavailable"
+  },
+  {
+    "id": "hazard-map-globe",
+    "url": "https://disaportal.gsi.go.jp/hmpglobe/globe/index_globe.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:55Z"
+  },
+  {
+    "id": "jshis-map",
+    "url": "https://www.j-shis.bosai.go.jp/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:56Z"
+  },
+  {
+    "id": "georisk-navi",
+    "url": "https://www.geonavi.net/georisknavi2/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:26:57Z",
+    "title": "トップページ｜地盤情報配信サービス『地盤情報ナビ』"
+  },
+  {
+    "id": "national-urban-planning-viewer",
+    "url": "https://toshikeikaku-info.jp/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:57Z"
+  },
+  {
+    "id": "kumoy-urban-planning",
+    "url": "https://app.kumoy.io/public/map/fa25ad67-d333-498e-87e8-ce89a3c0b386",
+    "status": "restricted"
+  },
+  {
+    "id": "reinfolib",
+    "url": "https://www.reinfolib.mlit.go.jp/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:58Z"
+  },
+  {
+    "id": "mapple-cadastral-xml",
+    "url": "https://labs.mapple.com/mapplexml.html",
+    "status": "restricted"
+  },
+  {
+    "id": "rmp-cadastral-viewer",
+    "url": "https://chiban-regi.rmp.glbs.jp/chiban-viewer/",
+    "status": "restricted"
+  },
+  {
+    "id": "mlit-data-platform",
+    "url": "https://www.mlit-data.jp/#/SearchResult/MapSearch",
+    "status": "restricted"
+  },
+  {
+    "id": "xroad-data-viewer",
+    "url": "https://view.xroad.mlit.go.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "mlit-traffic-census-r3",
+    "url": "https://www.mlit.go.jp/road/ir/ir-data/census_visualizationR3/webmap.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:57Z"
+  },
+  {
+    "id": "ekispert-rail-map",
+    "url": "https://roote.ekispert.net/rmap",
+    "status": "restricted"
+  },
+  {
+    "id": "japonyol-railway-map",
+    "url": "https://japonyol.net/rosenzu.html",
+    "status": "restricted"
+  },
+  {
+    "id": "japan-railways-1950",
+    "url": "https://app.kumoy.io/public/map/1e61c4c9-6b74-4c05-b537-7359848af5a3",
+    "status": "restricted"
+  },
+  {
+    "id": "japan-bus-routes",
+    "url": "https://bus-routes.net/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:00Z"
+  },
+  {
+    "id": "bus-service-map",
+    "url": "https://www.rosenzu.jp/bsm/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:26:59Z"
+  },
+  {
+    "id": "estat-jstatmap",
+    "url": "https://jstatmap.e-stat.go.jp/trialstart.html",
+    "status": "restricted"
+  },
+  {
+    "id": "mlit-land-info-webmap",
+    "url": "https://nlftp.mlit.go.jp/webmapc/mapmain.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:00Z"
+  },
+  {
+    "id": "maplat-japan",
+    "url": "https://maplat.h-gis.jp/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:02Z"
+  },
+  {
+    "id": "bakumatsu-villages",
+    "url": "https://yaoyue00085856.github.io/yogaku-an/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:02Z",
+    "title": "遙嶽庵"
+  },
+  {
+    "id": "nabunken-heritage-map",
+    "url": "https://heritagemap.nabunken.go.jp/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:02Z"
+  },
+  {
+    "id": "bunkacho-cultural-properties",
+    "url": "https://kunishitei.bunka.go.jp/bsys/searchlist",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:03Z"
+  },
+  {
+    "id": "kaiho-msil",
+    "url": "https://www.msil.go.jp/portal/apps/sites/",
+    "status": "unchecked"
+  },
+  {
+    "id": "searoute-japan",
+    "url": "https://searoute.info/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:03Z",
+    "title": "おでかけ航路マップ | 日本全国の旅客船・フェリー航路情報と時刻表リンク"
+  },
+  {
+    "id": "yamatime",
+    "url": "https://www.yamakei-online.com/yk_map/",
+    "status": "restricted"
+  },
+  {
+    "id": "yamap-trajectories",
+    "url": "https://yamap.com/trajectory-heatmap",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:03Z",
+    "title": "みんなの軌跡 | YAMAP / ヤマップ"
+  },
+  {
+    "id": "yamareco-rakuroute",
+    "url": "https://www.yamareco.com/modules/yr_plan/step1_rakuroute.php",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:03Z"
+  },
+  {
+    "id": "mountain-compass",
+    "url": "https://www.mt-compass.com/field.php",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:04Z",
+    "title": "登山のコンパス～山と自然ネットワーク～"
+  },
+  {
+    "id": "japan-light-pollution-map",
+    "url": "https://astrotourism.jp/map/japan_lightpollution_map.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "light-pollution-map-info",
+    "url": "https://www.lightpollutionmap.info/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:06Z",
+    "title": "Light Pollution Map"
+  },
+  {
+    "id": "light-pollution-map-app",
+    "url": "https://lightpollutionmap.app/ja/",
+    "status": "restricted"
+  },
+  {
+    "id": "radiance-light-trends",
+    "url": "https://lighttrends.lightpollutionmap.info/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:07Z"
+  },
+  {
+    "id": "gsi-control-point-results",
+    "url": "https://service.gsi.go.jp/kijunten/app/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:04Z"
+  },
+  {
+    "id": "yuruto-onsen",
+    "url": "https://yuru-to.net/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:05Z"
+  },
+  {
+    "id": "yadococo",
+    "url": "https://yadococo.net/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:05Z"
+  },
+  {
+    "id": "city-overlay",
+    "url": "https://city-overlay.pages.dev/",
+    "status": "unchecked"
+  },
+  {
+    "id": "machiaruki-mapmaker",
+    "url": "https://mapmaker.openacrossbase.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:06Z",
+    "title": "まち歩きマップメーカー"
+  },
+  {
+    "id": "chronomap-2025",
+    "url": "https://isochrone.sanda-takeru.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:06Z"
+  },
+  {
+    "id": "chronotrains",
+    "url": "https://www.chronotrains.com/en",
+    "status": "restricted"
+  },
+  {
+    "id": "japan-koaza-map",
+    "url": "https://maps.koaza.net/#map=12/35.6572/139.6718&bm=optimal&op=0.75&ovop=0.5",
+    "status": "restricted"
+  },
+  {
+    "id": "nied-disaster-monuments",
+    "url": "https://dstr.mhr.bosai.go.jp/saigai_sekihi/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:08Z"
+  },
+  {
+    "id": "mieruka-city-v4-stats",
+    "url": "https://stat.mieruka.city/",
+    "status": "unchecked"
+  },
+  {
+    "id": "maptonap-site-analysis",
+    "url": "https://maptonap.com/ja/site-analysis/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:09Z"
+  },
+  {
+    "id": "japan-map-warper",
+    "url": "https://mapwarper.h-gis.jp/maps/geosearch",
+    "status": "restricted"
+  },
+  {
+    "id": "all-rivers-ground-interface",
+    "url": "https://www.gridscapes.net/AllRivers/#5/35.333/137.000",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:08Z"
+  },
+  {
+    "id": "geospect-data-portal",
+    "url": "https://geospect.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "tokyo-danmenzu",
+    "url": "https://maps.chizutodesign.com/tokyo-danmenzu/?view=3d&aux=1&lbl=1&lang=ja#12/35.67/139.75/0/50",
+    "status": "unchecked"
+  },
+  {
+    "id": "miru-lab-population-map-2050",
+    "url": "https://miru-lab.jp/contents/population-map-2050",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:07Z",
+    "title": "消滅可能性自治体（消滅可能性都市）一覧マップ | 2050年の人口予測 | みるラボ"
+  },
+  {
+    "id": "openfreemap",
+    "url": "https://openfreemap.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:09Z",
+    "title": "OpenFreeMap: Free Open-Source Map Tiles for Websites and Apps"
+  },
+  {
+    "id": "versatiles",
+    "url": "https://versatiles.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:10Z",
+    "title": "VersaTiles"
+  },
+  {
+    "id": "itowns",
+    "url": "https://www.itowns-project.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:10Z"
+  },
+  {
+    "id": "antv-l7",
+    "url": "https://l7.antv.antgroup.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:14Z",
+    "title": "AntV L7 地理空间数据可视化引擎"
+  },
+  {
+    "id": "tabula-arenae",
+    "url": "https://floris0807.github.io/30daymapchallenge-2026/day14-borgesian/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:10Z"
+  },
+  {
+    "id": "map-from-scratch",
+    "url": "https://github.com/yuiseki/map-from-scratch",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:11Z"
+  },
+  {
+    "id": "maptruth",
+    "url": "https://map-truth.vercel.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mapconductor-react-samples",
+    "url": "https://demo-react.mapconductor.com/camera-sync/en",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:11Z"
+  },
+  {
+    "id": "plateau-past-future-for-action",
+    "url": "https://www.mlit.go.jp/plateau/plateau-pffa/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:10Z",
+    "title": "PLATEAU Past/Future for Action #001 Earthquake"
+  },
+  {
+    "id": "wind-and-waves-japan",
+    "url": "https://floris0807.github.io/30daymapchallenge-2026/day13-interactions/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:12Z"
+  },
+  {
+    "id": "three-cities-thirty-maps",
+    "url": "https://erdalerdas.com/en/gallery/atlas/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:14Z"
+  },
+  {
+    "id": "map-of-github",
+    "url": "https://anvaka.github.io/map-of-github/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:11Z",
+    "title": "Map of GitHub"
+  },
+  {
+    "id": "gorillaz-mountain-tour-atlas",
+    "url": "https://thisismyproject.site/day1/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:13Z"
+  },
+  {
+    "id": "osm-id-editor",
+    "url": "https://www.openstreetmap.org/edit?editor=id",
+    "status": "unchecked"
+  },
+  {
+    "id": "osm-mapcomplete",
+    "url": "https://mapcomplete.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "osm-level0",
+    "url": "https://level0.osmz.ru/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:15Z"
+  },
+  {
+    "id": "osm-every-door",
+    "url": "https://every-door.app/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:13Z"
+  },
+  {
+    "id": "osm-streetcomplete",
+    "url": "https://streetcomplete.app/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:16Z"
+  },
+  {
+    "id": "osm-vespucci",
+    "url": "https://vespucci.io/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:16Z"
+  },
+  {
+    "id": "osm-go-map",
+    "url": "https://github.com/bryceco/GoMap",
+    "status": "unchecked"
+  },
+  {
+    "id": "osm-josm",
+    "url": "https://josm.openstreetmap.de/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:21Z"
+  },
+  {
+    "id": "osm-simple-3d-editor",
+    "url": "https://felispimeja.github.io/osm-simple3d-editor/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:16Z"
+  },
+  {
+    "id": "mapped-chronicles",
+    "url": "https://mappedchronicles.com/ja/atlas",
+    "status": "unchecked"
+  },
+  {
+    "id": "quartermaester-game-of-thrones",
+    "url": "https://quartermaester.info/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:18Z"
+  },
+  {
+    "id": "easy-changeset-viewer",
+    "url": "https://k-sakanoshita.github.io/Easy_Changeset_Viewer/#5.5/38.000/138.000",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:17Z"
+  },
+  {
+    "id": "japan-safe-cycling-map",
+    "url": "https://japan-safe-cycling-map.shuuji3.xyz/#9/35.6493/139.9599",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:18Z",
+    "title": "Japan Safe Cycling Map"
+  },
+  {
+    "id": "latest-osm-edits-per-tile",
+    "url": "https://resultmaps.neis-one.org/osm-edits-tile/#13/50.0000/8.2770",
+    "status": "unchecked"
+  },
+  {
+    "id": "musical-osm",
+    "url": "https://musical-osm.netlify.app/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:19Z"
+  },
+  {
+    "id": "osm-sound-demo-navara",
+    "url": "https://smellman.github.io/osm-sound-demo-navara/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:18Z"
+  },
+  {
+    "id": "openlevelup",
+    "url": "https://openlevelup.net/#6/46.973/1.934",
+    "status": "restricted"
+  },
+  {
+    "id": "opensnowmap",
+    "url": "https://www.opensnowmap.org/#map=2/0/30&b=snowmap&m=false&h=false",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:22Z"
+  },
+  {
+    "id": "osm-in-realtime",
+    "url": "https://osm-in-realtime.jwestman.net/",
+    "status": "unchecked"
+  },
+  {
+    "id": "osm-inspector",
+    "url": "https://tools.geofabrik.de/osmi/?view=geometry",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:22Z"
+  },
+  {
+    "id": "osm-whats-new-japan",
+    "url": "https://whatsnew.openacrossbase.net/?lat=32.50000&lon=135.00000&zoom=3.15",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:20Z",
+    "title": "OSM 日本の新着・更新マップ｜OSM What’s New Japan"
+  },
+  {
+    "id": "overpass-ultra",
+    "url": "https://ultra.trailsta.sh/",
+    "status": "unchecked"
+  },
+  {
+    "id": "osm-changeset-discussions-japan",
+    "url": "https://resultmaps.neis-one.org/osm-discussions?c=Japan#5/33.360/134.631",
+    "status": "unchecked"
+  },
+  {
+    "id": "show-me-the-way",
+    "url": "https://osmlab.github.io/show-me-the-way/",
+    "status": "unchecked"
+  },
+  {
+    "id": "timemap-travel-japan",
+    "url": "https://timemap.openacrossbase.net/?#5/34.7/135.5/0/20",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:22Z",
+    "title": "少し昔の地図を見てみよう by OpenStreetMap"
+  },
+  {
+    "id": "your-osm-heat-map",
+    "url": "https://yosmhm.neis-one.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "library-chronology-japan",
+    "url": "https://armd-02.github.io/library_chronology/?#5.5/37.169/137.157",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:22Z",
+    "title": "図書館年表マップ"
+  },
+  {
+    "id": "expo2025-maniacs",
+    "url": "https://k-sakanoshita.github.io/expo2025-maniacs/?#15.5/34.649939/135.383603/0/30",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:21Z",
+    "title": "EXPO2025 万博マニアックマップ"
+  },
+  {
+    "id": "japan-playground-map",
+    "url": "https://playgrounds.openacrossbase.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:23Z"
+  },
+  {
+    "id": "sounddrop",
+    "url": "https://sounddrop-471e7.web.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "sonicmaps",
+    "url": "https://sonicmaps.xyz/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:25Z"
+  },
+  {
+    "id": "osmfj-tileserver",
+    "url": "https://tile.openstreetmap.jp/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:23Z"
+  },
+  {
+    "id": "transit-pulse",
+    "url": "https://milanjanosov.github.io/transit-pulse/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:24Z"
+  },
+  {
+    "id": "wx-tools",
+    "url": "https://www.wxtools.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:26Z"
+  },
+  {
+    "id": "flood-forecast-model-multi",
+    "url": "https://floodforecast.co.uk/multimodel?layer=overview",
+    "status": "unchecked"
+  },
+  {
+    "id": "tilaa",
+    "url": "https://tilaa.app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:27Z",
+    "title": "Slovenia train and bus timetables, live delays | tilaa"
+  },
+  {
+    "id": "hadramout-early-warning",
+    "url": "https://raasd.pages.dev/",
+    "status": "unavailable"
+  },
+  {
+    "id": "have-you-been-there",
+    "url": "https://automaticknowledge.org/os-100km-tiles/#6/54.500/-3.500",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:26Z"
+  },
+  {
+    "id": "bimizer-spain",
+    "url": "https://bimizer.org/mapa/?saneamiento=1&terreno=1&lat=36.752998&lng=-4.665679&z=9.73&pitch=55.7&bearing=-20.1",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:26Z",
+    "title": "Mapa 3D de España · Edificios y descargas IFC | Bimizer"
+  },
+  {
+    "id": "going-up-city",
+    "url": "https://goingup.city/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:27Z",
+    "title": "Going Up: maps of what is being built"
+  },
+  {
+    "id": "fotoshi",
+    "url": "https://fotoshi.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "transit-atlas",
+    "url": "https://www.transitatlas.fyi/",
+    "status": "restricted"
+  },
+  {
+    "id": "the-new-science-of-maps",
+    "url": "https://www.thenewscienceofmaps.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:28Z"
+  },
+  {
+    "id": "transit-almanac",
+    "url": "https://transitalmanac.app/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:29Z"
+  },
+  {
+    "id": "jp-postal-polygons",
+    "url": "https://postal-data.kuretan-lab.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "resistencia-corrientes-airport-study",
+    "url": "https://www.skyscrapercity.com/threads/resistencia-%E2%80%93-corrientes-aeropuerto-compartido-y-segundo-puente-estudio-de-viabilidad.2473666/",
+    "status": "restricted"
+  },
+  {
+    "id": "niigata-flow",
+    "url": "https://kumi0708.github.io/niigata-flow/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:29Z"
+  },
+  {
+    "id": "kakamapa-errenteria",
+    "url": "https://kakamapa.tejecodes.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:31Z"
+  },
+  {
+    "id": "hiroshima-sky-3d",
+    "url": "https://ky314.github.io/hiroshima-sky-3d/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:29Z",
+    "title": "HIROSHIMA SKY 3D"
+  },
+  {
+    "id": "tasmap",
+    "url": "https://tasmap.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "kl-flow",
+    "url": "https://klflow.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "community-geocoder",
+    "url": "https://community-geocoder.geolonia.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:31Z",
+    "title": "Community Geocoder - オープンソースのジオコーダー"
+  },
+  {
+    "id": "flightconnections",
+    "url": "https://www.flightconnections.com/ja",
+    "status": "restricted"
+  },
+  {
+    "id": "metro-madrid-4d",
+    "url": "https://joaquinosorioarjona.github.io/metro_madrid_4D/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:31Z"
+  },
+  {
+    "id": "japan-map-jintori",
+    "url": "https://keigamesstudio.com/baka/jintori/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:31Z",
+    "title": "日本地図の陣とりバトル"
+  },
+  {
+    "id": "oshimaland",
+    "url": "https://sp.oshimaland.co.jp/",
+    "status": "unchecked"
+  },
+  {
+    "id": "wplace",
+    "url": "https://wplace.live/",
+    "status": "unchecked"
+  },
+  {
+    "id": "flowmap-blue",
+    "url": "https://www.flowmap.blue/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:33Z"
+  },
+  {
+    "id": "kakao-map",
+    "url": "https://m.map.kakao.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "draw-on-a-map",
+    "url": "https://drawonamap.com/ja/world-map/",
+    "status": "unchecked"
+  },
+  {
+    "id": "bing-maps",
+    "url": "https://www.bing.com/maps",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:33Z",
+    "title": "Bing 地図"
+  },
+  {
+    "id": "mapquest",
+    "url": "https://www.mapquest.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "yandex-maps",
+    "url": "https://yandex.com/maps/",
+    "status": "restricted"
+  },
+  {
+    "id": "here-wego",
+    "url": "https://wego.here.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:33Z"
+  },
+  {
+    "id": "naver-map",
+    "url": "https://m.map.naver.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "baidu-maps",
+    "url": "https://map.baidu.com/mobile/webapp/index/index/",
+    "status": "restricted"
+  },
+  {
+    "id": "kartaview",
+    "url": "https://kartaview.org/map/@-6.407518221863476,107.04770438649952,8z",
+    "status": "unchecked"
+  },
+  {
+    "id": "cyclosm",
+    "url": "https://www.cyclosm.org/#map=12/52.3728/4.8936/cyclosm",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:35Z",
+    "title": "CyclOSM"
+  },
+  {
+    "id": "openseamap",
+    "url": "https://map.openseamap.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:37Z"
+  },
+  {
+    "id": "mapy-com",
+    "url": "https://mapy.com/en/turisticka?x=15.4797363&y=49.6711830&z=7",
+    "status": "restricted"
+  },
+  {
+    "id": "mapnificent",
+    "url": "https://www.mapnificent.net/#1.24/58/10",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:37Z",
+    "title": "Mapnificent"
+  },
+  {
+    "id": "waymarked-trails-hiking",
+    "url": "https://hiking.waymarkedtrails.org/#?map=3.0/34.6/-7.9",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:37Z"
+  },
+  {
+    "id": "opencyclemap",
+    "url": "https://www.opencyclemap.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:37Z"
+  },
+  {
+    "id": "strava-global-heatmap",
+    "url": "https://www.strava.com/maps/global-heatmap",
+    "status": "unchecked"
+  },
+  {
+    "id": "mapped-earth",
+    "url": "https://mapped.earth/",
+    "status": "restricted"
+  },
+  {
+    "id": "earth-analyzer",
+    "url": "https://earth-analyzer.bam-tools.de/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:38Z"
+  },
+  {
+    "id": "world-imagery-wayback",
+    "url": "https://livingatlas.arcgis.com/wayback/#mapCenter=-118.33717%2C33.95311%2C16&mode=explore&active=3692",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:35Z",
+    "title": "World Imagery Wayback"
+  },
+  {
+    "id": "usomap",
+    "url": "https://amix-design.com/asoboad/tools/d-usomap/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:39Z",
+    "title": "USOMAP — 架空世界地図ジェネレーター"
+  },
+  {
+    "id": "freemap-nurinuri",
+    "url": "https://n.freemap.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:38Z"
+  },
+  {
+    "id": "shiki-map",
+    "url": "https://shiki.deepot.jp/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:39Z"
+  },
+  {
+    "id": "ikuzo",
+    "url": "https://ikuzo.app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:41Z"
+  },
+  {
+    "id": "normandy-war-guide",
+    "url": "https://www.normandywarguide.com/map?center=49.28000,-0.65000&zoom=10&basemap=map",
+    "status": "restricted"
+  },
+  {
+    "id": "trayn",
+    "url": "https://trayn.fr/carte-trains-temps-reel/",
+    "status": "restricted"
+  },
+  {
+    "id": "north-korea-missile-test-visualization",
+    "url": "https://nagix.github.io/nk-missile-tests/",
+    "status": "unchecked"
+  },
+  {
+    "id": "nairobi-water-supply-days",
+    "url": "https://www.nairobiwater.co.ke/know-your-supply-day/",
+    "status": "unavailable"
+  },
+  {
+    "id": "eew-one",
+    "url": "https://eew.one/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:41Z"
+  },
+  {
+    "id": "global-trade-chokepoints",
+    "url": "https://gtc.uixninja.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "world-monitor",
+    "url": "https://www.worldmonitor.app/dashboard",
+    "status": "unchecked"
+  },
+  {
+    "id": "gta-lookup-leonida",
+    "url": "https://gtalookup.com/grand-theft-auto-6/maps/leonida/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:43Z",
+    "title": "GTA 6 Interactive Map: All of Leonida in 3D"
+  },
+  {
+    "id": "older-maps",
+    "url": "https://oldermaps.com/#dc/1927-2025/swipe/raw/38.88168,-77.01312,15.55z/p65",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:42Z"
+  },
+  {
+    "id": "usgs-current-water-conditions",
+    "url": "https://water.usgs.gov/vizlab/current-conditions/surface-water?location=CONUS",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:43Z",
+    "title": "Current water conditions"
+  },
+  {
+    "id": "knight-lab-storymapjs",
+    "url": "https://storymap.knightlab.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "atlas-obscura-places",
+    "url": "https://www.atlasobscura.com/articles/all-places-in-the-atlas-on-one-map",
+    "status": "restricted"
+  },
+  {
+    "id": "hoodmaps-nyc",
+    "url": "https://hoodmaps.com/new-york-city-neighborhood-map",
+    "status": "unchecked"
+  },
+  {
+    "id": "pinball-map",
+    "url": "https://pinballmap.com/map",
+    "status": "restricted"
+  },
+  {
+    "id": "wheeler-atlas",
+    "url": "https://thewheeleratlas.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:45Z"
+  },
+  {
+    "id": "omnesviae",
+    "url": "https://omnesviae.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:47Z"
+  },
+  {
+    "id": "arcanum-maps",
+    "url": "https://maps.arcanum.com/en/",
+    "status": "restricted"
+  },
+  {
+    "id": "museum-of-maps-explore",
+    "url": "https://themuseumofmaps.com/exploremaps/",
+    "status": "unchecked"
+  },
+  {
+    "id": "chrome-100000-stars",
+    "url": "https://stars.chromeexperiments.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:46Z"
+  },
+  {
+    "id": "skyvector",
+    "url": "https://skyvector.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "ourairports",
+    "url": "https://ourairports.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:48Z"
+  },
+  {
+    "id": "sondehub-tracker",
+    "url": "https://sondehub.org/#!mt=Mapnik&mz=9&qm=1h&mc=39.70296,141.11801",
+    "status": "unchecked"
+  },
+  {
+    "id": "shipmap",
+    "url": "https://www.shipmap.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "pastvu",
+    "url": "https://pastvu.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "radio-aporee",
+    "url": "https://aporee.org/maps/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mapfight",
+    "url": "https://www.mapfight.xyz/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:49Z"
+  },
+  {
+    "id": "historic-aerials",
+    "url": "https://www.historicaerials.com/viewer",
+    "status": "unchecked"
+  },
+  {
+    "id": "wandrer",
+    "url": "https://wandrer.earth/",
+    "status": "unchecked"
+  },
+  {
+    "id": "open-trip-map",
+    "url": "https://opentripmap.com/en/#15/35.6900/139.6900",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:52Z",
+    "title": "OpenTripMap - Map service for sightseeing and travel planning"
+  },
+  {
+    "id": "lazuri-map",
+    "url": "https://lazurimap.com/#5.13/37.30914/138.72464",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:50Z"
+  },
+  {
+    "id": "every-data-center-on-earth",
+    "url": "https://claude.ai/artifact/3wyZ84Vyvn1MyhQmwAy7AN",
+    "status": "restricted"
+  },
+  {
+    "id": "kokudo-sticker-map",
+    "url": "https://vcountry.jp/kokudou/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:50Z"
+  },
+  {
+    "id": "david-rumsey-map-collection",
+    "url": "https://www.davidrumsey.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "dual-free-maps",
+    "url": "https://www.dualmaps.com/DualFreeMaps",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:52Z"
+  },
+  {
+    "id": "protomaps-examples",
+    "url": "https://protomaps.com/examples",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:52Z",
+    "title": "Protomaps"
+  },
+  {
+    "id": "leafmap-maplibre-examples",
+    "url": "https://maps.gishub.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "provenance-online",
+    "url": "https://provenance-online.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "toshi-verse",
+    "url": "https://toshi-verse.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:52Z",
+    "title": "Toshi Verse（都市バース）— 実在都市を歩く"
+  },
+  {
+    "id": "land-quotient",
+    "url": "https://landquotient.com/gis",
+    "status": "restricted"
+  },
+  {
+    "id": "sapporo-nonstop-run",
+    "url": "https://sapporo-nonstop.vercel.app/",
+    "status": "unavailable"
+  },
+  {
+    "id": "maplibre-immersive-3d-preview",
+    "url": "https://immersive-demo-rus-g4btb3bfc6e9ctcz.a01.azurefd.net/demo/immersive-map-preview/#15.2/53.546563/9.981701/-18/76",
+    "status": "unchecked"
+  },
+  {
+    "id": "jrc-edgar-emissions",
+    "url": "https://edgar.jrc.ec.europa.eu/emissions_data_and_maps",
+    "status": "unchecked"
+  },
+  {
+    "id": "copernicus-cams-charts",
+    "url": "https://atmosphere.copernicus.eu/charts/packages/cams/products/aerosol-forecasts",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:05Z"
+  },
+  {
+    "id": "copernicus-era5",
+    "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview",
+    "status": "unchecked"
+  },
+  {
+    "id": "global-flood-database",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/GLOBAL_FLOOD_DB_MODIS_EVENTS_V1",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:55Z"
+  },
+  {
+    "id": "google-wri-dynamic-world",
+    "url": "https://dynamicworld.app/explore/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:55Z",
+    "title": "Dynamic World - 10m global land cover dataset in Google Earth Engine"
+  },
+  {
+    "id": "copernicus-corine-land-cover",
+    "url": "https://land.copernicus.eu/en/products/corine-land-cover/clc2018",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:27:58Z",
+    "title": "CORINE Land Cover 2018 (vector/raster 100 m), Europe, 6-yearly"
+  },
+  {
+    "id": "gebco-bathymetry",
+    "url": "https://download.gebco.net/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:58Z"
+  },
+  {
+    "id": "japan-disused-railways-my-maps",
+    "url": "https://www.google.com/maps/d/viewer?mid=1GjXoUHrqczKQ7HQ112RTcMcFRPg&ll=36.39538633284639%2C137.91780250000002&z=7",
+    "status": "restricted"
+  },
+  {
+    "id": "usa-game-map-edition",
+    "url": "https://www.gta6map.tech/",
+    "status": "unavailable"
+  },
+  {
+    "id": "orodruin",
+    "url": "https://orodruin.dev/",
+    "status": "unchecked"
+  },
+  {
+    "id": "neogis-municipal-open-data",
+    "url": "https://neogis.net/~mapv/index_odata.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:57Z"
+  },
+  {
+    "id": "iida-web-map",
+    "url": "https://iida.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "mandara-js",
+    "url": "https://www.ktgis.net/mdrjs/mdrjs.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:58Z"
+  },
+  {
+    "id": "techbook-flood-terrain-3d",
+    "url": "https://stats.tech-book.net/app/floods/3d/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:00Z"
+  },
+  {
+    "id": "queria-municipal-open-data",
+    "url": "https://queria.io/municipalities",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:08Z",
+    "title": "全国自治体のオープンデータマップ"
+  },
+  {
+    "id": "shibata-digital-twin",
+    "url": "https://kumi0708.github.io/shibata-digital-twin/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:27:58Z"
+  },
+  {
+    "id": "my-city-forecast",
+    "url": "https://mycityforecast.net/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:00Z"
+  },
+  {
+    "id": "asahikawa-digital-map",
+    "url": "https://www2.wagmap.jp/asahikawa-city/",
+    "status": "unavailable"
+  },
+  {
+    "id": "toyama-kumap",
+    "url": "https://pref-toyama-1709.maps.arcgis.com/apps/dashboards/daffbc92f82342339aa6bf3c83ab4742",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:01Z"
+  },
+  {
+    "id": "iges-statistics-explorer",
+    "url": "https://statistics-search.iges.jp/",
+    "status": "unchecked"
+  },
+  {
+    "id": "bttp-mystery-experience-map",
+    "url": "https://bttp.info/app/map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:02Z",
+    "title": "時空の不思議体験マップ"
+  },
+  {
+    "id": "japan-landprice-map",
+    "url": "https://fujii-j3-stack.github.io/japan-landprice-map/#11.2/35.685/139.745",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:02Z"
+  },
+  {
+    "id": "world-population-density",
+    "url": "https://luminocity3d.org/WorldPopDen/#6/39.607/-3.713",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:05Z",
+    "title": "Mapping Population Density Across the Globe"
+  },
+  {
+    "id": "invisible-barriers",
+    "url": "https://barriers.socialurban.net/?city=14460&from=25025010600",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:04Z"
+  },
+  {
+    "id": "gsi-public-survey-information",
+    "url": "https://psgsv4.gsi.go.jp/giaSearch/gsimaps/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:04Z"
+  },
+  {
+    "id": "sputnik-to-starlink",
+    "url": "https://claude.ai/artifact/34Ue91NGZxPgqK1HwVqzsQ",
+    "status": "restricted"
+  },
+  {
+    "id": "transit-simulator-madison",
+    "url": "https://evan203.github.io/city-sim/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:04Z"
+  },
+  {
+    "id": "6529-validator-map",
+    "url": "https://magicforestland.github.io/6529-validator-map/",
+    "status": "unchecked"
+  },
+  {
+    "id": "navara-engine",
+    "url": "https://navara.world/examples/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:06Z",
+    "title": "Navara Examples"
+  },
+  {
+    "id": "isard-ign",
+    "url": "https://ignf.github.io/isard/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:06Z"
+  },
+  {
+    "id": "immersivemap-web",
+    "url": "https://immersivemap.dev/map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:07Z",
+    "title": "Live map · ImmersiveMap"
+  },
+  {
+    "id": "mapterhorn",
+    "url": "https://mapterhorn.com/viewer/",
+    "status": "restricted"
+  },
+  {
+    "id": "autark-urban-toolkit",
+    "url": "https://autarkjs.org/demo-apps/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:07Z"
+  },
+  {
+    "id": "shirube-overture",
+    "url": "https://shirube.nokonoko1203.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:08Z",
+    "title": "shirube"
+  },
+  {
+    "id": "yaizu-smart-map",
+    "url": "https://maps.yaizu-smartcity.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "code4fukui-opendata-japan",
+    "url": "https://code4fukui.github.io/opendata-japan/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:09Z"
+  },
+  {
+    "id": "chizupost",
+    "url": "https://chizupost.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:09Z",
+    "title": "公図・地番図を検索してJWW・SIMAへ出力｜地図ポスト"
+  },
+  {
+    "id": "fukui-city-public-gis",
+    "url": "https://www.city.fukui.lg.jp/kurasi/koutu/douro/p071062.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:09Z",
+    "title": "ふくいマップ（公開型ＧＩＳ）による市道情報等の公開について"
+  },
+  {
+    "id": "japan-onsen-3d",
+    "url": "https://kashmir3d.xsrv.jp/onsen/#m=11.00/39.68885/141.12958/0/65&t=1&bg=photo&fx=1&mk=1&c=ph",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:09Z",
+    "title": "全国温泉3Dマップ"
+  },
+  {
+    "id": "jaksim-diorama",
+    "url": "https://jaksim-chi.vercel.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "hana-morishita-toronto-listings",
+    "url": "https://morishita.ca/listings/?tx=lease&walk=2",
+    "status": "restricted"
+  },
+  {
+    "id": "bts-maps-bangkok",
+    "url": "https://bkkskytrain.online/maps#lang=en",
+    "status": "unchecked"
+  },
+  {
+    "id": "ome-city-public-gis",
+    "url": "https://www2.wagmap.jp/omecity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "abiko-city-abimap",
+    "url": "https://abiko.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "toda-city-e-toda-map",
+    "url": "https://e-toda.kukanjoho.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "yanagawa-city-web-map",
+    "url": "https://www2.wagmap.jp/yanagawa/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "yokoshibahikari-public-gis",
+    "url": "https://www2.wagmap.jp/yokoshibahikari/",
+    "status": "unavailable"
+  },
+  {
+    "id": "yamatokoriyama-digital-navi",
+    "url": "https://yamatokoriyama.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "nagasaki-city-map",
+    "url": "https://www.sonicweb-asp.jp/nagasakicity/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:11Z"
+  },
+  {
+    "id": "mihara-city-digital-map",
+    "url": "https://www2.wagmap.jp/mihara/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "toyama-city-infomap",
+    "url": "https://www2.wagmap.jp/toyama/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "yokkaichi-city-public-gis",
+    "url": "https://www2.wagmap.jp/yokkaichi/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "nagano-city-government-map",
+    "url": "https://www2.wagmap.jp/nagano/",
+    "status": "unavailable"
+  },
+  {
+    "id": "shimada-city-wagamachi-guide",
+    "url": "https://www2.wagmap.jp/shimada/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "hita-city-web-map",
+    "url": "https://www2.wagmap.jp/hita/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "saga-city-gurutto-navi",
+    "url": "https://www2.wagmap.jp/saga/",
+    "status": "unavailable"
+  },
+  {
+    "id": "regol-live",
+    "url": "https://live.regol.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:16Z"
+  },
+  {
+    "id": "tokyo-tower-visibility-3d",
+    "url": "https://code-fudosan.com/tools/tokyo-tower-light/",
+    "status": "unchecked"
+  },
+  {
+    "id": "us-commuting-megaregions",
+    "url": "https://automaticknowledge.org/megaregions/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:17Z"
+  },
+  {
+    "id": "sendai-kurashi-map",
+    "url": "https://www2.wagmap.jp/sendaicity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "kanagawa-e-map",
+    "url": "https://www2.wagmap.jp/pref-kanagawa/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "mapping-gunma",
+    "url": "https://www2.wagmap.jp/pref-gunma/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "matsumoto-digital-map",
+    "url": "https://www2.wagmap.jp/matsumoto/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "higashine-public-gis",
+    "url": "https://www2.wagmap.jp/higashine/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "yoshinogari-map",
+    "url": "https://www2.wagmap.jp/yoshinogari/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "makubetsu-digital-map",
+    "url": "https://www2.wagmap.jp/makubetsu/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "shimamoto-map",
+    "url": "https://www2.wagmap.jp/shimamoto/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "miyaki-map",
+    "url": "https://www2.wagmap.jp/miyaki/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "matsusaka-public-gis",
+    "url": "https://www2.wagmap.jp/matsusakacity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "kobe-city-info-map",
+    "url": "https://www2.wagmap.jp/kobecity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "minoh-map",
+    "url": "https://www2.wagmap.jp/minoh/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "sanyo-onoda-web-map",
+    "url": "https://www.sonicweb-asp.jp/sanyo-onoda/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:33Z",
+    "title": "山陽小野田市　Webマップ"
+  },
+  {
+    "id": "koka-chizu",
+    "url": "https://webgis.alandis.jp/koka25/portal/main/",
+    "status": "unchecked"
+  },
+  {
+    "id": "kawachinagano-kawachizu",
+    "url": "https://webgis.alandis.jp/kawachinagano27/portal/main/index.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "hatsukaichi-city-gis",
+    "url": "https://webgis.alandis.jp/hatsukaichi34/webgis/",
+    "status": "unchecked"
+  },
+  {
+    "id": "kai-city-digimap",
+    "url": "https://webgis.alandis.jp/kai19/portal/main/index.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "giro3d",
+    "url": "https://giro3d.org/examples/index.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:37Z",
+    "title": "Examples - Giro3D"
+  },
+  {
+    "id": "a5-geospatial-index",
+    "url": "https://a5geo.org/examples",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:37Z",
+    "title": "Examples | A5"
+  },
+  {
+    "id": "lonboard",
+    "url": "https://developmentseed.org/lonboard/latest/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:39Z",
+    "title": "lonboard"
+  },
+  {
+    "id": "oxigis",
+    "url": "https://gis.cooljapan.tech/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:40Z",
+    "title": "OxiGIS — Pure Rust GIS in the browser"
+  },
+  {
+    "id": "mh370-debris-map",
+    "url": "https://www.google.com/maps/d/viewer?mid=1Kghrk3iwRInii5qBTG8hfQZ0WmE&ll=-19.646096918660735%2C65.88642588448366&z=5",
+    "status": "restricted"
+  },
+  {
+    "id": "isehara-web-maps",
+    "url": "https://www2.wagmap.jp/isehara/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "yonezawa-digital-map",
+    "url": "https://www2.wagmap.jp/yonezawa/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "komatsu-komap",
+    "url": "https://www2.wagmap.jp/komatsu/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "nagaoka-benri-map",
+    "url": "https://www2.wagmap.jp/nagaoka/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "yamagata-city-map",
+    "url": "https://www2.wagmap.jp/yamagata/",
+    "status": "unavailable"
+  },
+  {
+    "id": "kasuya-town-map",
+    "url": "https://www.sonicweb-asp.jp/kasuya/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:41Z",
+    "title": "かすやマップ"
+  },
+  {
+    "id": "imabari-map",
+    "url": "https://www.sonicweb-asp.jp/imabari/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:43Z"
+  },
+  {
+    "id": "komaki-city-gis",
+    "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/kukakuseiri/1/47469.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:45Z"
+  },
+  {
+    "id": "kitajima-town-gis",
+    "url": "https://www.town.kitajima.lg.jp/docs/4719974.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:28:45Z"
+  },
+  {
+    "id": "hokkaido-ikeda-gis",
+    "url": "https://www.town.hokkaido-ikeda.lg.jp/kurashi/infra/13268.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:28:47Z"
+  },
+  {
+    "id": "miki-city-map",
+    "url": "https://www2.wagmap.jp/miki/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "omuta-map-navi",
+    "url": "https://www2.wagmap.jp/omuta/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "midori-city-midomap",
+    "url": "https://www2.wagmap.jp/midoricity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "tottori-geomap-prefecture",
+    "url": "https://pref-tottori.tottori-geomap.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "yasu-city-map",
+    "url": "https://www2.wagmap.jp/yasu/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "okazaki-city-wagamachi",
+    "url": "https://www2.wagmap.jp/okazakicity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "nakama-city-map",
+    "url": "https://www2.wagmap.jp/nakama/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "chitose-marugoto-map",
+    "url": "https://www2.wagmap.jp/chitose/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "narita-map-info",
+    "url": "https://www2.wagmap.jp/narita/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "tanagura-tanamap",
+    "url": "https://www2.wagmap.jp/tanagura/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "nobeoka-e-map",
+    "url": "https://www2.wagmap.jp/nobeoka/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "ageo-apimap",
+    "url": "https://www2.wagmap.jp/ageocity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "asaka-city-gis",
+    "url": "https://www2.wagmap.jp/asaka/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "inzai-wagamachi",
+    "url": "https://www2.wagmap.jp/inzai/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "ichinomiya-namimachi",
+    "url": "https://www2.wagmap.jp/ichinomiya",
+    "status": "unavailable"
+  },
+  {
+    "id": "kanazawa-city-planning-map",
+    "url": "https://www2.wagmap.jp/kanazawa-mss/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "itoshima-city-web-map",
+    "url": "https://www2.wagmap.jp/itoshima/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "higashiura-town-map",
+    "url": "https://www2.wagmap.jp/higashiuratown/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "tatsuno-city-web-guide",
+    "url": "https://www2.wagmap.jp/tatsuno/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "ishinomaki-planning-map",
+    "url": "https://www2.wagmap.jp/ishinomaki/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "chiba-city-chibashi-map",
+    "url": "https://www2.wagmap.jp/chibacity/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "tosu-city-web-map",
+    "url": "https://www2.wagmap.jp/tosu/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "kannami-wagamachi",
+    "url": "https://www2.wagmap.jp/kannamitown/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "wakayama-city-wagamachi",
+    "url": "https://www2.wagmap.jp/wakayamacity/",
+    "status": "unavailable"
+  },
+  {
+    "id": "kokubunji-wagamachi",
+    "url": "https://www2.wagmap.jp/kokubunji/Portal",
+    "status": "unavailable"
+  },
+  {
+    "id": "weatherwise-radar",
+    "url": "https://web.weatherwise.app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:22Z",
+    "title": "WeatherWise - Extreme weather radar app"
+  },
+  {
+    "id": "michikata-road-quiz",
+    "url": "https://road.ebii.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:25Z",
+    "title": "ミチカタ｜道路だけの地図から市区町村を当てるゲーム"
+  },
+  {
+    "id": "niigata-medical-map",
+    "url": "https://kumi0708.github.io/niigata-medical-map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:23Z"
+  },
+  {
+    "id": "atlas-sonore-langues-france",
+    "url": "https://atlas.lisn.upsaclay.fr/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:28Z"
+  },
+  {
+    "id": "penn-museum-object-map",
+    "url": "https://collections.penn.museum/collections/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:27Z"
+  },
+  {
+    "id": "terra-chartarum-atlas",
+    "url": "https://terra-chartarum.org/atlas/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:28Z",
+    "title": "Atlas · Terra Chartarum"
+  },
+  {
+    "id": "histlas-history-maps",
+    "url": "https://histlas.com/interactive-history-maps/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:28Z"
+  },
+  {
+    "id": "webigeo-alpinemaps",
+    "url": "https://webigeo.alpinemaps.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:32Z"
+  },
+  {
+    "id": "tsunami-bousai-moshimo",
+    "url": "https://share.akirafunakoshi.com/tsunami-simulation/",
+    "status": "restricted"
+  },
+  {
+    "id": "lain-point-cloud-viewer",
+    "url": "https://lain-lab.com/pointcloudviewer/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:31Z",
+    "title": "Point Cloud Viewer"
+  },
+  {
+    "id": "maplibre-gl-lidar-viewer",
+    "url": "https://lidar-viewer.gishub.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "openglobus-examples",
+    "url": "https://sandbox.openglobus.org/examples/terrainSwitch",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:32Z"
+  },
+  {
+    "id": "aloft-glide-tour",
+    "url": "https://torifo.github.io/aloft-webgpu/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:30Z"
+  },
+  {
+    "id": "panoramax",
+    "url": "https://explore.panoramax.fr/",
+    "status": "unchecked"
+  },
+  {
+    "id": "maptalks-gallery",
+    "url": "https://maptalks.org/gallery.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:32Z"
+  },
+  {
+    "id": "amcharts-map-projection-explorer",
+    "url": "https://www.amcharts.com/demos/map-using-d3-projections/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:32Z",
+    "title": "Map Projection Explorer — Interactive Demo | amCharts"
+  },
+  {
+    "id": "customizable-wagner",
+    "url": "https://www.map-projections.net/d3-customizable-wagner/interactive-example-wagner7.php",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:35Z"
+  },
+  {
+    "id": "achavi-osm-change-viewer",
+    "url": "https://overpass-api.de/achavi/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:35Z"
+  },
+  {
+    "id": "onlymap-spatial-cells",
+    "url": "https://onlymap.nikaplanet.com/draw-spatial-index-cells/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:34Z",
+    "title": "Draw spatial index cells — OnlyMapJS"
+  },
+  {
+    "id": "land-made-visible",
+    "url": "https://yanbingchen.site/bittersweet-journey/site/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:34Z"
+  },
+  {
+    "id": "chinese-restaurant-usa-map",
+    "url": "https://www.jocelynfung.com/data/restaurant-map",
+    "status": "restricted"
+  },
+  {
+    "id": "berliner-baeume",
+    "url": "https://berlintreemap.de/",
+    "status": "restricted"
+  },
+  {
+    "id": "melbourne-cinemas-map",
+    "url": "https://mattblanc.com/movie-map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:36Z"
+  },
+  {
+    "id": "submarine-atlas-kessler",
+    "url": "https://www.michelkessler.com/apps/submarine-atlas/index.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "pudding-us-same-name",
+    "url": "https://pudding.cool/2023/03/same-name/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:35Z",
+    "title": "A Map of Places in the US with the Same Name"
+  },
+  {
+    "id": "earthveins-globe-quiz",
+    "url": "https://earthveins-307191423526.asia-northeast1.run.app/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:36Z",
+    "title": "地脈 Earthveins — 都市と地形をつなぐ 3D 地球クイズ"
+  },
+  {
+    "id": "interactive-lethe-map",
+    "url": "https://letheproject.eu/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:40Z"
+  },
+  {
+    "id": "path-timeline-visualizer",
+    "url": "https://path-biz.com/timeline-visualizer/",
+    "status": "restricted"
+  },
+  {
+    "id": "france-territorial-inequalities",
+    "url": "https://tfeuillet.github.io/france_injustices/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:37Z",
+    "title": "Les injustices territoriales en France"
+  },
+  {
+    "id": "navigator-berlin-atlas",
+    "url": "https://navigator.berlin/explore",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:40Z",
+    "title": "Atlas | navigator.berlin"
+  },
+  {
+    "id": "world-bank-spid-maps",
+    "url": "https://pipmaps.worldbank.org/en/data/datatopics/poverty-portal/poverty-interactivemap",
+    "status": "unchecked"
+  },
+  {
+    "id": "anct-observatoire-cartographie",
+    "url": "https://www.observatoire-des-territoires.gouv.fr/outils/cartographie-interactive/",
+    "status": "unavailable"
+  },
+  {
+    "id": "cellmap-japan",
+    "url": "https://cellmap.jp/map/",
+    "status": "unchecked"
+  },
+  {
+    "id": "sinica-thcts",
+    "url": "https://thcts.sinica.edu.tw/view",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:41Z"
+  },
+  {
+    "id": "nus-historical-maps-singapore",
+    "url": "https://libmaps.nus.edu.sg/",
+    "status": "unchecked"
+  },
+  {
+    "id": "taiwan-cancer-incidence",
+    "url": "https://cancer.geohealth.tw/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:42Z",
+    "title": "台灣癌症發生率地圖"
+  },
+  {
+    "id": "taiwan-infectious-disease-incidence",
+    "url": "https://id.geohealth.tw/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:42Z",
+    "title": "台灣傳染病標準化發生率地圖"
+  },
+  {
+    "id": "taiwan-cultural-assets-map",
+    "url": "https://nchdb.boch.gov.tw/beta/assets/advanceSearch?view=map",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:42Z"
+  },
+  {
+    "id": "mapbiomas-brasil",
+    "url": "https://plataforma.brasil.mapbiomas.org/cobertura",
+    "status": "unchecked"
+  },
+  {
+    "id": "terras-indigenas-brasil",
+    "url": "https://terrasindigenas.org.br/mapa",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:44Z",
+    "title": "Mapa | Terras Indígenas no Brasil"
+  },
+  {
+    "id": "population-africa-explorer",
+    "url": "https://population.africa/explorer",
+    "status": "unchecked"
+  },
+  {
+    "id": "spatial-india-district-map",
+    "url": "https://spatialindia.com/app",
+    "status": "restricted"
+  },
+  {
+    "id": "matawhenua-maori-gis",
+    "url": "https://maps.maorigis.nz/",
+    "status": "unchecked"
+  },
+  {
+    "id": "the-return-migration-atlas",
+    "url": "https://ponelson.github.io/migrations/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:44Z",
+    "title": "The Return v3.0"
+  },
+  {
+    "id": "tree-diversity-interactive-map",
+    "url": "https://www.tree-diversity.org/interactive-map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:47Z"
+  },
+  {
+    "id": "antmaps-gabi",
+    "url": "https://antmaps.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:44Z"
+  },
+  {
+    "id": "prehistoric-world-map",
+    "url": "https://prehistoricworldmap.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:45Z",
+    "title": "Prehistoric World Map – Fossils from Dinosaurs to Mammoths"
+  },
+  {
+    "id": "evolution-atlas-fossil-map",
+    "url": "https://evolution-atlas.com/fossil-map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:46Z",
+    "title": "Fossil map | Evolution Atlas"
+  },
+  {
+    "id": "iodp-logdb-world-map",
+    "url": "https://iodp.ldeo.columbia.edu/logdb_map/",
+    "status": "unavailable"
+  },
+  {
+    "id": "substrata-deep-time",
+    "url": "https://www.substrata.world/",
+    "status": "unchecked"
+  },
+  {
+    "id": "lroc-wms-image-map",
+    "url": "https://data.lroc.im-ldi.com/lroc/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:48Z"
+  },
+  {
+    "id": "ryugu-trek",
+    "url": "https://trek.nasa.gov/ryugu/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:45Z"
+  },
+  {
+    "id": "schmidt-ocean-cruise-maps",
+    "url": "https://schmidtocean.org/cruises/cruise-maps/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:49Z",
+    "title": "Cruise Maps - Schmidt Ocean Institute"
+  },
+  {
+    "id": "omnia-un-monde-de-culture",
+    "url": "https://omniaamplecti.fr/projets/monde_culture/",
+    "status": "unchecked"
+  },
+  {
+    "id": "storylocations-map-explorer",
+    "url": "https://storylocations.com/explore/",
+    "status": "restricted"
+  },
+  {
+    "id": "sport-athlete-birthplaces",
+    "url": "https://sport.com.info/ja/maps/athlete-birthplaces/",
+    "status": "unchecked"
+  },
+  {
+    "id": "climbing-history-crags",
+    "url": "https://climbing-history.org/crags",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:49Z"
+  },
+  {
+    "id": "lewis-clark-trail-explorer",
+    "url": "https://lewisandclarkresearch.org/trail-explorer/",
+    "status": "restricted"
+  },
+  {
+    "id": "bhr-law-map",
+    "url": "https://www.bhr-law.org/map",
+    "status": "unavailable"
+  },
+  {
+    "id": "ucla-world-constitutions",
+    "url": "https://www.worldpolicycenter.org/topics/constitutions/policies",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:50Z",
+    "title": "Constitutions | UCLA World"
+  },
+  {
+    "id": "insitu-architecture-atlas",
+    "url": "https://insitumap.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:50Z"
+  },
+  {
+    "id": "urban-scan",
+    "url": "https://urban-scan.ildar.space/app",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:52Z"
+  },
+  {
+    "id": "strollie-architecture-atlas",
+    "url": "https://strollie.app/map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:52Z",
+    "title": "The map — Strollie"
+  },
+  {
+    "id": "trase-impact-indicators",
+    "url": "https://trase.earth/explore/spatial-data/map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:53Z",
+    "title": "Impact indicators - Explore the data - Trase"
+  },
+  {
+    "id": "peta4-thermal-atlas",
+    "url": "https://heatroadmap.eu/peta4/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mineralflows-copper",
+    "url": "https://cjt3-alt.github.io/mineralflows/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:52Z"
+  },
+  {
+    "id": "atlas-of-resources",
+    "url": "https://atlasofresources.com/en/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:55Z"
+  },
+  {
+    "id": "comflow-commodity-trade",
+    "url": "https://merz.page/comflow/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:29:54Z",
+    "title": "comflow — Global Hard-Commodity Trade Flow Map"
+  },
+  {
+    "id": "the-language-atlas",
+    "url": "https://thelanguageatlas.com/en/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mrwd-languages-of-the-world",
+    "url": "https://mrwd.github.io/langs-db/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:54Z"
+  },
+  {
+    "id": "sll-world-languages-map",
+    "url": "https://sglinguisticsleague.org/map",
+    "status": "unchecked"
+  },
+  {
+    "id": "france-linguistic-map-archives",
+    "url": "https://www.archives-nationales.culture.gouv.fr/vv/cartographie/",
+    "status": "unchecked"
+  },
+  {
+    "id": "phoible-explorer",
+    "url": "https://tmayer.github.io/PhoibleVis/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:55Z"
+  },
+  {
+    "id": "geogen-german-surnames",
+    "url": "https://legacy.stoepel.net/en/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:57Z"
+  },
+  {
+    "id": "compgen-surname-distribution",
+    "url": "https://nvk.genealogy.net/map",
+    "status": "unchecked"
+  },
+  {
+    "id": "iicsm-ham-radio-world-map",
+    "url": "https://iicsm.org/hamradio/",
+    "status": "unchecked"
+  },
+  {
+    "id": "m0icr-wspr-watch",
+    "url": "https://m0icr.com/wspr",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:02Z"
+  },
+  {
+    "id": "itu-disaster-connectivity-map",
+    "url": "https://dcm.itu.int/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:57Z"
+  },
+  {
+    "id": "ant-internet-outage-maps",
+    "url": "https://outage.ant.isi.edu/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:29:58Z"
+  },
+  {
+    "id": "sagenkartan-nordic-legends",
+    "url": "https://sagenkartan.isof.se/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:00Z"
+  },
+  {
+    "id": "uvic-medieval-mapping-project",
+    "url": "https://hcmc.uvic.ca/medieval/map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:00Z"
+  },
+  {
+    "id": "tirtha-atlas",
+    "url": "https://tirthaatlas.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "tabula-supernaturalis",
+    "url": "https://www.tabulasupernaturalis.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "terroirium-vineyard-map",
+    "url": "https://terroirium.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "global-soil-profile-explorer",
+    "url": "https://soilmap.josuekpodo.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:02Z"
+  },
+  {
+    "id": "isric-soilgrids",
+    "url": "https://soilgrids.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:02Z",
+    "title": "SoilGrids web portal"
+  },
+  {
+    "id": "bourgogne-maps-bivb",
+    "url": "https://bourgogne-maps.fr/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:03Z"
+  },
+  {
+    "id": "heigit-openaccesslens",
+    "url": "https://giscience.github.io/open-access-lens/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:02Z"
+  },
+  {
+    "id": "diseases-map-history",
+    "url": "https://diseasesmap.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:04Z",
+    "title": "Disease History Map: Plague, Measles, Dengue & More"
+  },
+  {
+    "id": "malaria-atlas-project-maps",
+    "url": "https://data.malariaatlas.org/maps",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:04Z"
+  },
+  {
+    "id": "cdc-places-interactive-map",
+    "url": "https://experience.arcgis.com/experience/22c7182a162d45788dd52a2362f8ed65",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:04Z"
+  },
+  {
+    "id": "kof-patent-explorer",
+    "url": "https://patent-explorer.kof.ethz.ch/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:06Z"
+  },
+  {
+    "id": "science-explorer-openalex",
+    "url": "https://scienceexplorer.org/?map=",
+    "status": "unchecked"
+  },
+  {
+    "id": "science-atlas-era-map",
+    "url": "https://science.mkhz.kr/en/map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:06Z",
+    "title": "Era Map · Science Atlas"
+  },
+  {
+    "id": "lev-world-observatories",
+    "url": "https://liveearthviewer.com/atlas/observatories",
+    "status": "restricted"
+  },
+  {
+    "id": "mind-the-gates-railway-rise-and-fall",
+    "url": "https://mindthegates.uk/atlas/route-history-map",
+    "status": "restricted"
+  },
+  {
+    "id": "voies-oubliees-france",
+    "url": "https://www.voies-oubliees.fr/carte.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "railsmaps-world-historical",
+    "url": "https://railsmaps.com/world/historical",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:08Z",
+    "title": "World Historical Railways — Abandoned & Disused Rail Lines | RailsMaps"
+  },
+  {
+    "id": "loporail-historical-map",
+    "url": "https://loporail.com/historical-map/",
+    "status": "restricted"
+  },
+  {
+    "id": "railmaponline-historic-railways",
+    "url": "https://www.railmaponline.com/uk-and-irish-railways.html",
+    "status": "restricted"
+  },
+  {
+    "id": "grottes-de-france-ffts",
+    "url": "https://www.grottesdefrance.org/carte-et-liste-espaces-patrimoniaux-souterrains/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:11Z",
+    "title": "Carte interactive et liste des grottes et espaces patrimoniaux souterrains de France"
+  },
+  {
+    "id": "caveview-js-terrain-demo",
+    "url": "https://aardgoose.github.io/CaveView.js/demo2.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:09Z"
+  },
+  {
+    "id": "igrac-transboundary-aquifers-2025",
+    "url": "https://ggis.un-igrac.org/maps/2576/embed",
+    "status": "unchecked"
+  },
+  {
+    "id": "mra-interactive-mining-map",
+    "url": "https://datamine-cauk.hub.arcgis.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "noisecapture-community-map",
+    "url": "https://data.noise-planet.org/map_noisecapture/index.html",
+    "status": "restricted"
+  },
+  {
+    "id": "quietmap-noise-model",
+    "url": "https://quietmap.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:12Z"
+  },
+  {
+    "id": "smelly-maps-goodcitylife",
+    "url": "https://goodcitylife.org/smellymaps/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:11Z"
+  },
+  {
+    "id": "odourcollect-citizen-map",
+    "url": "https://odourcollect.eu/",
+    "status": "unchecked"
+  },
+  {
+    "id": "geograph-london-scenicness",
+    "url": "https://www.geograph.org.uk/mapper/scenicness.php",
+    "status": "restricted"
+  },
+  {
+    "id": "hedonometer-happiness-maps",
+    "url": "https://hedonometer.org/maps.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:13Z",
+    "title": "Hedonometer Maps"
+  },
+  {
+    "id": "urban-emotion-atlas",
+    "url": "https://perceptatlas.com/#map",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:14Z"
+  },
+  {
+    "id": "cartolab-projection-studio",
+    "url": "https://arshahvaran.github.io/cartolab/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:12Z",
+    "title": "CartoLab - interactive map projection studio"
+  },
+  {
+    "id": "geocanvas-projection-explorer",
+    "url": "https://geocanvas.app/en/equalEarth",
+    "status": "unchecked"
+  },
+  {
+    "id": "psu-interactive-album-projections",
+    "url": "https://projections.mgis.psu.edu/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:15Z"
+  },
+  {
+    "id": "ragebuilder-projection-lab",
+    "url": "https://brainbox-dev.com/ragebuilder/projection-lab/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:15Z",
+    "title": "Projection Lab — Map Projection Distortion Explorer"
+  },
+  {
+    "id": "jason-davies-projection-transitions",
+    "url": "https://www.jasondavies.com/maps/transition/",
+    "status": "unchecked"
+  },
+  {
+    "id": "erutter-historical-sea-routing",
+    "url": "https://docuracy.github.io/Historical_Sea_Routing/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:15Z",
+    "title": "eRutter: Historical Sea Routing"
+  },
+  {
+    "id": "borders-of-time-spice-trade",
+    "url": "https://www.bordersoftime.com/routes/indian-ocean-spice-trade",
+    "status": "restricted"
+  },
+  {
+    "id": "loc-cliwoc-ship-logbooks",
+    "url": "https://loc.maps.arcgis.com/apps/instant/interactivelegend/index.html?appid=b55d3c2ebb4b4b25a48f28cb9309cbd8",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:17Z"
+  },
+  {
+    "id": "annovisual-sea-routes",
+    "url": "https://annovisual.org/map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:18Z",
+    "title": "Map · annovisual"
+  },
+  {
+    "id": "mariners-museum-marco-polo-map",
+    "url": "https://exploration.marinersmuseum.org/event/marco-polo-interactive-map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:17Z"
+  },
+  {
+    "id": "global-jukebox-culture",
+    "url": "https://theglobaljukebox.org/culture/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:18Z",
+    "title": "The Global Jukebox"
+  },
+  {
+    "id": "worksong-atlas",
+    "url": "https://movingmusic.works/atlas/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:18Z",
+    "title": "Worksong Atlas: Traditional Work Songs Mapped | Bennett's Songbook"
+  },
+  {
+    "id": "online-culture-map",
+    "url": "https://onlineculturemap.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:20Z",
+    "title": "Online Culture Map - world map of people, history, festivals, folklore and crafts"
+  },
+  {
+    "id": "unesco-intangible-cultural-heritage-map",
+    "url": "https://www.unesco.org/en/intangible-cultural-heritage/map",
+    "status": "restricted"
+  },
+  {
+    "id": "world-music-atlas-tomu",
+    "url": "https://j-sounds.com/world-music/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:19Z",
+    "title": "世界の音楽地球儀｜国・リズム・星をめぐる世界の音楽の歴史メディア"
+  },
+  {
+    "id": "icgem-g3-browser",
+    "url": "https://icgem.gfz.de/g3",
+    "status": "unchecked"
+  },
+  {
+    "id": "icgem-gravity-field-3d",
+    "url": "https://icgem.gfz.de/vis3d/longtime",
+    "status": "unchecked"
+  },
+  {
+    "id": "earthscope-gps-velocity-viewer",
+    "url": "https://ngf.earthscope.org/tools/visualization/GPS-Velocity-Viewer/GPS-Velocity-Viewer.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:22Z"
+  },
+  {
+    "id": "noaa-historical-magnetic-declination",
+    "url": "https://www.ncei.noaa.gov/maps/historical-declination/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:23Z"
+  },
+  {
+    "id": "unr-magnet-global-gps-network",
+    "url": "https://geodesy.unr.edu/NGLStationPages/gpsnetmap/GPSNetMap.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:22Z"
+  },
+  {
+    "id": "mit-monitour-e-waste",
+    "url": "https://senseable.mit.edu/monitour-app/",
+    "status": "unavailable"
+  },
+  {
+    "id": "global-plastics-data-tracker",
+    "url": "https://www.plastictracker.org/map",
+    "status": "unavailable"
+  },
+  {
+    "id": "openoceans-tracing-ocean-plastic",
+    "url": "https://experts.openoceans.org/tracing-plastic",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:23Z",
+    "title": "Tracing Plastic Sources"
+  },
+  {
+    "id": "d-waste-waste-atlas",
+    "url": "https://www.atlas.d-waste.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "clean-oceans-map",
+    "url": "https://cleanoceansmap.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "mobiliscope-cities-around-clock",
+    "url": "https://mobiliscope.cnrs.fr/en/geoviz/idf",
+    "status": "unchecked"
+  },
+  {
+    "id": "the-time-zone-map",
+    "url": "https://thetimezonemap.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:25Z",
+    "title": "Time Zone Map - World Time Zones with Current Local Time"
+  },
+  {
+    "id": "geoclock-world",
+    "url": "https://geoclock.world/",
+    "status": "unchecked"
+  },
+  {
+    "id": "suncarta-day-night-map",
+    "url": "https://suncarta.com/tools/day-night-map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:26Z"
+  },
+  {
+    "id": "marathon-course-explore",
+    "url": "https://www.marathoncourse.com/explore/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:26Z"
+  },
+  {
+    "id": "veloviewer-explorer-tiles",
+    "url": "https://veloviewer.com/explorer",
+    "status": "unchecked"
+  },
+  {
+    "id": "pjamm-tour-de-france-legendary-climbs",
+    "url": "https://pjammcycling.com/zone/188.Tour-de-France---Legendary-Climbs",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:30Z"
+  },
+  {
+    "id": "runalyze-activity-heatmap",
+    "url": "https://runalyze.com/features/heatmap",
+    "status": "unchecked"
+  },
+  {
+    "id": "project-sidewalk-seattle",
+    "url": "https://sidewalk-sea.cs.washington.edu/",
+    "status": "unavailable"
+  },
+  {
+    "id": "accessmap-washington",
+    "url": "https://wa.accessmap.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "opengeo-hk-accessibility-map",
+    "url": "https://accessmap.opengeo.com/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:28Z"
+  },
+  {
+    "id": "inclusive-accessibility-map-georgia",
+    "url": "https://inclusivemap.app/en",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:31Z",
+    "title": "Inclusive Accessibility Map | Inclusive Hub Maps"
+  },
+  {
+    "id": "skytruth-cerulean",
+    "url": "https://cerulean.skytruth.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "forever-pollution-pfas-map",
+    "url": "https://foreverpollution.eu/map/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:35Z",
+    "title": "The Map of Forever Pollution"
+  },
+  {
+    "id": "amazon-mining-watch",
+    "url": "https://amazonminingwatch.org/en",
+    "status": "unchecked"
+  },
+  {
+    "id": "watershed-pollution-map-uk",
+    "url": "https://felt.com/embed/map/Watershed-Pollution-Map-iuFN9CL8cRxuoFx80PzijoD?legend=1",
+    "status": "restricted"
+  },
+  {
+    "id": "european-landfill-map",
+    "url": "https://felt.com/embed/map/Europe-landfills-2-RbdzgM88SlGH4Nc3UPS3cB?legend=1",
+    "status": "restricted"
+  },
+  {
+    "id": "opportunity-atlas",
+    "url": "https://www.opportunityatlas.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "global-financial-flows-atlas",
+    "url": "https://www.moneyatlas.io/",
+    "status": "unavailable"
+  },
+  {
+    "id": "to-the-infinity-money-in-motion",
+    "url": "https://www.totheinfinity.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "how-money-flows-world-map",
+    "url": "https://sueun-dev.github.io/global-money-flow-map/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:33Z"
+  },
+  {
+    "id": "openparcels-europe",
+    "url": "https://openparcels.eu/en",
+    "status": "restricted"
+  },
+  {
+    "id": "home-price-atlas-europe",
+    "url": "https://homepriceatlas.com/en/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:35Z",
+    "title": "Home Price Atlas: property prices in sixteen European countries"
+  },
+  {
+    "id": "housing-precarity-risk-model-2022",
+    "url": "https://evictionresearch.net/hprm/maps/hprm_2022.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:35Z"
+  },
+  {
+    "id": "france-dvf-transactions",
+    "url": "https://app.dvf.etalab.gouv.fr/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:38Z"
+  },
+  {
+    "id": "tristan-hotham-strange-borders",
+    "url": "https://maps.tristanhotham.com/border-oddities/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:36Z"
+  },
+  {
+    "id": "borderdrift-history",
+    "url": "https://borderdrift-org.github.io/borderdrift/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:37Z",
+    "title": "BorderDrift: borders through time, with sources"
+  },
+  {
+    "id": "chronoglobe-history",
+    "url": "https://chronoglobe.si/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:37Z",
+    "title": "Chronoglobe"
+  },
+  {
+    "id": "thenmap-boundaries",
+    "url": "https://www.thenmap.net/demo",
+    "status": "restricted"
+  },
+  {
+    "id": "randymajors-historical-us-counties",
+    "url": "https://www.randymajors.org/maps",
+    "status": "restricted"
+  },
+  {
+    "id": "mapping-diversity-europe",
+    "url": "https://mappingdiversity.eu/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:41Z",
+    "title": "Mapping Diversity"
+  },
+  {
+    "id": "logainm-ireland-placenames",
+    "url": "https://www.logainm.ie/en/locator",
+    "status": "restricted"
+  },
+  {
+    "id": "ainmean-aite-gaelic-map",
+    "url": "https://map.ainmean-aite.scot/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:41Z"
+  },
+  {
+    "id": "galloway-glens-place-names",
+    "url": "https://kcb-placenames.glasgow.ac.uk/place-names/",
+    "status": "restricted"
+  },
+  {
+    "id": "stnames-gendered-cities",
+    "url": "https://en.stnameslab.com/gendered-cities/",
+    "status": "unchecked"
+  },
+  {
+    "id": "ancient-graffiti-project",
+    "url": "https://ancientgraffiti.org/Graffiti/searchPompeii",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:41Z"
+  },
+  {
+    "id": "fair-epigraphy-browser",
+    "url": "https://browser.inscriptiones.org/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:40Z"
+  },
+  {
+    "id": "vestigian-atlas-of-antiquity",
+    "url": "https://vestigian.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "mapping-incunabula-greek-libraries",
+    "url": "https://map-inc.gr/public/map",
+    "status": "unchecked"
+  },
+  {
+    "id": "kcl-booktracker",
+    "url": "https://booktracker.nms.kcl.ac.uk/",
+    "status": "restricted"
+  },
+  {
+    "id": "eq-live-3d-earthquake-viewer",
+    "url": "https://3d.eq-live.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:43Z",
+    "title": "3D地震ビューア｜地震の断面図・震度分布・揺れの広がり"
+  },
+  {
+    "id": "mapbox-strata-ev-charging",
+    "url": "https://www.mapbox.com/strata/ev-charging",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:41Z",
+    "title": "EV Charging | Mapbox Strata"
+  },
+  {
+    "id": "cesium-rust-sandcastle",
+    "url": "https://jinjun1994.github.io/cesium-rust/bindings/web/sandcastle.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:43Z"
+  },
+  {
+    "id": "dggal-browser",
+    "url": "https://dggal.org/web/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:45Z"
+  },
+  {
+    "id": "chiitiler",
+    "url": "https://spatialty-io.github.io/chiitiler-demo/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:44Z"
+  },
+  {
+    "id": "titiler-cog-demo",
+    "url": "https://developmentseed.org/deck.gl-raster/examples/titiler-cog/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:42Z"
+  },
+  {
+    "id": "bbox-server",
+    "url": "https://www.bbox.earth/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:44Z"
+  },
+  {
+    "id": "grid4earth-gridlook",
+    "url": "https://grid4earth.eu/gridlook-preview/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:45Z",
+    "title": "Gridlook - WebGL Earth System Model Data Viewer"
+  },
+  {
+    "id": "truflake-revelstoke",
+    "url": "https://truflake.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:45Z"
+  },
+  {
+    "id": "manby-vector-tiles",
+    "url": "https://birkskyum.github.io/manby/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:46Z"
+  },
+  {
+    "id": "tegola-vector-tiles",
+    "url": "https://tegola.io/demo/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:47Z",
+    "title": "Tegola Demo"
+  },
+  {
+    "id": "tipg-ogc-api",
+    "url": "https://developmentseed.org/tipg/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:45Z"
+  },
+  {
+    "id": "ldproxy-ogc-api",
+    "url": "https://demo.ldproxy.net/",
+    "status": "unavailable"
+  },
+  {
+    "id": "early-layers",
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000075708.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "rustgis-opengeos",
+    "url": "https://web.rustgis.app/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:47Z"
+  },
+  {
+    "id": "ano-machi-no-zenseiki",
+    "url": "https://ano-machi-no-zenseiki.idoajob.chatgpt.site/",
+    "status": "unchecked"
+  },
+  {
+    "id": "brouter-web",
+    "url": "https://brouter.de/brouter-web/",
+    "status": "restricted"
+  },
+  {
+    "id": "pygeoapi",
+    "url": "https://pygeoapi.io/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:48Z"
+  },
+  {
+    "id": "turf-js",
+    "url": "https://turfjs.org/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:49Z"
+  },
+  {
+    "id": "tileserver-gl",
+    "url": "https://github.com/maptiler/tileserver-gl",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:49Z"
+  },
+  {
+    "id": "aqicn-world-aqi",
+    "url": "https://aqicn.org/map/world/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:49Z",
+    "title": "Air Pollution in World: Real-time Air Quality Index Visual Map"
+  },
+  {
+    "id": "seterra-geography-quiz",
+    "url": "https://www.seterra.com/",
+    "status": "restricted"
+  },
+  {
+    "id": "gdacs-mhews",
+    "url": "https://new.gdacs.org/alerts",
+    "status": "unchecked"
+  },
+  {
+    "id": "heavens-above-sky-chart",
+    "url": "https://www.heavens-above.com/skychart2.aspx?lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:02Z"
+  },
+  {
+    "id": "taketoyo-town-public-gis",
+    "url": "https://www2.wagmap.jp/taketoyotown/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "kasama-city-public-gis",
+    "url": "https://www2.wagmap.jp/kasamacity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "mobara-city-wagamachi",
+    "url": "https://www2.wagmap.jp/mobara/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "fuji-city-town-map",
+    "url": "https://www2.wagmap.jp/fujicity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "makurazaki-city-info-map",
+    "url": "https://www2.wagmap.jp/makurazaki/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "okinawa-city-map",
+    "url": "https://www2.wagmap.jp/okinawacity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "toyota-city-i-map",
+    "url": "https://www2.wagmap.jp/toyotacity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "oita-city-map",
+    "url": "https://www2.wagmap.jp/oitacity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "namerikawa-digital-map",
+    "url": "https://www2.wagmap.jp/namerikawacity/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "kakegawa-e-map",
+    "url": "https://www2.wagmap.jp/kakegawa/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "kakogawa-kakonavi",
+    "url": "https://www2.wagmap.jp/kakogawa/",
+    "status": "unchecked"
+  },
+  {
+    "id": "tsuruga-city-map",
+    "url": "https://www2.wagmap.jp/tsuruga/",
+    "status": "unchecked"
+  },
+  {
+    "id": "kurume-city-map",
+    "url": "https://city.kurume.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "kofu-city-map",
+    "url": "https://kofu.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "shizuoka-city-shizumap",
+    "url": "https://city.shizuoka.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "koto-kotomap",
+    "url": "https://koto.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "nara-city-public-gis",
+    "url": "https://naracity.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "kasukabe-oranavi",
+    "url": "https://kasukabe.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "suginami-suginavi",
+    "url": "https://suginami.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "kawasaki-city-guide-map",
+    "url": "https://kawasaki.geocloud.jp/webgis/?p=1",
+    "status": "restricted"
+  },
+  {
+    "id": "kawaguchi-city-guide-map",
+    "url": "https://kawaguchi.geocloud.jp/webgis/?bt=0&p=1",
+    "status": "restricted"
+  },
+  {
+    "id": "fukaya-city-map",
+    "url": "https://fukaya.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "isahaya-city-digital-map",
+    "url": "https://www.sonicweb-asp.jp/isahaya/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:50Z"
+  },
+  {
+    "id": "echizen-city-guruguru-map",
+    "url": "https://www.sonicweb-asp.jp/echizen2/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:52Z"
+  },
+  {
+    "id": "sano-city-public-gis",
+    "url": "https://www.sonicweb-asp.jp/sano/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:53Z"
+  },
+  {
+    "id": "satsumasendai-city-map",
+    "url": "https://www.sonicweb-asp.jp/satsumasendai/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:55Z"
+  },
+  {
+    "id": "tamana-city-map",
+    "url": "https://www.sonicweb-asp.jp/tamana/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:57Z"
+  },
+  {
+    "id": "rm-akitabase-map",
+    "url": "https://nullpon.net/rmreport/?tab=all",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:54Z"
+  },
+  {
+    "id": "kameyama-city-map",
+    "url": "https://www.sonicweb-asp.jp/kameyama/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:30:58Z"
+  },
+  {
+    "id": "nagahama-city-map",
+    "url": "https://www.sonicweb-asp.jp/nagahama2",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:00Z"
+  },
+  {
+    "id": "suzuka-city-map",
+    "url": "https://www.sonicweb-asp.jp/city_suzuka/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:02Z"
+  },
+  {
+    "id": "amagasaki-city-map",
+    "url": "https://www.city.amagasaki.hyogo.jp/kurashi/tosi_seibi/1025968.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:30:57Z",
+    "title": "地図情報あまがさき"
+  },
+  {
+    "id": "setagaya-i-map",
+    "url": "https://www.sonicweb-asp.jp/setagaya/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:03Z"
+  },
+  {
+    "id": "kodaira-city-map",
+    "url": "https://www.sonicweb-asp.jp/kodaira/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:05Z"
+  },
+  {
+    "id": "iwata-city-map",
+    "url": "https://www.sonicweb-asp.jp/iwata/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:07Z"
+  },
+  {
+    "id": "hirado-city-map",
+    "url": "https://www.sonicweb-asp.jp/hirado/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:08Z"
+  },
+  {
+    "id": "nishio-nishitan-map",
+    "url": "https://www.sonicweb-asp.jp/nishio/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:10Z"
+  },
+  {
+    "id": "followboard-vcr-story-map",
+    "url": "https://followboard.jp/events/vcr-story-2026/map?day=2026-12-13&t=17:29:32",
+    "status": "unchecked"
+  },
+  {
+    "id": "shutoko-drive",
+    "url": "https://shutoko.enoki.xyz/view",
+    "status": "unavailable"
+  },
+  {
+    "id": "minato-city-planning-map",
+    "url": "https://www.sonicweb-asp.jp/minato/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:12Z"
+  },
+  {
+    "id": "nerima-nerimap",
+    "url": "https://www.sonicweb-asp.jp/nerimap/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:14Z"
+  },
+  {
+    "id": "adachi-city-map",
+    "url": "https://www.sonicweb-asp.jp/adachi2/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:15Z"
+  },
+  {
+    "id": "tsuchiura-city-map",
+    "url": "https://www.sonicweb-asp.jp/tsuchiura/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:17Z"
+  },
+  {
+    "id": "tsushima-city-map",
+    "url": "https://www.sonicweb-asp.jp/tsushima/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:19Z"
+  },
+  {
+    "id": "sasaguri-town-map",
+    "url": "https://www.sonicweb-asp.jp/sasaguri/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:20Z"
+  },
+  {
+    "id": "kutchan-geo-navi",
+    "url": "https://town.kutchan.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "bunkyo-city-planning",
+    "url": "https://www.sonicweb-asp.jp/bunkyo-youto/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:22Z"
+  },
+  {
+    "id": "sumida-city-planning",
+    "url": "https://www.sonicweb-asp.jp/sumida/",
+    "status": "unchecked"
+  },
+  {
+    "id": "kiyose-digimap",
+    "url": "https://www.sonicweb-asp.jp/kiyose/",
+    "status": "unchecked"
+  },
+  {
+    "id": "shobara-city-map",
+    "url": "https://www.sonicweb-asp.jp/shobara/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:24Z"
+  },
+  {
+    "id": "ichinomiya-138-map",
+    "url": "https://www.sonicweb-asp.jp/ichinomiya/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:25Z"
+  },
+  {
+    "id": "konan-city-map",
+    "url": "https://www.sonicweb-asp.jp/konan/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:27Z"
+  },
+  {
+    "id": "inabe-inappuru",
+    "url": "https://www.sonicweb-asp.jp/inabe2/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:29Z"
+  },
+  {
+    "id": "yamanashi-city-map",
+    "url": "https://www.sonicweb-asp.jp/yamanashi/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:30Z"
+  },
+  {
+    "id": "cruisemapper",
+    "url": "https://www.cruisemapper.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "raspberry-shake-stationview",
+    "url": "https://stationview.raspberryshake.org/",
+    "status": "unchecked"
+  },
+  {
+    "id": "emodnet-map-viewer",
+    "url": "https://emodnet.ec.europa.eu/geoviewer/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:26Z"
+  },
+  {
+    "id": "kaga-city-gis",
+    "url": "https://www.sonicweb-asp.jp/kaga/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:32Z"
+  },
+  {
+    "id": "kirishima-city-gis",
+    "url": "https://www.sonicweb-asp.jp/kirishima/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:34Z"
+  },
+  {
+    "id": "ikeda-osaka-digital-map",
+    "url": "https://www.sonicweb-asp.jp/ikeda/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:35Z"
+  },
+  {
+    "id": "shibushi-city-map",
+    "url": "https://www.sonicweb-asp.jp/shibushi_city/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:37Z"
+  },
+  {
+    "id": "kudamatsu-digital-map",
+    "url": "https://www.sonicweb-asp.jp/kudamatsu/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:39Z"
+  },
+  {
+    "id": "ibaraki-koga-benri-map",
+    "url": "https://www.sonicweb-asp.jp/ibaraki-koga/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:40Z"
+  },
+  {
+    "id": "ktgis-population-growth-density",
+    "url": "https://ktgis.net/service/pop_increase/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:32Z"
+  },
+  {
+    "id": "ktgis-land-price-2021",
+    "url": "https://ktgis.net/service/landprice/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:34Z"
+  },
+  {
+    "id": "ktgis-web-contour-maker",
+    "url": "https://ktgis.net/service/webcontour/index.html",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:35Z",
+    "title": "Web等高線メーカー"
+  },
+  {
+    "id": "suwa-city-suwanavi",
+    "url": "https://webgis.alandis.jp/suwa20/portal/",
+    "status": "unchecked"
+  },
+  {
+    "id": "shunan-city-digital-map",
+    "url": "https://webgis.alandis.jp/shunan35/portal/index.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "owid-life-expectancy-map",
+    "url": "https://ourworldindata.org/grapher/life-expectancy?tab=map",
+    "status": "unchecked"
+  },
+  {
+    "id": "riyadh-isometric",
+    "url": "https://www.ahmedgalal.com/riyadh-isometric/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:37Z",
+    "title": "Riyadh Isometric"
+  },
+  {
+    "id": "hfn-maps-india",
+    "url": "https://maps.hfn.ag/",
+    "status": "unchecked"
+  },
+  {
+    "id": "flightaware",
+    "url": "https://ja.flightaware.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "hkd-snowplow",
+    "url": "https://info-road.hdb.hkd.mlit.go.jp/snowplow/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:37Z"
+  },
+  {
+    "id": "chizu-puzzle",
+    "url": "https://chizu-puzzle.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "gapminder-tools",
+    "url": "https://www.gapminder.org/tools/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:37Z"
+  },
+  {
+    "id": "mom-metric-world-mapping",
+    "url": "https://nianticspatial.github.io/mom/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:39Z",
+    "title": "MoM: Metric World Mapping on Maps"
+  },
+  {
+    "id": "noaa-nowcoast",
+    "url": "https://nowcoast.noaa.gov/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:40Z"
+  },
+  {
+    "id": "globalbuildingatlas",
+    "url": "https://tubvsig-so2sat-vm1.srv.mwn.de/",
+    "status": "unchecked"
+  },
+  {
+    "id": "geopinning-map-quizzes",
+    "url": "https://geopinning.space/quiz/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:40Z",
+    "title": "クイズ | GeoGuessrの攻略めも"
+  },
+  {
+    "id": "kenchiku-tool-lab-gml-dxf",
+    "url": "https://kenchiku-tool-lab.com/tools/gml-to-dxf",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:42Z"
+  },
+  {
+    "id": "rocktopo-crag-map",
+    "url": "https://www.rocktopo.net/map",
+    "status": "restricted"
+  },
+  {
+    "id": "roomradar-india",
+    "url": "https://roomradar.online/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:42Z",
+    "title": "RoomRadar | Find Flats, Rooms & PGs for Rent in India"
+  },
+  {
+    "id": "orbis-roman-world",
+    "url": "https://orbis.stanford.edu/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:42Z"
+  },
+  {
+    "id": "copernicus-ghsl-visualisation",
+    "url": "https://human-settlement.emergency.copernicus.eu/visualisation.php",
+    "status": "unchecked"
+  },
+  {
+    "id": "zip-code-similarity",
+    "url": "https://whatsthelatest.ai/county-similarity/zip/",
+    "status": "restricted"
+  },
+  {
+    "id": "shadcnmaps",
+    "url": "https://www.shadcnmaps.com/maps/japan",
+    "status": "unchecked"
+  },
+  {
+    "id": "your-earth-travel-atlas",
+    "url": "https://your-earth.madebytaro.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:44Z"
+  },
+  {
+    "id": "latest-imagery-checker",
+    "url": "https://benjaminstrick.com/latest-imagery-checker/",
+    "status": "restricted"
+  },
+  {
+    "id": "kofun-explorer-map",
+    "url": "https://kofun-map.com/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:44Z"
+  },
+  {
+    "id": "miya-municipality-documents-map",
+    "url": "https://tools.miya.be/#map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:43Z",
+    "title": "自治体マップ｜全国の会議録・例規集を横断検索"
+  },
+  {
+    "id": "yatsushiro-digital-map",
+    "url": "https://www.sonicweb-asp.jp/yatsushiro/",
+    "status": "unchecked"
+  },
+  {
+    "id": "otaru-digital-map",
+    "url": "https://otaru.geocloud.jp/",
+    "status": "unchecked"
+  },
+  {
+    "id": "copernicus-myocean-pro",
+    "url": "https://data.marine.copernicus.eu/viewer/expert",
+    "status": "unchecked"
+  },
+  {
+    "id": "telegeography-internet-exchange-map",
+    "url": "https://www.internetexchangemap.com/",
+    "status": "unchecked"
+  },
+  {
+    "id": "wikimapia",
+    "url": "https://wikimapia.org/",
+    "status": "restricted"
+  },
+  {
+    "id": "data-commons-map-explorer",
+    "url": "https://datacommons.org/tools/map",
+    "status": "unchecked"
+  },
+  {
+    "id": "kitahiroshima-open-map",
+    "url": "https://city.kitahiroshima.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "mishima-public-gis",
+    "url": "https://webgis.alandis.jp/mishima22/portal/index.html",
+    "status": "unchecked"
+  },
+  {
+    "id": "musashino-map",
+    "url": "https://musashino.geocloud.jp/",
+    "status": "restricted"
+  },
+  {
+    "id": "ikaruga-web-map",
+    "url": "https://www.sonicweb-asp.jp/ikaruga/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:43Z",
+    "title": "いかるがWEBマップ"
+  },
+  {
+    "id": "kasuga-digital-map",
+    "url": "https://www.sonicweb-asp.jp/kasuga/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:50Z"
+  },
+  {
+    "id": "kikuchi-map",
+    "url": "https://www.sonicweb-asp.jp/kikuchi/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:46Z"
+  },
+  {
+    "id": "shikuty",
+    "url": "https://shikuty.opus.riumu.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:45Z",
+    "title": "日本地図ジグソーパズル | シクティ"
+  },
+  {
+    "id": "genzu-maker",
+    "url": "https://genzu-maker.pages.dev/",
+    "status": "unchecked"
+  },
+  {
+    "id": "signa-ign-spain",
+    "url": "https://signa.ign.es/signa/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:48Z"
+  },
+  {
+    "id": "map11-football",
+    "url": "https://map11.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:47Z",
+    "title": "Map11 — Interactive Map of Football Clubs Worldwide"
+  },
+  {
+    "id": "tabilabo-zoomap",
+    "url": "https://tabilabo.pages.dev/tabimap/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:46Z",
+    "title": "全国動物園・水族館MAP｜地図・現在地から施設検索 - たビラボ"
+  },
+  {
+    "id": "edo-han-ryoseikoku-overlay",
+    "url": "https://ok2nd.github.io/leaflet/han/map.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:47Z"
+  },
+  {
+    "id": "kamaishi-e-map",
+    "url": "https://www2.wagmap.jp/kamaishi/Portal",
+    "status": "unchecked"
+  },
+  {
+    "id": "procedural-tokyo",
+    "url": "https://jeantimex.github.io/tokyo/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:48Z"
+  },
+  {
+    "id": "shinjuku-station-tps",
+    "url": "https://satoshi7190.github.io/three-plateau-tps/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:48Z",
+    "title": "Shinjuku Station TPS View"
+  },
+  {
+    "id": "c109-3d-map",
+    "url": "https://sokubai3d.textetc.net/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:49Z",
+    "title": "即売会 3D マップ"
+  },
+  {
+    "id": "city-generator-knt5",
+    "url": "https://knt5.github.io/demo/city-generator/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:50Z",
+    "title": "City Generator"
+  },
+  {
+    "id": "csmap-on-maplibre",
+    "url": "https://shiwaku.github.io/csmap-on-maplibre/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:50Z"
+  },
+  {
+    "id": "shinjuku-station-indoor",
+    "url": "https://satoshi7190.github.io/Shinjuku-indoor-threejs-demo/",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:50Z"
+  },
+  {
+    "id": "snow-city",
+    "url": "https://snow-city.vercel.app/",
+    "status": "unavailable"
+  },
+  {
+    "id": "tokyo-cbd-1sqmi",
+    "url": "https://oherna25.github.io/tokyo-1sqmi/",
+    "status": "unchecked"
+  },
+  {
+    "id": "nijigasaki-virtual-location-map",
+    "url": "https://raokiey.github.io/nijigasaki-virtual-location-map/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:52Z"
+  },
+  {
+    "id": "gsi-vector-3d-like-building",
+    "url": "https://gsi-cyberjapan.github.io/gsivectortile-3d-like-building/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:50Z"
+  },
+  {
+    "id": "visualize-geojson-threejs",
+    "url": "https://visualize-geo-json-with-three-js.vercel.app/",
+    "status": "unchecked"
+  },
+  {
+    "id": "plateau-tokyo-tower-art",
+    "url": "https://unshift.co.jp/labs/plateau-tokyo-tower/",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:52Z",
+    "title": "Project PLATEAU Sample Tokyo Tower"
+  },
+  {
+    "id": "3dbag",
+    "url": "https://3dbag.nl/en/viewer",
+    "status": "unchecked"
+  },
+  {
+    "id": "caltopo",
+    "url": "https://caltopo.com/map.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:54Z"
+  },
+  {
+    "id": "interactive-earthquake-browser",
+    "url": "https://www.earthscope.org/app/ieb/index.html",
+    "status": "missing",
+    "fetchedAt": "2026-12-25T16:31:54Z"
+  },
+  {
+    "id": "layers-of-london",
+    "url": "https://www.layersoflondon.org/map",
+    "status": "pending",
+    "fetchedAt": "2026-12-25T16:31:55Z",
+    "title": "Layers of London"
+  },
+  {
+    "id": "nasa-spot-the-station",
+    "url": "https://www.nasa.gov/spot-the-station/#Tracker",
+    "status": "ok",
+    "fetchedAt": "2026-12-25T15:50:11Z",
+    "title": "Spot The Station - NASA",
+    "description": "The Spot the Station mobile app is an official NASA app that helps users track and receive notifications for International Space Station viewings…"
+  }
+]

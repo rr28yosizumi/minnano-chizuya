@@ -6,11 +6,10 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let active=null;
 
 
-export function openBook(volume,trigger,entry,body,links,bookmark,afterClose){
+export function openBook(volume,trigger,entry,body,links,bookmark,preview,afterClose){
   if(active)return;
   part('h2').textContent=entry.title;
   part('.book-meta').replaceChildren(entry.category+'　／　'+entry.region,bookmark);
-  part('.caption').textContent=entry.category+'の挿絵';
   part('.entry-body').replaceChildren(...body);
   part('.entry-links').replaceChildren(...links);
   part('.right').classList.toggle('multiple',links.length>2);
@@ -24,12 +23,13 @@ export function openBook(volume,trigger,entry,body,links,bookmark,afterClose){
   face.querySelector('[data-favorite]')?.removeAttribute('data-favorite');
   face.querySelectorAll('img').forEach(img=>img.loading='eager');
   front.replaceChildren(face);
-  active={volume,face,trigger,afterClose,tracks:[],closing:false};
+  active={volume,face,trigger,preview,afterClose,tracks:[],closing:false};
   reader.showModal();
   part('.copy').scrollTop=0;
   part('.right').scrollTop=0;
   volume.style.visibility='hidden';
   runTransition();
+  preview.startImages();
 }
 
 // Integrate the tangent along the sheet so its arc length stays constant.
@@ -95,12 +95,19 @@ function runTransition(){
   const from=state.volume.getBoundingClientRect();
   const target=stage.getBoundingClientRect();
   const spread=getComputedStyle(part('.verso')).display!=='none';
+  const container=part(spread?'.verso':'.right');
+  if(state.preview.parentNode!==container){
+    container.append(state.preview);
+    const links=part('.entry-links');
+    if(spread)part('.right').append(links);
+    else part('.entry-body p').after(links);
+  }
   const scale=from.width/target.width;
   const dx=from.left-target.left;
   const dy=from.top+from.height/2-target.top-target.height/2;
   state.face.style.width=from.width+'px';
   state.face.style.transform='scale('+(1/scale)+')';
-  part('.right').inert=true;
+  part('.verso').inert=part('.right').inert=true;
 
   const duration=reduced.matches?0:1180;
   function play(el,frames,easing='cubic-bezier(.38,0,.25,1)'){
@@ -156,7 +163,7 @@ function runTransition(){
   flight.onfinish=()=>{
     if(state!==active||flight!==state.tracks[0])return;
     if(state.closing)restoreShelf();
-    else part('.right').inert=false;
+    else part('.verso').inert=part('.right').inert=false;
   };
 }
 
@@ -167,7 +174,7 @@ function clearTracks(){
 
 function reverseTracks(){
   active.closing=true;
-  part('.right').inert=true;
+  part('.verso').inert=part('.right').inert=true;
   const star=active.volume.querySelector('.star');
   active.face.querySelector('.star').setAttribute('aria-pressed',star.getAttribute('aria-pressed'));
   const flight=active.tracks[0];
@@ -191,6 +198,9 @@ export function restoreShelf(){
   clearTracks();
   volume.style.visibility='';
   reader.close();
+  active.preview.stopImages();
+  active.preview.remove();
+  part('.right').append(part('.entry-links'));
   front.replaceChildren();
   part('.book-meta').replaceChildren();
   part('.entry-body').replaceChildren();

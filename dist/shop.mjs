@@ -1,3 +1,6 @@
+import { bindTechnology, survey, methods, services, sources, states, licenses, license,
+  reasons, techFilters, matchesTech } from "./technology.mjs";
+import { counts, formats, historyStats, previewFor } from "./library.mjs";
 import { openBook, closeBook, restoreShelf } from "./reader.mjs";
 import { createPortrait } from "./lyuka.mjs";
 import { createSelector, japanDay, untilMidnight } from "./daily.mjs";
@@ -20,7 +23,7 @@ const main = document.querySelector("main"),
   searcher = new SearchService(),
   advisor = new RecommendationService(),
   motion = new AnimationController();
-let storage;
+let storage, previews, imageRights;
 try {
   storage = window.localStorage;
 } catch {}
@@ -316,19 +319,203 @@ function bookCard(e) {
 }
 
 let listQuery;
+function technologyLedger(entries, categories) {
+  const pct = n => (entries.length ? (n * 100 / entries.length).toFixed(1) : "0") + "%";
+  const panel = node("section", "tech-ledger", node("h2", "", "地図の描画技術"),
+    node("p", "", "全" + entries.length + "冊が分母です。複数の技術を使う地図は項目ごとに1冊と数えます。リンクから一覧を開けます。"));
+  const coverage = node("div", "coverage");
+  for (const [key,name] of Object.entries(states)) {
+    const n = entries.filter(e => matchesTech(e,key)).length;
+    const link = anchor(name,route("maps",{tech:key}));
+    link.append(node("strong","",n + "冊"),node("small","",pct(n)));
+    coverage.append(link);
+  }
+  panel.append(coverage,node("p","","確定には作者の説明や埋め込みなどの根拠があります。推定のみはライブラリ参照などの手掛かりがある本です。資料集は対象外、取得できなかった本は調査制限に含めます。"));
+  function graph(title,labels,all = false) {
+    const rows = survey(entries,labels);
+    const part = node("section","tech-counts",node("h3","",title));
+    const max = rows[0]?.count || 1;
+    for (const {key,name,count,confirmed,estimated} of rows) {
+      if (!count && !all) continue;
+      const line = anchor("",route("maps",{tech:key}),"tech-row");
+      const bar = node("span","tech-track");
+      for (const n of [confirmed,estimated]) {
+        const segment = node("span");
+        segment.style.width = n * 100 / max + "%";
+        bar.append(segment);
+      }
+      line.append(node("b","",name),node("span","",count + "冊（" + pct(count) + "）"),
+        bar,node("small","","確定 " + confirmed + " ／ 推定 " + estimated));
+      part.append(line);
+    }
+    return part;
+  }
+  panel.append(node("div","tech-columns",graph("描画エンジン・SDK",methods,true),
+    node("div","",graph("描画技術のライセンス区分",licenses,true),
+      node("p","","OSSは公開ライセンスのあるライブラリです。サービスの料金・地図データの利用条件とは別です。版で条件が変わる場合、版が不明なら区分不明とします。"),
+      graph("提供プラットフォーム",services),graph("背景地図・データ提供元",sources))));
+  const trend = node("section","tech-trend",node("h3","","カテゴリごとの描画技術"),
+    node("p","","各分類で確定または推定できた冊数と、件数の多い技術を最大3つ表示します。"));
+  for (const category of categories) {
+    const group = entries.filter(e => e.category === category);
+    const total = group.filter(e => ["confirmed","estimated"].includes(e.technology?.state)).length;
+    const row = node("div","trend-line",node("b","",category + "　" + total + " / " + group.length + "冊"));
+    for (const {key,name,count} of survey(group,methods).filter(x => x.count).slice(0,3))
+      row.append(anchor(name + " " + count + "冊",route("maps",{category,tech:key})));
+    trend.append(row);
+  }
+  panel.append(trend);
+  return panel;
+}
+
+function techDetails(entry) {
+  const {state,facts,date} = entry.technology;
+  const detail = node("details","tech-info",node("summary","","地図の描画技術　" + states[state]));
+  if (!facts.length) detail.append(node("p","","描画技術を確認できる記録はありません。"));
+  for (const f of facts) {
+    const group = methods[f.tag] ? "描画" : services[f.tag] ? "基盤" : "データ";
+    const title = group + " ｜ " + techFilters[f.tag] + (f.version ? " " + f.version : "");
+    detail.append(node("p","",node("b","",title),
+      (f.confidence === "confirmed" ? "確定" : "推定") +
+      (methods[f.tag] ? "・" + licenses[license(f)] : ""), "　",
+      outside(reasons[f.kind] + " ↗",f.source)));
+  }
+  if (date) detail.append(node("small","","調査日 " + date + "（UTC）"));
+  return detail;
+}
+
+function stats() {
+  pageHead("蔵書の記録");
+  const { entries, categories } = catalog;
+  const { months, recent, first, last, unknown, absent } = historyStats(entries, arrivals);
+  function chart(title, rows, key, note) {
+    const panel = node("section", "", node("h2", "", title), note && node("p", "", note));
+    const max = Math.max(1, ...rows.map(([, n]) => n));
+    if (!rows.length) panel.append(node("p", "", "記録なし"));
+    for (const [value, n] of rows) {
+      const label = key === "platform" ? platformFilters[value] : value;
+      const row = key ? anchor(label, route("maps", { [key]: value }), "tally")
+        : node("div", "tally", label);
+      const bar = node("span", "measure");
+      bar.style.setProperty("--share", (100 * n / max) + "%");
+      row.append(bar, node("strong", "", n + "冊"));
+      panel.append(row);
+    }
+    return panel;
+  }
+  main.append(node("div", "wrap ledger",
+    node("p", "ledger-total", "蔵書総数 ", node("strong", "", entries.length + "冊"),
+      "　全" + categories.length + "カテゴリ"),
+    chart("カテゴリ別", counts(entries, "category"), "category", "項目を選ぶと地図一覧が開きます。"),
+    node("div", "",
+      chart("対象地域", counts(entries, "region"), "region", "「世界」は分類名で、全世界の網羅を示しません。"),
+      chart("提供形態", formats(entries), "platform", "複数形態は重複集計。未記録は提供形態の登録がない地図です。")),
+    chart("月別の入荷", months, null,
+      (first ? "日付確定分 " + first + " 〜 " + last : "確定日なし") +
+      "（日付不明 " + unknown + "冊・履歴なし " + absent + "冊を除く）"),
+    node("section", "", node("h2", "", "最近入荷した地図"),
+      ...(recent.length ? recent.map(e => anchor(e.title, route("detail", { id: e.id }), "new-title")) : ["記録なし"])),
+    technologyLedger(entries, categories)));
+}
+
+const remoteKey = "map-shop-external-images";
+function remotePreference() {
+  try { return storage?.getItem(remoteKey) === "yes"; }
+  catch { return false; }
+}
+
+function previewArt(page, meta, entry) {
+  const art = node("div", "preview-art");
+  const credit = node("small");
+  const option = node("input");
+  option.type = "checkbox";
+  option.checked = remotePreference();
+  const choice = node("label", "preview-choice", option, "許可済みの外部画像を読み込む");
+  const hint = node("small", "", "この端末の全ての本に適用します。本を開くと画像の提供元にIPアドレスなどが送信されます。");
+  hint.id = "preview-privacy";
+  option.setAttribute("aria-describedby", hint.id);
+  const status = node("small");
+  status.role = "status";
+  const remote = meta?.external;
+  let loading, failed = false;
+  function reset() {
+    if (loading) {
+      loading.onload = loading.onerror = null;
+      loading.removeAttribute("src");
+      loading = null;
+    }
+    art.replaceChildren(illustratedPlate(entry.category));
+    credit.textContent = entry.category + "の分類挿絵";
+  }
+  function display() {
+    reset();
+    if (!page.closest("dialog[open]") || failed) return;
+    if (remote && !option.checked) return;
+    if (!remote && !meta?.image) return;
+    const image = loading = new Image();
+    image.alt = entry.title + "の提供画像";
+    image.referrerPolicy = "no-referrer";
+    if (remote) image.crossOrigin = "anonymous";
+    image.onerror = () => {
+      failed = true;
+      reset();
+      status.textContent = "画像を読み込めなかったため、分類挿絵を表示しています。";
+    };
+    image.onload = () => {
+      if (loading !== image || !page.closest("dialog[open]")) return;
+      const link = outside(entry.title + "の掲載先を開く", entry.url);
+      link.replaceChildren(image);
+      link.referrerPolicy = "no-referrer";
+      art.replaceChildren(link);
+      credit.textContent = meta.attribution;
+    };
+    image.src = remote || "assets/" + meta.image;
+  }
+  option.onchange = () => {
+    try { storage.setItem(remoteKey, option.checked ? "yes" : "no"); }
+    catch { status.textContent = "この端末では設定を保存できません。"; }
+    if (remote) display();
+  };
+  page.append(art, credit);
+  page.startImages = display;
+  page.stopImages = reset;
+  return node("div", "preview-settings", choice, hint,
+    node("small", "", remote ? "画像の提供元　" + new URL(remote).hostname : "この本に許可済みの外部画像はありません。"), status);
+}
+
+function previewPage(entry) {
+  const meta = previewFor(previews, entry, imageRights);
+  const page = node("section", "preview", node("h3", "", "掲載先のプレビュー"));
+  page.tabIndex = 0;
+  page.setAttribute("aria-label", "掲載先のプレビュー");
+  const settings = previewArt(page, meta, entry);
+  if (meta?.title || meta?.description) {
+    page.append(node("p", "", "提供元が設定したOGP（抜粋）"),
+      meta.title && node("strong", "", meta.title),
+      meta.description && node("p", "", meta.description));
+  } else {
+    page.append(node("strong", "", entry.title));
+  }
+  if (!meta || meta.label) page.append(node("p", "", meta?.label || "掲載先の情報は未収録です。"));
+  page.append(node("small", "", "提供元・出典　" + new URL(entry.url).hostname),
+    node("small", "", entry.url),
+    meta?.date && node("small", "", "取得日 " + meta.date + "（UTC）・地図の動作は未確認"), settings);
+  return page;
+}
+
 function showBook(trigger) {
   const item = trigger.closest("[data-entry]");
   const entry = catalog.entries.find(e => e.id === item.dataset.entry);
   const figure = node("div", "book-tile");
   const facts = entryFacts(entry,figure);
-  const body = [node("p","",entry.description),figure,facts];
+  const body = [node("b","","リュカの紹介"),node("p","",entry.description),figure,facts,techDetails(entry)];
   const related = catalog.entries.filter(e => e.category === entry.category && e.id !== entry.id).slice(0,3);
   if (related.length) body.push(node("details","related-books",node("summary","","関連する地図"),
     ...related.map(e => anchor(e.title,route("detail",{id:e.id})))));
   const bookmark = favorite(entry, () => item.querySelector("[data-favorite]").refreshFavorite());
   const oldTitle = document.title;
   document.title = entry.title + "｜みんなの地図屋さん";
-  openBook(item.querySelector(".volume"),trigger,entry,body,entryLinks(entry),bookmark,()=>{
+  openBook(item.querySelector(".volume"),trigger,entry,body,entryLinks(entry),bookmark,previewPage(entry),()=>{
     document.title = oldTitle;
     if (item.closest("#cards") && filters.favorites && !fav.ids.has(entry.id)) {
       const index = Array.from(results.children).indexOf(item);
@@ -621,6 +808,7 @@ function list() {
     category: read("category", catalog.categories),
     region: read("region", catalog.regions),
     platform: read("platform", Object.keys(platformFilters)),
+    tech: read("tech", Object.keys(techFilters)),
     favorites: saved || params.get("favorites") === "1",
   };
   let chosenView = ["list", "cards"].includes(params.get("view"))
@@ -643,6 +831,20 @@ function list() {
     platform.append(option);
   }
   platform.value = filters.platform;
+  const tech = node("select");
+  tech.id = "tech";
+  tech.append(node("option","","すべての技術・判定"));
+  tech.firstChild.value = "";
+  for (const [name, values] of [["判定",states],["描画",methods],["区分",licenses],["基盤",services],["データ",sources]]) {
+    const group = node("optgroup");
+    group.label = name;
+    for (const [key,text] of Object.entries(values))
+      group.append(Object.assign(node("option","",text), {value:key}));
+    tech.append(group);
+  }
+  tech.value = filters.tech;
+  const techField = label("描画技術・基盤", tech);
+  techField.classList.add("tech-field");
   const only = node("input");
   only.type = "checkbox";
   only.id = "onlyFav";
@@ -653,6 +855,7 @@ function list() {
     view = chosenView || "cards";
     filters.region = region.value;
     filters.platform = platform.value;
+    filters.tech = tech.value;
     filters.favorites = saved || only.checked;
     sync();
     renderListResults();
@@ -662,6 +865,7 @@ function list() {
     input.value = "";
     region.value = "";
     platform.value = "";
+    tech.value = "";
     only.checked = saved;
     changes();
     input.focus();
@@ -688,11 +892,13 @@ function list() {
     label("提供形態", platform),
     saved ? null : node("label", "check", only, " お気に入りのみ"),
     reset,
+    techField,
   );
   main.append(node("section", "wrap finder", chips, fields));
   input.oninput = changes;
   region.onchange = changes;
   platform.onchange = changes;
+  tech.onchange = changes;
   only.onchange = changes;
   const count = node("p");
   count.id = "count";
@@ -746,7 +952,7 @@ function shelfIndex() {
   return shelf;
 }
 function sync() {
-  const { q, category, region, platform, favorites } = filters;
+  const { q, category, region, platform, tech, favorites } = filters;
   history.replaceState(
     null,
     "",
@@ -755,6 +961,7 @@ function sync() {
       category,
       region,
       platform,
+      tech,
       favorites: favorites ? "1" : "",
       view: filters.q.trim() || view === "list" ? view : "",
     }),
@@ -768,6 +975,7 @@ function renderListResults() {
     !filters.category &&
     !filters.region &&
     !filters.platform &&
+    !filters.tech &&
     !filters.favorites
   ) {
     // The shop window shows one book from each shelf before the rest of the catalogue.
@@ -872,7 +1080,7 @@ function detail() {
       ),
     ),
   );
-  paper.append(entryFacts(e,paper.querySelector(".detail-plate")), node("div", "card-links", ...entryLinks(e)));
+  paper.append(entryFacts(e,paper.querySelector(".detail-plate")), techDetails(e), node("div", "card-links", ...entryLinks(e)));
   const scroll = node("div", "scroll-case", paper);
   main.append(scroll);
   motion.open(scroll);
@@ -1013,11 +1221,12 @@ function render() {
   current =
     params.get("page") ||
     (location.hash === "#search" ||
-      ["q", "category", "region", "platform", "favorites"].some((k) => params.has(k))
+      ["q", "category", "region", "platform", "tech", "favorites"].some((k) => params.has(k))
       ? "maps"
       : "home");
   const pages = {
     home,
+    stats,
     maps: list,
     favorites: list,
     detail,
@@ -1032,6 +1241,7 @@ function render() {
   pages[current]();
   const pageState = {
     home: "welcome",
+    stats: "idle",
     maps: "idle",
     favorites: "happy",
     detail: "explain",
@@ -1125,7 +1335,7 @@ document.querySelectorAll(".mast, footer").forEach(el => chromeSizes.observe(el)
 for (const link of document.querySelectorAll(".bar [data-page]")) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   const use = document.createElementNS(svg.namespaceURI, "use");
-  use.setAttribute("href", "navigation.svg#" + link.dataset.page);
+  use.setAttribute("href", "navigation.svg#" + (link.dataset.page === "stats" ? "guide" : link.dataset.page));
   svg.append(use);
   svg.setAttribute("class", "nav-icon");
   svg.setAttribute("aria-hidden", "true");
@@ -1143,15 +1353,32 @@ mode.onchange = () => {
   } catch {}
 };
 try {
-  const [m, d, a, c, lines, dailyConfig] = await Promise.all([
+  const [m, d, a, c, lines, dailyConfig, metadata, rights, techData] = await Promise.all([
     data("assets/asset-manifest.json"),
     data("data/dialogue.json"),
     data("data/arrivals.json"),
     data("data/catalog.json").then(raw => new CatalogRepository().parse(raw)),
     data("data/recommendations.json").catch(() => ({})),
     data("data/daily.json").catch(() => null),
+    data("data/previews.json").catch(() => []),
+    data("data/preview-images.json").catch(() => []),
+    data("data/technology.json").catch(() => []),
   ]);
+  previews = metadata;
+  imageRights = Array.isArray(rights) ? rights : [];
+  // Restrict cross-origin image redirects to reviewed hosts and the existing opt-in GSI tile.
+  const imageSources = new Set(["'self'", "data:", "https://cyberjapandata.gsi.go.jp"]);
+  for (const item of imageRights) {
+    const entry = c.entries.find(e => e.id === item?.id);
+    const url = entry && previewFor(previews, entry, imageRights)?.external;
+    if (url) imageSources.add(new URL(url).origin);
+  }
+  const policy = document.createElement("meta");
+  policy.httpEquiv = "Content-Security-Policy";
+  policy.content = "img-src " + [...imageSources].join(" ");
+  document.head.append(policy);
   catalog = c;
+  await bindTechnology(catalog.entries,techData);
   assets = new AssetRegistry(m);
   character = new CharacterController(new DialogueService(d));
   arrivals = a;

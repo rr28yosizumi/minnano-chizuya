@@ -12,15 +12,16 @@ const allowed = [
   'README.md','LICENSE','RIGHTS.md','package.json','.gitignore','.gitattributes',
   '.github/workflows/check.yml','.github/pull_request_template.md',
   ...['new-listing','correction','withdrawal'].map(n=>'.github/ISSUE_TEMPLATE/'+n+'.yml'),
-  'docs/verification.md','docs/wattson-catalog-import.md',
+  'scripts/review_technology.py','scripts/collect_technology.py','scripts/collect_previews.py','scripts/review_previews.py','tests/preview_collection.py',
+  'docs/library.md','docs/verification.md','docs/wattson-catalog-import.md',
   ...['desktop-home','desktop-maps','desktop-search','desktop-detail','desktop-favorites',
     'desktop-consult','desktop-about','mobile-home','mobile-maps','mobile-detail','tablet-home']
     .map(n=>'docs/visual-baselines/'+n+'.webp'),
-  ...['browser.mjs','site.test.mjs','catalog.test.cjs','sync.test.mjs','daily.test.mjs','feed.test.mjs'].map(n=>'tests/'+n),
+  ...['browser.mjs','site.test.mjs','catalog.test.cjs','sync.test.mjs','daily.test.mjs','feed.test.mjs','library.test.mjs'].map(n=>'tests/'+n),
   ...['catalog-data','build','check','export-catalog','prepare-github','production','sync'].map(n=>'scripts/'+n+'.mjs'),
   ...files.map(n=>'dist/'+n),
   'dist/site-list.html','dist/site-list.json','dist/LICENSE.txt',
-  ...['arrivals','catalog','dialogue','recommendations','daily'].map(n=>'dist/data/'+n+'.json')
+  ...['technology','preview-images','previews','arrivals','catalog','dialogue','recommendations','daily'].map(n=>'dist/data/'+n+'.json')
 ];
 const manifestPath = 'dist/assets/asset-manifest.json';
 const source = JSON.parse(await readFile(join(root,manifestPath),'utf8'));
@@ -44,7 +45,7 @@ for(const name of allowed) {
   await copyFile(join(root,name),target,constants.COPYFILE_EXCL);
 }
 await writeFile(join(output,manifestPath),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});
-for(const args of [['scripts/check.mjs'],['scripts/build.mjs'],['--test','tests/catalog.test.cjs','tests/sync.test.mjs','tests/daily.test.mjs','tests/feed.test.mjs']]) {
+for(const args of [['scripts/check.mjs'],['scripts/build.mjs'],['--test','tests/catalog.test.cjs','tests/sync.test.mjs','tests/daily.test.mjs','tests/feed.test.mjs','tests/library.test.mjs']]) {
   execFileSync(process.execPath,args,{cwd:output,stdio:'inherit'});
 }
 for (const file of ['dist/site-list.json','dist/site-list.html','dist/LICENSE.txt']) {

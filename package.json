@@ -6,7 +6,7 @@
   "description": "みんなの地図屋さん",
   "scripts": {
     "check": "node scripts/check.mjs",
-    "test": "node --test tests/catalog.test.cjs tests/sync.test.mjs tests/daily.test.mjs tests/feed.test.mjs",
+    "test": "node --test tests/catalog.test.cjs tests/sync.test.mjs tests/daily.test.mjs tests/feed.test.mjs tests/library.test.mjs",
     "sync": "node scripts/sync.mjs",
     "prepare:github": "node scripts/prepare-github.mjs",
     "test:visual": "node tests/site.test.mjs --compare",
