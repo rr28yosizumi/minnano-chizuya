@@ -10680,6 +10680,54 @@
       "https://3dbag.nl/en/viewer",
       "https://docs.3dbag.nl/en/overview/release_notes/#20261215",
       "オランダ BAG AHN CityJSON LoD 3D 建物 標高 TU Delft 3DGI"
+    ],
+    [
+      "caltopo",
+      "CalTopo",
+      "地図づくり・開発",
+      "世界",
+      "地形図・航空写真を重ねてアウトドア地図を探索",
+      "CalTopoが提供するウェブ地図。米国を中心に地形図・衛星画像などの背景図を切り替え、山や地形を探索できる。ルート作成や計測などの機能も備える。",
+      "基本的なウェブ閲覧は登録不要。保存にはアカウント、オフライン利用などには有料プランが必要。地域・プランによりレイヤーが異なる。ルート作成・保存・印刷は未検証。",
+      "https://caltopo.com/map.html",
+      "https://training.caltopo.com/all_users/getting-started/map-tour",
+      "CalTopo 地形図 航空写真 ハイキング 登山 地図作成"
+    ],
+    [
+      "interactive-earthquake-browser",
+      "Interactive Earthquake Browser (IEB)",
+      "防災・地震",
+      "世界",
+      "世界の過去の地震を震源・深さ・規模から探索",
+      "EarthScopeが提供する地震カタログの対話型地図。地震点を深さ別に色分けし、期間・規模などの条件やプレート境界表示を切り替えて探索できる。",
+      "過去の観測記録であり、地震予測・緊急地震速報ではない。表示件数やデータの更新時点に制約がある。3D表示・データ出力は未検証。",
+      "https://www.earthscope.org/app/ieb/index.html",
+      "https://www.earthscope.org/app/ieb/help/",
+      "EarthScope IRIS IEB 地震 震源 プレート 深さ"
+    ],
+    [
+      "layers-of-london",
+      "Layers of London",
+      "歴史・古地図",
+      "世界",
+      "ロンドンの歴史地図や地域の記憶を重ねる",
+      "英国Institute of Historical Researchの歴史地図プロジェクト（基盤Humap）。ロンドンの時代別地図や地域の記録を切り替え、現代地図と重ねて探索できる。",
+      "閲覧は登録不要、投稿にはアカウントが必要。中世レイヤーには現代の復元図もあり、当時の原図とは限らない。地図・資料の再利用条件は各資料で異なる。",
+      "https://www.layersoflondon.org/map",
+      "https://www.layersoflondon.org/about",
+      "英国 ロンドン 古地図 歴史 Humap IHR 文化"
+    ],
+    [
+      "nasa-spot-the-station",
+      "Spot the Station（NASA）",
+      "宇宙",
+      "世界",
+      "国際宇宙ステーションの軌道と昼夜を眺める",
+      "NASAのISS観察案内。ページ内のESAによる軌道ビューアでISSの表示位置、軌道、昼夜の境界を地図上で確認できる。観測時刻の検索や公式アプリも案内される。",
+      "表示は軌道データに基づき、独立した実測位置ではない。天候や太陽高度などにより観察できないことがある。アプリや通知・地点検索は未検証。",
+      "https://www.nasa.gov/spot-the-station/#Tracker",
+      "https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions/",
+      "NASA ESA ISS 国際宇宙ステーション 軌道 昼夜 観察"
     ]
   ],
   "platforms": {

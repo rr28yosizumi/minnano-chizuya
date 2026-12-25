@@ -888,5 +888,9 @@
   "gsi-vector-3d-like-building": "地形図の建物を立体風に見てみましょう。",
   "visualize-geojson-threejs": "地下街の立体構造を見比べましょう。",
   "plateau-tokyo-tower-art": "東京の街の色彩表現を楽しみましょう。",
-  "3dbag": "オランダの建物を立体で探してみましょう。"
+  "3dbag": "オランダの建物を立体で探してみましょう。",
+  "caltopo": "地形図と航空写真を見比べましょう。",
+  "interactive-earthquake-browser": "地震とプレート境界を見てみましょう。",
+  "layers-of-london": "ロンドンの時代の重なりを見てみましょう。",
+  "nasa-spot-the-station": "宇宙ステーションの軌道を眺めましょう。"
 }
