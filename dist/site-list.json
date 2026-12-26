@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 895,
+  "count": 899,
   "entries": [
     {
       "id": "gsi",
@@ -10165,6 +10165,58 @@
       "region": "世界",
       "type": "中つ国の地形と登場人物の旅を探索",
       "description": "Emil Johanssonによる非公式ファン作品。『指輪物語』などの架空世界「中つ国」を手描き地図と3D地形で探索し、地名検索や地点解説、登場人物の旅程の再生ができる。"
+    },
+    {
+      "id": "trains-fyi",
+      "title": "trains.fyi",
+      "url": "https://trains.fyi/",
+      "hostname": "trains.fyi",
+      "category": "インフラ・通信",
+      "region": "世界",
+      "type": "旅客列車の運行マップ",
+      "description": "世界の旅客列車を地図でたどり、駅を検索して発車予定を調べられます。地域によって実際の運行情報と時刻表からの推定が混在します。",
+      "platforms": {
+        "web": "https://trains.fyi/"
+      }
+    },
+    {
+      "id": "norad-tracks-santa",
+      "title": "Official NORAD Tracks Santa",
+      "url": "https://www.noradsanta.org/",
+      "hostname": "www.noradsanta.org",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "季節限定のサンタの旅",
+      "description": "クリスマスのサンタが世界を巡る様子を描くNORADの季節企画です。地球儀で訪問先の都市を選び、その土地の紹介を読めます。",
+      "platforms": {
+        "web": "https://www.noradsanta.org/"
+      }
+    },
+    {
+      "id": "opencities",
+      "title": "OpenCities",
+      "url": "https://opencities.dev/us/new-york?building=w404544133",
+      "hostname": "opencities.dev",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "建物を選んで調べる3D都市地図",
+      "description": "ニューヨークの街並みを立体で見渡し、建物を選んで詳しい情報を読めます。OpenStreetMapなどをもとに各地の都市を描き、東京の一部ではPLATEAUを使っています。",
+      "platforms": {
+        "web": "https://opencities.dev/us/new-york?building=w404544133"
+      }
+    },
+    {
+      "id": "roam-here",
+      "title": "Roam Here",
+      "url": "https://roamhere.org/",
+      "hostname": "roamhere.org",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "実在の街を歩ける3D作品の案内地図",
+      "description": "地球儀の印から、実在の場所を舞台にした3D作品を探せます。リスボンや高崎などの作品紹介を読み、公開先へ移動できます。",
+      "platforms": {
+        "web": "https://roamhere.org/"
+      }
     }
   ]
 }
