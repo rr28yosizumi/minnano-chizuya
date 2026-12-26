@@ -10788,6 +10788,42 @@
       "https://roamhere.org/",
       "https://roamhere.org/legal#licences",
       "地球儀 ゲーム オープンワールド 散歩 街歩き 高崎 リスボン Ivo Stock"
+    ],
+    [
+      "worldmapper-region",
+      "Worldmapper｜Browse by Region",
+      "地理・シミュレーション",
+      "世界",
+      "国から探すカルトグラム集",
+      "世界地図で国を選ぶと、その国に関連する主題図が並びます。人口や移住者数など、統計の大きさに合わせて地域の面積が変わるカルトグラムを見比べられます。",
+      "地域の選択はPC向けです。個々の主題図は主に静止画像で、統計の対象年は図ごとに異なります。",
+      "https://worldmapper.org/region/",
+      "https://worldmapper.org/faq/",
+      "世界地図 統計 変形地図 面積 人口 移民 カルトグラム Worldmapper"
+    ],
+    [
+      "placemark",
+      "Placemark",
+      "地図づくり・開発",
+      "世界",
+      "ブラウザーで地図データを編集",
+      "地図を拡大して点を置いたり、線や面を描いたりできる地図エディターです。地物ごとの属性を表で確認し、地理データの形式を変えて書き出せます。",
+      "PCで点の追加と属性欄の表示を確認しました。保存・共有や各形式の変換結果は未確認です。",
+      "https://placemark.io/",
+      "https://github.com/placemark/placemark",
+      "Placemark Play 地図作成 地図編集 地理情報 GIS GeoJSON 属性テーブル MapLibre OpenFreeMap OpenStreetMap"
+    ],
+    [
+      "rammb-cira-slider",
+      "RAMMB/CIRA SLIDER",
+      "気象・海洋",
+      "世界",
+      "気象衛星の観測画像を時系列で再生",
+      "気象衛星の画像を拡大して、雲の動きを連続再生やコマ送りで追えます。GOESやひまわりなどの衛星と観測範囲を選べます。",
+      "コロラド州立大学が提供する実験的な観測画像です。天気予報や防災判断には気象当局の最新情報をご確認ください。",
+      "https://slider.cira.colostate.edu/",
+      "https://rammb2.cira.colostate.edu/resources/experimental_products_disclaimer/",
+      "RAMMB CIRA SLIDER NOAA CSU GOES ひまわり 気象衛星 雲画像 衛星画像 GeoColor"
     ]
   ],
   "platforms": {
@@ -12015,6 +12051,15 @@
     },
     "roam-here": {
       "web": "https://roamhere.org/"
+    },
+    "worldmapper-region": {
+      "web": "https://worldmapper.org/region/"
+    },
+    "placemark": {
+      "web": "https://placemark.io/"
+    },
+    "rammb-cira-slider": {
+      "web": "https://slider.cira.colostate.edu/"
     }
   }
 }

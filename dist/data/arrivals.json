@@ -2,6 +2,14 @@
   {
     "revision": "local-2026-12-26",
     "ids": [
+      "worldmapper-region",
+      "placemark",
+      "rammb-cira-slider"
+    ]
+  },
+  {
+    "revision": "local-2026-12-26",
+    "ids": [
       "trains-fyi",
       "norad-tracks-santa",
       "opencities",
