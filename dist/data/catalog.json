@@ -10740,6 +10740,54 @@
       "https://lotrproject.com/map/",
       "https://lotrproject.com/blog/2026/12/13/well-im-back/",
       "中つ国 指輪物語 ホビット 架空世界 地形 3D 旅程"
+    ],
+    [
+      "trains-fyi",
+      "trains.fyi",
+      "インフラ・通信",
+      "世界",
+      "旅客列車の運行マップ",
+      "世界の旅客列車を地図でたどり、駅を検索して発車予定を調べられます。地域によって実際の運行情報と時刻表からの推定が混在します。",
+      "日本の新幹線は時刻表による推定で、実測位置や遅れは反映されません。基本機能は無料、一部は有料です。",
+      "https://trains.fyi/",
+      "https://trains.fyi/networks/japan-shinkansen/",
+      "鉄道 電車 新幹線 駅 時刻表 交通 GTFS Radical Sloth Ryder Calm Down"
+    ],
+    [
+      "norad-tracks-santa",
+      "Official NORAD Tracks Santa",
+      "地図で遊ぶ",
+      "世界",
+      "季節限定のサンタの旅",
+      "クリスマスのサンタが世界を巡る様子を描くNORADの季節企画です。地球儀で訪問先の都市を選び、その土地の紹介を読めます。",
+      "サンタの追跡は期間限定です。時期によって表示や使える機能が変わります。",
+      "https://www.noradsanta.org/",
+      "https://www.dvidshub.net/news/580416/norad-ready-track-santas-flight-71st-year",
+      "クリスマス サンタクロース プレゼント 地球儀 北米航空宇宙防衛司令部"
+    ],
+    [
+      "opencities",
+      "OpenCities",
+      "街並み・3D",
+      "世界",
+      "建物を選んで調べる3D都市地図",
+      "ニューヨークの街並みを立体で見渡し、建物を選んで詳しい情報を読めます。OpenStreetMapなどをもとに各地の都市を描き、東京の一部ではPLATEAUを使っています。",
+      "建物の高さや形には推定が含まれます。編集機能は未確認です。データの利用条件は出典ごとに異なります。",
+      "https://opencities.dev/us/new-york?building=w404544133",
+      "https://github.com/william-wei-zhu/opencities/blob/main/DATA-LICENSE.md",
+      "都市 建築 建物 ニューヨーク New York 東京 OSM PLATEAU William Zhu"
+    ],
+    [
+      "roam-here",
+      "Roam Here",
+      "地図で遊ぶ",
+      "世界",
+      "実在の街を歩ける3D作品の案内地図",
+      "地球儀の印から、実在の場所を舞台にした3D作品を探せます。リスボンや高崎などの作品紹介を読み、公開先へ移動できます。",
+      "外部作品の利用条件や広告、対象年齢は提供元ごとに異なります。全作品の動作やスマホでの操作は未確認です。",
+      "https://roamhere.org/",
+      "https://roamhere.org/legal#licences",
+      "地球儀 ゲーム オープンワールド 散歩 街歩き 高崎 リスボン Ivo Stock"
     ]
   ],
   "platforms": {
@@ -11955,6 +12003,18 @@
     },
     "otaru-digital-map": {
       "web": "https://otaru.geocloud.jp/"
+    },
+    "trains-fyi": {
+      "web": "https://trains.fyi/"
+    },
+    "norad-tracks-santa": {
+      "web": "https://www.noradsanta.org/"
+    },
+    "opencities": {
+      "web": "https://opencities.dev/us/new-york?building=w404544133"
+    },
+    "roam-here": {
+      "web": "https://roamhere.org/"
     }
   }
 }
