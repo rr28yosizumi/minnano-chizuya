@@ -10824,6 +10824,42 @@
       "https://slider.cira.colostate.edu/",
       "https://rammb2.cira.colostate.edu/resources/experimental_products_disclaimer/",
       "RAMMB CIRA SLIDER NOAA CSU GOES ひまわり 気象衛星 雲画像 衛星画像 GeoColor"
+    ],
+    [
+      "imf-portwatch",
+      "PortWatch",
+      "航空・船舶",
+      "世界",
+      "港と海上貿易の動きを見る地球儀",
+      "IMFとオックスフォード大学が共同で立ち上げた地図です。主要な港と航路を見渡し、港ごとの寄港回数や貿易量の変化を集計で調べられます。",
+      "貿易量には推計が含まれます。更新には遅れや休止があり、個々の船の現在位置は示しません。",
+      "https://portwatch.imf.org/",
+      "https://www.imf.org/en/news/articles/2023/11/13/pr23390-imf-university-oxford-launch-portwatch-platform-monitor-simulate-trade-disruptions",
+      "IMF PortWatch 国際通貨基金 海運 港湾 物流 海上輸送 貿易 航路"
+    ],
+    [
+      "omniatlas",
+      "Omniatlas｜Map Browser",
+      "歴史・古地図",
+      "世界",
+      "地域と年代を選んで読む歴史地図帳",
+      "世界地図から地域を選び、出来事の前後で国境や勢力圏がどう変わったかをたどれます。地図に添えられた日付と解説を手がかりに、前後の時代へ移れます。",
+      "英語の地図帳です。新着や詳細な地域図には会員限定のものがあります。国境や勢力圏は作者の歴史解釈を含みます。",
+      "https://omniatlas.com/maps/",
+      "https://omniatlas.com/maps/europe/3950117/info/",
+      "Omniatlas Rick Westera 歴史地図 世界史 年表 国境 アジア太平洋"
+    ],
+    [
+      "noaa-aurora-forecast",
+      "Aurora - 30 Minute Forecast",
+      "宇宙",
+      "世界",
+      "南北両半球のオーロラ短時間予報",
+      "米国のNOAA宇宙天気予報センターが、オーロラの現れやすい範囲と強さを北極・南極を中心とした地図に示します。画像を再生して時間による変化を追えます。",
+      "OVATIONモデルによる予報で、通常は約30〜90分先が対象です。雲や空の明るさなどで実際の見え方は変わります。",
+      "https://www.spaceweather.gov/products/aurora-30-minute-forecast",
+      "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
+      "NOAA NWS SWPC オーロラ 宇宙天気 太陽風 極域 OVATION 北半球 南半球"
     ]
   ],
   "platforms": {
@@ -12060,6 +12096,15 @@
     },
     "rammb-cira-slider": {
       "web": "https://slider.cira.colostate.edu/"
+    },
+    "imf-portwatch": {
+      "web": "https://portwatch.imf.org/"
+    },
+    "omniatlas": {
+      "web": "https://omniatlas.com/maps/"
+    },
+    "noaa-aurora-forecast": {
+      "web": "https://www.spaceweather.gov/products/aurora-30-minute-forecast"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 902,
+  "count": 905,
   "entries": [
     {
       "id": "gsi",
@@ -10255,6 +10255,45 @@
       "description": "気象衛星の画像を拡大して、雲の動きを連続再生やコマ送りで追えます。GOESやひまわりなどの衛星と観測範囲を選べます。",
       "platforms": {
         "web": "https://slider.cira.colostate.edu/"
+      }
+    },
+    {
+      "id": "imf-portwatch",
+      "title": "PortWatch",
+      "url": "https://portwatch.imf.org/",
+      "hostname": "portwatch.imf.org",
+      "category": "航空・船舶",
+      "region": "世界",
+      "type": "港と海上貿易の動きを見る地球儀",
+      "description": "IMFとオックスフォード大学が共同で立ち上げた地図です。主要な港と航路を見渡し、港ごとの寄港回数や貿易量の変化を集計で調べられます。",
+      "platforms": {
+        "web": "https://portwatch.imf.org/"
+      }
+    },
+    {
+      "id": "omniatlas",
+      "title": "Omniatlas｜Map Browser",
+      "url": "https://omniatlas.com/maps/",
+      "hostname": "omniatlas.com",
+      "category": "歴史・古地図",
+      "region": "世界",
+      "type": "地域と年代を選んで読む歴史地図帳",
+      "description": "世界地図から地域を選び、出来事の前後で国境や勢力圏がどう変わったかをたどれます。地図に添えられた日付と解説を手がかりに、前後の時代へ移れます。",
+      "platforms": {
+        "web": "https://omniatlas.com/maps/"
+      }
+    },
+    {
+      "id": "noaa-aurora-forecast",
+      "title": "Aurora - 30 Minute Forecast",
+      "url": "https://www.spaceweather.gov/products/aurora-30-minute-forecast",
+      "hostname": "www.spaceweather.gov",
+      "category": "宇宙",
+      "region": "世界",
+      "type": "南北両半球のオーロラ短時間予報",
+      "description": "米国のNOAA宇宙天気予報センターが、オーロラの現れやすい範囲と強さを北極・南極を中心とした地図に示します。画像を再生して時間による変化を追えます。",
+      "platforms": {
+        "web": "https://www.spaceweather.gov/products/aurora-30-minute-forecast"
       }
     }
   ]
