@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 899,
+  "count": 902,
   "entries": [
     {
       "id": "gsi",
@@ -10216,6 +10216,45 @@
       "description": "地球儀の印から、実在の場所を舞台にした3D作品を探せます。リスボンや高崎などの作品紹介を読み、公開先へ移動できます。",
       "platforms": {
         "web": "https://roamhere.org/"
+      }
+    },
+    {
+      "id": "worldmapper-region",
+      "title": "Worldmapper｜Browse by Region",
+      "url": "https://worldmapper.org/region/",
+      "hostname": "worldmapper.org",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "国から探すカルトグラム集",
+      "description": "世界地図で国を選ぶと、その国に関連する主題図が並びます。人口や移住者数など、統計の大きさに合わせて地域の面積が変わるカルトグラムを見比べられます。",
+      "platforms": {
+        "web": "https://worldmapper.org/region/"
+      }
+    },
+    {
+      "id": "placemark",
+      "title": "Placemark",
+      "url": "https://placemark.io/",
+      "hostname": "placemark.io",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "ブラウザーで地図データを編集",
+      "description": "地図を拡大して点を置いたり、線や面を描いたりできる地図エディターです。地物ごとの属性を表で確認し、地理データの形式を変えて書き出せます。",
+      "platforms": {
+        "web": "https://placemark.io/"
+      }
+    },
+    {
+      "id": "rammb-cira-slider",
+      "title": "RAMMB/CIRA SLIDER",
+      "url": "https://slider.cira.colostate.edu/",
+      "hostname": "slider.cira.colostate.edu",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "気象衛星の観測画像を時系列で再生",
+      "description": "気象衛星の画像を拡大して、雲の動きを連続再生やコマ送りで追えます。GOESやひまわりなどの衛星と観測範囲を選べます。",
+      "platforms": {
+        "web": "https://slider.cira.colostate.edu/"
       }
     }
   ]

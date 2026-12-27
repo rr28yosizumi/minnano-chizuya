@@ -8210,5 +8210,31 @@
     "date": "2026-12-25",
     "status": "unknown",
     "facts": []
+  },
+  {
+    "id": "placemark",
+    "urlHash": "63b9e0ec5036fbee89c4155dbeb741309052cf53fd2fb484065650d873bd7255",
+    "date": "2026-12-26",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maplibre",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://github.com/placemark/placemark"
+      },
+      {
+        "tag": "freeMap",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://github.com/placemark/placemark"
+      },
+      {
+        "tag": "osmData",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://www.placemark.io/"
+      }
+    ]
   }
 ]
