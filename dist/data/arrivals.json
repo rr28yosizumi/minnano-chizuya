@@ -1,5 +1,13 @@
 [
   {
+    "revision": "local-2026-12-27",
+    "ids": [
+      "imf-portwatch",
+      "omniatlas",
+      "noaa-aurora-forecast"
+    ]
+  },
+  {
     "revision": "local-2026-12-26",
     "ids": [
       "worldmapper-region",
