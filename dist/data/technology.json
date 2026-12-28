@@ -8250,5 +8250,98 @@
         "source": "https://portwatch.imf.org/"
       }
     ]
+  },
+  {
+    "id": "komoot-planner",
+    "urlHash": "d29d36eed7c6f0cbbb63b445fceef7c6a13967f04d3497428689dfb63f948fca",
+    "date": "2026-12-28",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maplibre",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.komoot.com/ja-jp/plan"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.komoot.com/ja-jp/plan"
+      },
+      {
+        "tag": "mapterhorn",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.komoot.com/ja-jp/plan"
+      }
+    ]
+  },
+  {
+    "id": "wheretaken",
+    "urlHash": "da502e726b911566b6e50c42f05ec4502af2fb600ef02ab8e38887d4ee6fe83b",
+    "date": "2026-12-28",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "mapkit",
+        "kind": "init",
+        "confidence": "confirmed",
+        "source": "https://wheretaken.com/game"
+      }
+    ]
+  },
+  {
+    "id": "nperf-japan-coverage",
+    "urlHash": "fe89a848be2d068960de7c5af31cc8f03f9e8cf206661fd1477c5bfcb8cfaaa5",
+    "date": "2026-12-28",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "leaflet",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.nperf.com/ja/map/JP/-/-/signal"
+      },
+      {
+        "tag": "arcData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.nperf.com/ja/map/JP/-/-/signal"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.nperf.com/ja/map/JP/-/-/signal"
+      }
+    ]
+  },
+  {
+    "id": "tropical-tidbits-models",
+    "urlHash": "b2b00abd079f647bd174ebc0d1f063ef2b9bf680d8f20e5584021d79e3f1bb70",
+    "date": "2026-12-28",
+    "status": "unknown",
+    "facts": []
+  },
+  {
+    "id": "purpleair-map",
+    "urlHash": "ac92c33f9469b61523a701acc6cf7f428bb3a126ab1ae710be87f31b7903b846",
+    "date": "2026-12-28",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maptiler",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://map.purpleair.com/"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://map.purpleair.com/"
+      }
+    ]
   }
 ]

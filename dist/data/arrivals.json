@@ -1,5 +1,15 @@
 [
   {
+    "revision": "local-2026-12-29",
+    "ids": [
+      "komoot-planner",
+      "wheretaken",
+      "nperf-japan-coverage",
+      "tropical-tidbits-models",
+      "purpleair-map"
+    ]
+  },
+  {
     "revision": "local-2026-12-27",
     "ids": [
       "imf-portwatch",
