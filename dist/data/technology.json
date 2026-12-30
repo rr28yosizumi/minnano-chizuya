@@ -8343,5 +8343,111 @@
         "source": "https://map.purpleair.com/"
       }
     ]
+  },
+  {
+    "id": "station-simulator",
+    "urlHash": "5999e7025d7a4c904708c2737181aeb40fbb34081cf6c817c5bfba3cd483e78a",
+    "date": "2026-12-29",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://station-simulator.jank0vic.com/"
+      },
+      {
+        "tag": "gsiData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://station-simulator.jank0vic.com/"
+      }
+    ]
+  },
+  {
+    "id": "your-city-in-3d",
+    "urlHash": "04f78249b59480db4d57a0c4d976aa11eda29ab719a3bb91de0e4cc59df48f45",
+    "date": "2026-12-29",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "three",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://projects.danimarin.dev/city"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://projects.danimarin.dev/city"
+      },
+      {
+        "tag": "freeMap",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://projects.danimarin.dev/city"
+      },
+      {
+        "tag": "mapterhorn",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://projects.danimarin.dev/city"
+      }
+    ]
+  },
+  {
+    "id": "marsgps",
+    "urlHash": "6abec3d5bcfacd0c1241c9639a09dcd1d92ae140818e5c2c89e167674d71864d",
+    "date": "2026-12-29",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "three",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://marsgps.org/"
+      }
+    ]
+  },
+  {
+    "id": "j-folklore",
+    "urlHash": "e4fc91fab28cb8be6c538e7087452dabd434a622b0b1c553a8383fd0117ee558",
+    "date": "2026-12-29",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "leaflet",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://j-folklore.com/about"
+      },
+      {
+        "tag": "osmData",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://j-folklore.com/about"
+      }
+    ]
+  },
+  {
+    "id": "hkd3d",
+    "urlHash": "8f80ebbf72a86aada858fe89de53ad864c5bcbc9733f05d33f5ba3257bcf4035",
+    "date": "2026-12-29",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://hkd3d.here/"
+      },
+      {
+        "tag": "gsiData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://hkd3d.here/"
+      }
+    ]
   }
 ]
