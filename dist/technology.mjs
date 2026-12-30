@@ -3,7 +3,7 @@ export const methods = {
   maplibre:"MapLibre GL JS", leaflet:"Leaflet", ol:"OpenLayers", cesium:"CesiumJS",
   mapbox:"Mapbox GL JS", google:"Google Maps JavaScript API", embed:"Google Maps Embed",
   arcgis:"ArcGIS Maps SDK for JS", deck:"deck.gl", d3:"D3", three:"Three.js",
-  navara:"Navara", rust:"Cesium-Rust（独自）",
+  mapkit:"Apple MapKit JS", navara:"Navara", rust:"Cesium-Rust（独自）",
 };
 export const services = {
   arcPlatform:"ArcGIS", wagmap:"自治体GIS（wagmap.jp）", alandis:"ALANDIS+", googlePlatform:"Google マップ",
@@ -11,6 +11,7 @@ export const services = {
 };
 export const sources = {
   osmData:"OpenStreetMap", gsiData:"地理院タイル", googleData:"Google マップ",
+  maptiler:"MapTiler", mapterhorn:"Mapterhorn", arcData:"ArcGIS（背景地図）",
   freeMap:"OpenFreeMap", plateauData:"PLATEAU",
 };
 export const states = {
@@ -20,7 +21,7 @@ export const licenses = {
   oss:"OSS", proprietary:"商用・独自規約", customCode:"独自実装", undecided:"区分不明",
 };
 export const reasons = {
-  author:"作者・公式の実装説明", init:"地図の初期化", frame:"地図の埋め込み",
+  credit:"地図上の提供元表記", author:"作者・公式の実装説明", init:"地図の初期化", frame:"地図の埋め込み",
   script:"ライブラリ参照", style:"専用スタイル参照", call:"初期化候補", tiles:"タイル参照",
   catalog:"収録時の資料", host:"掲載ホスト",
 };
@@ -31,7 +32,7 @@ const versions = {
 export function license(item) {
   if (item.tag === "mapbox") return item.version === "1.8.1" ? "oss" :
     item.version === "3.x" ? "proprietary" : "undecided";
-  if (["google","embed","arcgis"].includes(item.tag)) return "proprietary";
+  if (["google","embed","arcgis","mapkit"].includes(item.tag)) return "proprietary";
   return ["maplibre","leaflet","ol","cesium","deck","d3","three","navara","rust"].includes(item.tag)
     ? "oss" : "undecided";
 }
@@ -55,7 +56,7 @@ export function classification(row) {
         typeof f.kind !== "string" || !Object.hasOwn(reasons,f.kind) || !validSource(f.source) ||
         (f.version !== undefined && !versions[f.tag]?.includes(f.version)) ||
         !["confirmed","estimated"].includes(f.confidence) ||
-        (f.confidence === "confirmed" && !["author","init","frame"].includes(f.kind))) return empty;
+        (f.confidence === "confirmed" && !["author","init","frame","credit"].includes(f.kind))) return empty;
     seen.add(f.tag);
   }
   const renderers = row.facts.filter(f => Object.hasOwn(methods,f.tag));

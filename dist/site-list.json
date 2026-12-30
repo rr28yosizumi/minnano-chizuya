@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 905,
+  "count": 910,
   "entries": [
     {
       "id": "gsi",
@@ -10294,6 +10294,71 @@
       "description": "米国のNOAA宇宙天気予報センターが、オーロラの現れやすい範囲と強さを北極・南極を中心とした地図に示します。画像を再生して時間による変化を追えます。",
       "platforms": {
         "web": "https://www.spaceweather.gov/products/aurora-30-minute-forecast"
+      }
+    },
+    {
+      "id": "komoot-planner",
+      "title": "Komoot｜ルートプランナー",
+      "url": "https://www.komoot.com/ja-jp/plan",
+      "hostname": "www.komoot.com",
+      "category": "基本地図",
+      "region": "世界",
+      "type": "徒歩や自転車のコース作成",
+      "description": "出発地と目的地を選び、徒歩や自転車で通る道を地図に描けます。距離や所要時間、登りの合計を見ながらコースを検討できます。",
+      "platforms": {
+        "web": "https://www.komoot.com/ja-jp/plan"
+      }
+    },
+    {
+      "id": "wheretaken",
+      "title": "WhereTaken",
+      "url": "https://wheretaken.com/game",
+      "hostname": "wheretaken.com",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "写真の撮影地を当てる地図ゲーム",
+      "description": "街並みや風景の写真から撮影場所を推理し、世界地図にピンを置くゲームです。地図を広げて、候補の場所を見比べられます。",
+      "platforms": {
+        "web": "https://wheretaken.com/game"
+      }
+    },
+    {
+      "id": "nperf-japan-coverage",
+      "title": "nPerf｜日本のモバイル通信カバレッジ",
+      "url": "https://www.nperf.com/ja/map/JP/-/-/signal",
+      "hostname": "www.nperf.com",
+      "category": "インフラ・通信",
+      "region": "日本",
+      "type": "通信事業者別の携帯電話の電波地図",
+      "description": "日本の通信事業者を選ぶと、利用者の端末で測定された3G・4G・5Gなどの通信状況が色分けされます。地図を拡大して地域ごとの分布を比べられます。",
+      "platforms": {
+        "web": "https://www.nperf.com/ja/map/JP/-/-/signal"
+      }
+    },
+    {
+      "id": "tropical-tidbits-models",
+      "title": "Tropical Tidbits｜Forecast Models",
+      "url": "https://www.tropicaltidbits.com/analysis/models/",
+      "hostname": "www.tropicaltidbits.com",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "数値予報モデルの天気図を比較",
+      "description": "GFSやECMWFなどの予報モデルを選び、地域や予報時刻を切り替えて降水量や気圧の予報図を見比べられます。",
+      "platforms": {
+        "web": "https://www.tropicaltidbits.com/analysis/models/"
+      }
+    },
+    {
+      "id": "purpleair-map",
+      "title": "PurpleAir｜Real-Time Interactive Map",
+      "url": "https://map.purpleair.com/",
+      "hostname": "map.purpleair.com",
+      "category": "環境・衛星",
+      "region": "世界",
+      "type": "大気質センサーの観測分布",
+      "description": "各地のセンサーで観測したPM2.5などの分布を地図で見られます。平均時間や屋内センサーの表示を切り替え、地域ごとの傾向を比べられます。",
+      "platforms": {
+        "web": "https://map.purpleair.com/"
       }
     }
   ]

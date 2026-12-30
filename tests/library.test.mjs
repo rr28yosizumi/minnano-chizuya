@@ -143,3 +143,16 @@ test("one reviewed local asset must match the book and the preview", () => {
       "preview-gsi%2f.png", "preview-gsi.jpg?name=evil", "preview-gsi.webp.js", "preview-gsi.jpg/../x.png"])
     assert.equal(image([{...rights,file}],file), null);
 });
+
+test("背景地図・データ元と描画方式を別々に集計する", () => {
+  const item = id => ({technology:classification(technologies.find(t => t.id === id))});
+  const air = item("purpleair-map");
+  assert.equal(air.technology.state,"unknown");
+  assert.ok(matchesTech(air,"maptiler") && matchesTech(air,"osmData"));
+  assert.ok(!matchesTech(air,"mapbox"));
+  const signal = item("nperf-japan-coverage");
+  assert.ok(matchesTech(signal,"leaflet") && matchesTech(signal,"arcData"));
+  assert.ok(!matchesTech(signal,"arcgis"));
+  assert.ok(matchesTech(item("wheretaken"),"mapkit"));
+  assert.equal(license({tag:"mapkit"}),"proprietary");
+});

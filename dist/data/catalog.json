@@ -10860,6 +10860,66 @@
       "https://www.spaceweather.gov/products/aurora-30-minute-forecast",
       "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
       "NOAA NWS SWPC オーロラ 宇宙天気 太陽風 極域 OVATION 北半球 南半球"
+    ],
+    [
+      "komoot-planner",
+      "Komoot｜ルートプランナー",
+      "基本地図",
+      "世界",
+      "徒歩や自転車のコース作成",
+      "出発地と目的地を選び、徒歩や自転車で通る道を地図に描けます。距離や所要時間、登りの合計を見ながらコースを検討できます。",
+      "所要時間は目安です。道の状態や通行規制は現地で確認してください。機能により登録や購入が必要です。",
+      "https://www.komoot.com/ja-jp/plan",
+      "https://support.komoot.com/hc/en-us/articles/10163258809626-komoot-plans-Maps-and-Premium",
+      "komoot GmbH コムート ハイキング 登山 サイクリング 経路検索 徒歩 標高 OpenStreetMap"
+    ],
+    [
+      "wheretaken",
+      "WhereTaken",
+      "地図で遊ぶ",
+      "世界",
+      "写真の撮影地を当てる地図ゲーム",
+      "街並みや風景の写真から撮影場所を推理し、世界地図にピンを置くゲームです。地図を広げて、候補の場所を見比べられます。",
+      "英語のゲームで広告があります。回答の送信や採点は未確認です。",
+      "https://wheretaken.com/game",
+      "https://wheretaken.com/",
+      "Where Taken Teuteuf Games クイズ 写真 撮影地 場所当て 日替わり"
+    ],
+    [
+      "nperf-japan-coverage",
+      "nPerf｜日本のモバイル通信カバレッジ",
+      "インフラ・通信",
+      "日本",
+      "通信事業者別の携帯電話の電波地図",
+      "日本の通信事業者を選ぶと、利用者の端末で測定された3G・4G・5Gなどの通信状況が色分けされます。地図を拡大して地域ごとの分布を比べられます。",
+      "測定の少ない場所もあり、空白が圏外とは限りません。通信事業者が利用を保証するエリア図ではありません。",
+      "https://www.nperf.com/ja/map/JP/-/-/signal",
+      "https://www.nperf.com/en/terms-conditions",
+      "nPerf SAS 携帯電話 スマートフォン 電波 カバレッジ 通信エリア 3G 4G 5G LTE"
+    ],
+    [
+      "tropical-tidbits-models",
+      "Tropical Tidbits｜Forecast Models",
+      "気象・海洋",
+      "世界",
+      "数値予報モデルの天気図を比較",
+      "GFSやECMWFなどの予報モデルを選び、地域や予報時刻を切り替えて降水量や気圧の予報図を見比べられます。",
+      "切り替わるのは計算による予報画像です。実況や警報は各地の気象当局の発表を確認してください。",
+      "https://www.tropicaltidbits.com/analysis/models/",
+      "https://www.tropicaltidbits.com/about/",
+      "Tropical Tidbits Levi Cowan 数値予報 天気図 気象モデル 降水量 気圧 GFS ECMWF"
+    ],
+    [
+      "purpleair-map",
+      "PurpleAir｜Real-Time Interactive Map",
+      "環境・衛星",
+      "世界",
+      "大気質センサーの観測分布",
+      "各地のセンサーで観測したPM2.5などの分布を地図で見られます。平均時間や屋内センサーの表示を切り替え、地域ごとの傾向を比べられます。",
+      "観測点の密度には地域差があります。低価格センサーの測定値は湿度や設置環境の影響を受け、公的な観測値と異なる場合があります。",
+      "https://map.purpleair.com/",
+      "https://community.purpleair.com/t/what-is-the-purpleair-map/811",
+      "PurpleAir Inc 大気質 空気質 微小粒子状物質 PM2.5 AQI 空気汚染 センサー"
     ]
   ],
   "platforms": {
@@ -12105,6 +12165,21 @@
     },
     "noaa-aurora-forecast": {
       "web": "https://www.spaceweather.gov/products/aurora-30-minute-forecast"
+    },
+    "komoot-planner": {
+      "web": "https://www.komoot.com/ja-jp/plan"
+    },
+    "wheretaken": {
+      "web": "https://wheretaken.com/game"
+    },
+    "nperf-japan-coverage": {
+      "web": "https://www.nperf.com/ja/map/JP/-/-/signal"
+    },
+    "tropical-tidbits-models": {
+      "web": "https://www.tropicaltidbits.com/analysis/models/"
+    },
+    "purpleair-map": {
+      "web": "https://map.purpleair.com/"
     }
   }
 }
