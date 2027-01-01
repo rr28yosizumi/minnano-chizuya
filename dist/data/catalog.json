@@ -10920,6 +10920,66 @@
       "https://map.purpleair.com/",
       "https://community.purpleair.com/t/what-is-the-purpleair-map/811",
       "PurpleAir Inc 大気質 空気質 微小粒子状物質 PM2.5 AQI 空気汚染 センサー"
+    ],
+    [
+      "station-simulator",
+      "駅の発着シミュレーター",
+      "インフラ・通信",
+      "日本",
+      "列車が行き交う駅の立体模型",
+      "横浜や仙台などの駅を選び、列車の発着を上空やホームから眺められます。時刻を夕方に進めると、駅前の建物にも明かりがともります。",
+      "発車時刻は列車の本数や行先の割合から生成されます。鉄道会社の公式情報ではなく、現在位置の確認や乗換案内には使えません。",
+      "https://station-simulator.jank0vic.com/",
+      "https://station-simulator.jank0vic.com/licenses.txt",
+      "jank0vic 鉄道 駅 3D ジオラマ 横浜 仙台 発車標 ダイヤ 新幹線"
+    ],
+    [
+      "your-city-in-3d",
+      "Your city in 3D",
+      "街並み・3D",
+      "世界",
+      "街を切り取って作る立体模型",
+      "エッフェル塔の周りを広く切り取ると、街路や建物の並びが見えてきます。模型を回したり、雪景色と青写真を切り替えたりできます。",
+      "高さの記録がない建物には推定値が使われ、樹木は演出です。模型の再利用時は各データの利用条件を確認してください。",
+      "https://projects.danimarin.dev/city",
+      "https://projects.danimarin.dev/aviso-legal",
+      "Dani Marín Daniel Marín パリ エッフェル塔 都市 建物 ジオラマ OpenStreetMap Overture Maps"
+    ],
+    [
+      "marsgps",
+      "MarsGPS",
+      "宇宙",
+      "太陽系",
+      "火星の起伏と旅の道のり",
+      "クレーターを横切る道と、縁を回る道。標高断面と所要日数を見比べ、地表の視点からも道のりをたどれます。地表ビューにはThree.jsを使用しています。",
+      "経路と所要時間は地形や移動方法から計算した目安です。岩や空には演出があり、実際の探査計画には使えません。",
+      "https://marsgps.org/",
+      "https://marsgps.org/",
+      "Annas Rahman 火星 惑星 コロリョフ クレーター ローバー ルート 標高 3D"
+    ],
+    [
+      "j-folklore",
+      "日本伝承マップ",
+      "歴史・古地図",
+      "日本",
+      "土地に伝わる物語と出典",
+      "伝説や地名の由来など、話の種類を選んで各地の伝承を探せます。地図上の印から記事を開くと、物語のあらすじと出典を読めます。",
+      "地名や社寺名から推定した位置を含みます。印の形や色で位置の精度を確かめてください。同じ場所に複数の伝承がある場合もあります。",
+      "https://j-folklore.com/map",
+      "https://j-folklore.com/about",
+      "富岡蒼介 伝説 民話 民俗 怪談 地名由来 盛岡 三ツ石神社"
+    ],
+    [
+      "hkd3d",
+      "HKD3D",
+      "街並み・3D",
+      "日本",
+      "函館の風景を立体で眺める",
+      "雪に覆われた函館周辺を斜め上から見渡せます。地図をドラッグして、立体交差の曲線や建物の並びを追ってみましょう。",
+      "地形や気象の情報は景観表現のために加工されています。現在の積雪や道路状況の確認には使えません。",
+      "https://hkd3d.here/",
+      "https://hkd3d.here/",
+      "peruki 北海道 函館 道南 雪景色 道路 立体交差 3D 景観"
     ]
   ],
   "platforms": {
@@ -12180,6 +12240,22 @@
     },
     "purpleair-map": {
       "web": "https://map.purpleair.com/"
+    },
+    "station-simulator": {
+      "web": "https://station-simulator.jank0vic.com/"
+    },
+    "your-city-in-3d": {
+      "web": "https://projects.danimarin.dev/city"
+    },
+    "marsgps": {
+      "web": "https://marsgps.org/",
+      "ios": "https://apps.apple.com/jp/app/marsgps/id6830417255"
+    },
+    "j-folklore": {
+      "web": "https://j-folklore.com/map"
+    },
+    "hkd3d": {
+      "web": "https://hkd3d.here/"
     }
   }
 }

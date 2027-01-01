@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 910,
+  "count": 915,
   "entries": [
     {
       "id": "gsi",
@@ -10359,6 +10359,72 @@
       "description": "各地のセンサーで観測したPM2.5などの分布を地図で見られます。平均時間や屋内センサーの表示を切り替え、地域ごとの傾向を比べられます。",
       "platforms": {
         "web": "https://map.purpleair.com/"
+      }
+    },
+    {
+      "id": "station-simulator",
+      "title": "駅の発着シミュレーター",
+      "url": "https://station-simulator.jank0vic.com/",
+      "hostname": "station-simulator.jank0vic.com",
+      "category": "インフラ・通信",
+      "region": "日本",
+      "type": "列車が行き交う駅の立体模型",
+      "description": "横浜や仙台などの駅を選び、列車の発着を上空やホームから眺められます。時刻を夕方に進めると、駅前の建物にも明かりがともります。",
+      "platforms": {
+        "web": "https://station-simulator.jank0vic.com/"
+      }
+    },
+    {
+      "id": "your-city-in-3d",
+      "title": "Your city in 3D",
+      "url": "https://projects.danimarin.dev/city",
+      "hostname": "projects.danimarin.dev",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "街を切り取って作る立体模型",
+      "description": "エッフェル塔の周りを広く切り取ると、街路や建物の並びが見えてきます。模型を回したり、雪景色と青写真を切り替えたりできます。",
+      "platforms": {
+        "web": "https://projects.danimarin.dev/city"
+      }
+    },
+    {
+      "id": "marsgps",
+      "title": "MarsGPS",
+      "url": "https://marsgps.org/",
+      "hostname": "marsgps.org",
+      "category": "宇宙",
+      "region": "太陽系",
+      "type": "火星の起伏と旅の道のり",
+      "description": "クレーターを横切る道と、縁を回る道。標高断面と所要日数を見比べ、地表の視点からも道のりをたどれます。地表ビューにはThree.jsを使用しています。",
+      "platforms": {
+        "web": "https://marsgps.org/",
+        "ios": "https://apps.apple.com/jp/app/marsgps/id6830417255"
+      }
+    },
+    {
+      "id": "j-folklore",
+      "title": "日本伝承マップ",
+      "url": "https://j-folklore.com/map",
+      "hostname": "j-folklore.com",
+      "category": "歴史・古地図",
+      "region": "日本",
+      "type": "土地に伝わる物語と出典",
+      "description": "伝説や地名の由来など、話の種類を選んで各地の伝承を探せます。地図上の印から記事を開くと、物語のあらすじと出典を読めます。",
+      "platforms": {
+        "web": "https://j-folklore.com/map"
+      }
+    },
+    {
+      "id": "hkd3d",
+      "title": "HKD3D",
+      "url": "https://hkd3d.here/",
+      "hostname": "hkd3d.here",
+      "category": "街並み・3D",
+      "region": "日本",
+      "type": "函館の風景を立体で眺める",
+      "description": "雪に覆われた函館周辺を斜め上から見渡せます。地図をドラッグして、立体交差の曲線や建物の並びを追ってみましょう。",
+      "platforms": {
+        "web": "https://hkd3d.here/"
       }
     }
   ]

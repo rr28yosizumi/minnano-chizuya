@@ -1,5 +1,15 @@
 [
   {
+    "revision": "local-2026-12-31",
+    "ids": [
+      "station-simulator",
+      "your-city-in-3d",
+      "marsgps",
+      "j-folklore",
+      "hkd3d"
+    ]
+  },
+  {
     "revision": "local-2026-12-29",
     "ids": [
       "komoot-planner",
