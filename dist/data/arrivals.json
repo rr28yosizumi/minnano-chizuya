@@ -1,5 +1,13 @@
 [
   {
+    "revision": "local-2027-01-01",
+    "ids": [
+      "tembrica-eclipse-tracker",
+      "globaltraffic-earth",
+      "viabundus"
+    ]
+  },
+  {
     "revision": "local-2026-12-31",
     "ids": [
       "station-simulator",
