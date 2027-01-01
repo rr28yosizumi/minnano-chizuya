@@ -10980,6 +10980,42 @@
       "https://hkd3d.here/",
       "https://hkd3d.here/",
       "peruki 北海道 函館 道南 雪景色 道路 立体交差 3D 景観"
+    ],
+    [
+      "tembrica-eclipse-tracker",
+      "Tembrica Eclipse Tracker",
+      "宇宙",
+      "世界",
+      "日食の経路と地点ごとの見え方",
+      "日食の皆既帯を地図上でたどり、観測地点を選ぶとその場所での食の時刻や欠け方を比較できます。",
+      "表示は天文計算による予測です。天候や実際の観測状況を示すものではありません。",
+      "https://tembrica.com/en/eclipse-tracker",
+      "https://tembrica.com/en/eclipse-tracker",
+      "日食 月食 皆既日食 天文 観測 太陽 月 Leaflet"
+    ],
+    [
+      "globaltraffic-earth",
+      "globaltraffic.earth",
+      "地理・シミュレーション",
+      "世界",
+      "世界の貿易を地球儀で比較",
+      "1995〜2024年の国際貿易を品目や年ごとに切り替えて、地球儀上の流れから地域間のつながりを眺められます。",
+      "年次の貿易統計と推定経路を用いた可視化です。実際の船・航空機の現在位置や個別の輸送記録ではありません。",
+      "https://globaltraffic.earth/",
+      "https://globaltraffic.earth/",
+      "Gabriel Maglia CEPII BACI 貿易 経済 物流 統計 3D Three.js"
+    ],
+    [
+      "viabundus",
+      "Viabundus",
+      "歴史・古地図",
+      "世界",
+      "中世の交易路から旅程を計算",
+      "1350〜1650年の北ヨーロッパの陸路・水路を復元した地図で、年代を指定して町の間の経路や所要時間を比較できます。",
+      "歴史資料にもとづく復元モデルの推定値です。当時の実測記録や現代の旅行案内ではありません。",
+      "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php",
+      "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/info.php",
+      "中世 近世 歴史 交易 街道 水路 定期市 路線 ゲッティンゲン大学 Leaflet"
     ]
   ],
   "platforms": {
@@ -12256,6 +12292,15 @@
     },
     "hkd3d": {
       "web": "https://hkd3d.here/"
+    },
+    "tembrica-eclipse-tracker": {
+      "web": "https://tembrica.com/en/eclipse-tracker"
+    },
+    "globaltraffic-earth": {
+      "web": "https://globaltraffic.earth/"
+    },
+    "viabundus": {
+      "web": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php"
     }
   }
 }

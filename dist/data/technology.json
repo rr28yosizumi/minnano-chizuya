@@ -8449,5 +8449,53 @@
         "source": "https://hkd3d.here/"
       }
     ]
+  },
+  {
+    "id": "tembrica-eclipse-tracker",
+    "urlHash": "486a52cba65b58530ee4aebe1c34035e16373726fbbd77d14131b7e49fdf421f",
+    "date": "2027-01-01",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "leaflet",
+        "kind": "script",
+        "confidence": "estimated",
+        "source": "https://tembrica.com/en/eclipse-tracker"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://tembrica.com/en/eclipse-tracker"
+      }
+    ]
+  },
+  {
+    "id": "globaltraffic-earth",
+    "urlHash": "cccbedd62eb17e634a112db2ba6743ac449acbfe483817fad832e9acbab7b745",
+    "date": "2027-01-01",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "three",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://globaltraffic.earth/"
+      }
+    ]
+  },
+  {
+    "id": "viabundus",
+    "urlHash": "abfd7a40562f1f778570bb94ca309d331684e70bb79265a2cec861c99ddd1b66",
+    "date": "2027-01-01",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "leaflet",
+        "kind": "script",
+        "confidence": "estimated",
+        "source": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php"
+      }
+    ]
   }
 ]

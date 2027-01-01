@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 915,
+  "count": 918,
   "entries": [
     {
       "id": "gsi",
@@ -10425,6 +10425,45 @@
       "description": "雪に覆われた函館周辺を斜め上から見渡せます。地図をドラッグして、立体交差の曲線や建物の並びを追ってみましょう。",
       "platforms": {
         "web": "https://hkd3d.here/"
+      }
+    },
+    {
+      "id": "tembrica-eclipse-tracker",
+      "title": "Tembrica Eclipse Tracker",
+      "url": "https://tembrica.com/en/eclipse-tracker",
+      "hostname": "tembrica.com",
+      "category": "宇宙",
+      "region": "世界",
+      "type": "日食の経路と地点ごとの見え方",
+      "description": "日食の皆既帯を地図上でたどり、観測地点を選ぶとその場所での食の時刻や欠け方を比較できます。",
+      "platforms": {
+        "web": "https://tembrica.com/en/eclipse-tracker"
+      }
+    },
+    {
+      "id": "globaltraffic-earth",
+      "title": "globaltraffic.earth",
+      "url": "https://globaltraffic.earth/",
+      "hostname": "globaltraffic.earth",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "世界の貿易を地球儀で比較",
+      "description": "1995〜2024年の国際貿易を品目や年ごとに切り替えて、地球儀上の流れから地域間のつながりを眺められます。",
+      "platforms": {
+        "web": "https://globaltraffic.earth/"
+      }
+    },
+    {
+      "id": "viabundus",
+      "title": "Viabundus",
+      "url": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php",
+      "hostname": "www.landesgeschichte.uni-goettingen.de",
+      "category": "歴史・古地図",
+      "region": "世界",
+      "type": "中世の交易路から旅程を計算",
+      "description": "1350〜1650年の北ヨーロッパの陸路・水路を復元した地図で、年代を指定して町の間の経路や所要時間を比較できます。",
+      "platforms": {
+        "web": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php"
       }
     }
   ]
