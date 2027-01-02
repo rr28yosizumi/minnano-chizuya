@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 935,
+  "count": 938,
   "entries": [
     {
       "id": "gsi",
@@ -10685,6 +10685,45 @@
       "description": "駅や広場の名前を入力すると、近くの通りを写したパノラマが開きます。小さな地図で道の向きを確かめながら、周囲を見渡せます。",
       "platforms": {
         "web": "https://www.instantstreetview.com/"
+      }
+    },
+    {
+      "id": "wundermap",
+      "title": "WunderMap",
+      "url": "https://www.wunderground.com/wundermap",
+      "hostname": "www.wunderground.com",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "観測所の気温と風を地図で見る",
+      "description": "観測所の表示で気温や風を選び、街から周辺の地域へ地図を広げてみましょう。レーダーを重ねると、雨の様子を調べる時間軸も開きます。",
+      "platforms": {
+        "web": "https://www.wunderground.com/wundermap"
+      }
+    },
+    {
+      "id": "amsterdam-3d",
+      "title": "3D Amsterdam",
+      "url": "https://3d.amsterdam.nl/",
+      "hostname": "3d.amsterdam.nl",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "立体模型で眺めるアムステルダム南東部",
+      "description": "建物に近づいたり少し離れたりして、中庭を囲む棟の形を見渡せます。画面左のレイヤー一覧には、南東部の開発計画や樹木の項目もあります。",
+      "platforms": {
+        "web": "https://3d.amsterdam.nl/"
+      }
+    },
+    {
+      "id": "maptap",
+      "title": "MapTap",
+      "url": "https://maptap.gg/",
+      "hostname": "maptap.gg",
+      "category": "地図で遊ぶ",
+      "region": "世界",
+      "type": "地球儀を回してお題の場所を探す",
+      "description": "地名を手がかりに地球儀を拡大し、ここだと思う場所をタップ。正解までの距離が分かります。初めてならニューヨークの練習問題から試せます。",
+      "platforms": {
+        "web": "https://maptap.gg/"
       }
     }
   ]

@@ -2,6 +2,14 @@
   {
     "revision": "local-2027-01-02",
     "ids": [
+      "wundermap",
+      "amsterdam-3d",
+      "maptap"
+    ]
+  },
+  {
+    "revision": "local-2027-01-02",
+    "ids": [
       "atlas-trade-geomap",
       "global-mangrove-watch",
       "ride-with-gps-planner",

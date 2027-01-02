@@ -8816,5 +8816,45 @@
         "source": "https://www.instantstreetview.com/"
       }
     ]
+  },
+  {
+    "id": "wundermap",
+    "urlHash": "7970094c7c0d313a2edf70f0a2811bdc878953dc3c8948f1b2f740651d677ebc",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "mapbox",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://www.wunderground.com/wundermap"
+      },
+      {
+        "tag": "mapboxPlatform",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.wunderground.com/wundermap"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.wunderground.com/wundermap"
+      }
+    ]
+  },
+  {
+    "id": "amsterdam-3d",
+    "urlHash": "a136032370501f3460765b225dbeee754f6f9ce9cc1903c6a4c506861cfe09e5",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": []
+  },
+  {
+    "id": "maptap",
+    "urlHash": "243937ec38d7b306bb6dccf8f604869b26ddd617809bc32b69fb9d43d5fd2500",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": []
   }
 ]
