@@ -11220,6 +11220,42 @@
       "https://www.instantstreetview.com/",
       "https://www.instantstreetview.com/terms.html",
       "MapInvent Ltd Google ストリートビュー 街路写真 パノラマ"
+    ],
+    [
+      "wundermap",
+      "WunderMap",
+      "気象・海洋",
+      "世界",
+      "観測所の気温と風を地図で見る",
+      "観測所の表示で気温や風を選び、街から周辺の地域へ地図を広げてみましょう。レーダーを重ねると、雨の様子を調べる時間軸も開きます。",
+      "観測地点の密度やレーダーの範囲は地域によって異なります。一部機能は有料です。防災の判断には公的機関の最新情報を確認してください。",
+      "https://www.wunderground.com/wundermap",
+      "https://trust.weather.com/privacy/terms-of-use",
+      "Weather Underground The Weather Company 気象 観測所 気温 風 雨雲 レーダー"
+    ],
+    [
+      "amsterdam-3d",
+      "3D Amsterdam",
+      "街並み・3D",
+      "世界",
+      "立体模型で眺めるアムステルダム南東部",
+      "建物に近づいたり少し離れたりして、中庭を囲む棟の形を見渡せます。画面左のレイヤー一覧には、南東部の開発計画や樹木の項目もあります。",
+      "計画中の建物を含むため、現地の街並みと異なる場合があります。パソコン向けで、環境によっては立体表示の読み込みに時間がかかります。",
+      "https://3d.amsterdam.nl/",
+      "https://github.com/Amsterdam/3DAmsterdam",
+      "Gemeente Amsterdam Netherlands3D オランダ アムステルダム デジタルツイン 都市模型"
+    ],
+    [
+      "maptap",
+      "MapTap",
+      "地図で遊ぶ",
+      "世界",
+      "地球儀を回してお題の場所を探す",
+      "地名を手がかりに地球儀を拡大し、ここだと思う場所をタップ。正解までの距離が分かります。初めてならニューヨークの練習問題から試せます。",
+      "英語の地理クイズです。立体表示に対応したブラウザーが必要です。練習メニューの一部ではログインを求められます。",
+      "https://maptap.gg/",
+      "https://maptap.gg/terms.html",
+      "MapTap Inc. 地理クイズ 地球儀 地名 ゲーム"
     ]
   ],
   "platforms": {
@@ -12556,6 +12592,15 @@
     },
     "instant-street-view": {
       "web": "https://www.instantstreetview.com/"
+    },
+    "wundermap": {
+      "web": "https://www.wunderground.com/wundermap"
+    },
+    "amsterdam-3d": {
+      "web": "https://3d.amsterdam.nl/"
+    },
+    "maptap": {
+      "web": "https://maptap.gg/"
     }
   }
 }
