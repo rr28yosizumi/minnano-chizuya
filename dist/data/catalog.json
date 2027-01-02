@@ -11172,6 +11172,54 @@
       "https://www.atlascope.org/",
       "https://www.leventhalmap.org/projects/digital-projects/atlascope/faq/",
       "Boston Public Library Norman B. Leventhal Map & Education Center アメリカ マサチューセッツ州 ボストン 都市地図 古地図 地図帳 街区"
+    ],
+    [
+      "atlas-trade-geomap",
+      "The Atlas of Economic Complexity｜Geo Map",
+      "地理・シミュレーション",
+      "世界",
+      "輸出先を国ごとの色で読み解く",
+      "ブラジルからどの国へ、どれだけの商品が渡ったのでしょう。輸出先を色分けした世界地図で、年を切り替えながら貿易額を比べられます。",
+      "年ごとに集計した貿易統計です。個々の貨物が通った道筋や現在地は分かりません。",
+      "https://atlas.hks.harvard.edu/explore/geomap",
+      "https://atlas.hks.harvard.edu/about",
+      "Harvard Growth Lab ハーバード大学 経済 貿易 統計 輸出 輸入"
+    ],
+    [
+      "global-mangrove-watch",
+      "Global Mangrove Watch",
+      "環境・衛星",
+      "世界",
+      "海岸に沿ってマングローブを探す",
+      "衛星観測から推定したマングローブの分布を世界地図に重ねます。海岸の曲がり角を目印に、1996年と2020年の森の広がりを見比べてみましょう。",
+      "選べる観測年は限られます。衛星画像の解像度や判別の誤差があり、現地の植生とずれることがあります。",
+      "https://www.globalmangrovewatch.org/",
+      "https://www.globalmangrovewatch.org/privacy-notice",
+      "The Nature Conservancy Wetlands International Aberystwyth University soloEO 湿地 マングローブ 森林 衛星"
+    ],
+    [
+      "ride-with-gps-planner",
+      "Ride with GPS Route Planner",
+      "基本地図",
+      "世界",
+      "自転車の道順と坂の形を見比べる",
+      "出発点を決めて通りたい道をクリックすると、地図に自転車のルートが引かれます。標高グラフを見ながら、上り坂がどこにあるか探せます。",
+      "距離や標高差は目安です。通行規制や路面の状態は現地で確かめてください。保存や一部の機能には利用条件があります。",
+      "https://ridewithgps.com/routes/new",
+      "https://ridewithgps.com/route-planner",
+      "Ride with GPS サイクリング 自転車 経路 標高 ルート作成"
+    ],
+    [
+      "instant-street-view",
+      "Instant Street View",
+      "街並み・3D",
+      "世界",
+      "地名から街角のパノラマを開く",
+      "駅や広場の名前を入力すると、近くの通りを写したパノラマが開きます。小さな地図で道の向きを確かめながら、周囲を見渡せます。",
+      "Googleの写真は場所によって撮影時期が異なります。検索した地点から離れた場所が映ることや、写真のない地域もあります。",
+      "https://www.instantstreetview.com/",
+      "https://www.instantstreetview.com/terms.html",
+      "MapInvent Ltd Google ストリートビュー 街路写真 パノラマ"
     ]
   ],
   "platforms": {
@@ -12496,6 +12544,18 @@
     },
     "atlascope-boston": {
       "web": "https://www.atlascope.org/"
+    },
+    "atlas-trade-geomap": {
+      "web": "https://atlas.hks.harvard.edu/explore/geomap"
+    },
+    "global-mangrove-watch": {
+      "web": "https://www.globalmangrovewatch.org/"
+    },
+    "ride-with-gps-planner": {
+      "web": "https://ridewithgps.com/routes/new"
+    },
+    "instant-street-view": {
+      "web": "https://www.instantstreetview.com/"
     }
   }
 }

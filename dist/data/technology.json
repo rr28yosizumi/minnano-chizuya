@@ -8700,5 +8700,121 @@
         "source": "https://github.com/bplmaps/atlascope-v2/blob/main/package.json"
       }
     ]
+  },
+  {
+    "id": "atlas-trade-geomap",
+    "urlHash": "27275350cd36f2bdcbec4be4819168c228a79cd567d525bab49e708736e1dcdc",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "mapbox",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://atlas.hks.harvard.edu/explore/geomap"
+      },
+      {
+        "tag": "mapboxPlatform",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://atlas.hks.harvard.edu/explore/geomap"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://atlas.hks.harvard.edu/explore/geomap"
+      }
+    ]
+  },
+  {
+    "id": "global-mangrove-watch",
+    "urlHash": "0173c410fa765fe5afcc94e931e98e4083166a69cacc450e9649c79a62810a78",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "mapbox",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://www.globalmangrovewatch.org/"
+      },
+      {
+        "tag": "mapboxPlatform",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.globalmangrovewatch.org/"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.globalmangrovewatch.org/"
+      }
+    ]
+  },
+  {
+    "id": "ride-with-gps-planner",
+    "urlHash": "9a6ac207f97c24587ebc25083e7087a2b9b8542d7ab9652c0f8dcdfc800a6a23",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maplibre",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://ridewithgps.com/routes/new"
+      },
+      {
+        "tag": "google",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://ridewithgps.com/routes/new"
+      },
+      {
+        "tag": "maptiler",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://ridewithgps.com/routes/new"
+      },
+      {
+        "tag": "mapterhorn",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://ridewithgps.com/routes/new"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://ridewithgps.com/routes/new"
+      },
+      {
+        "tag": "googleData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://ridewithgps.com/routes/new"
+      }
+    ]
+  },
+  {
+    "id": "instant-street-view",
+    "urlHash": "4187c14fd3c978ee797f18111cff2d381f2ed5b8b98f9e7e813e366dfe84914d",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "google",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://www.instantstreetview.com/"
+      },
+      {
+        "tag": "googleData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.instantstreetview.com/"
+      }
+    ]
   }
 ]
