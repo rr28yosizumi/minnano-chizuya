@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 931,
+  "count": 935,
   "entries": [
     {
       "id": "gsi",
@@ -10633,6 +10633,58 @@
       "description": "ボストン公共図書館の周辺から、同じ通りの古地図を年代順にめくれます。1874年と1902年の地図を切り替えて、建物の輪郭や通りの変化を探してみましょう。",
       "platforms": {
         "web": "https://www.atlascope.org/"
+      }
+    },
+    {
+      "id": "atlas-trade-geomap",
+      "title": "The Atlas of Economic Complexity｜Geo Map",
+      "url": "https://atlas.hks.harvard.edu/explore/geomap",
+      "hostname": "atlas.hks.harvard.edu",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "輸出先を国ごとの色で読み解く",
+      "description": "ブラジルからどの国へ、どれだけの商品が渡ったのでしょう。輸出先を色分けした世界地図で、年を切り替えながら貿易額を比べられます。",
+      "platforms": {
+        "web": "https://atlas.hks.harvard.edu/explore/geomap"
+      }
+    },
+    {
+      "id": "global-mangrove-watch",
+      "title": "Global Mangrove Watch",
+      "url": "https://www.globalmangrovewatch.org/",
+      "hostname": "www.globalmangrovewatch.org",
+      "category": "環境・衛星",
+      "region": "世界",
+      "type": "海岸に沿ってマングローブを探す",
+      "description": "衛星観測から推定したマングローブの分布を世界地図に重ねます。海岸の曲がり角を目印に、1996年と2020年の森の広がりを見比べてみましょう。",
+      "platforms": {
+        "web": "https://www.globalmangrovewatch.org/"
+      }
+    },
+    {
+      "id": "ride-with-gps-planner",
+      "title": "Ride with GPS Route Planner",
+      "url": "https://ridewithgps.com/routes/new",
+      "hostname": "ridewithgps.com",
+      "category": "基本地図",
+      "region": "世界",
+      "type": "自転車の道順と坂の形を見比べる",
+      "description": "出発点を決めて通りたい道をクリックすると、地図に自転車のルートが引かれます。標高グラフを見ながら、上り坂がどこにあるか探せます。",
+      "platforms": {
+        "web": "https://ridewithgps.com/routes/new"
+      }
+    },
+    {
+      "id": "instant-street-view",
+      "title": "Instant Street View",
+      "url": "https://www.instantstreetview.com/",
+      "hostname": "www.instantstreetview.com",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "地名から街角のパノラマを開く",
+      "description": "駅や広場の名前を入力すると、近くの通りを写したパノラマが開きます。小さな地図で道の向きを確かめながら、周囲を見渡せます。",
+      "platforms": {
+        "web": "https://www.instantstreetview.com/"
       }
     }
   ]

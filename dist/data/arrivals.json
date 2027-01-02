@@ -2,6 +2,15 @@
   {
     "revision": "local-2027-01-02",
     "ids": [
+      "atlas-trade-geomap",
+      "global-mangrove-watch",
+      "ride-with-gps-planner",
+      "instant-street-view"
+    ]
+  },
+  {
+    "revision": "local-2027-01-02",
+    "ids": [
       "theskylive-planetarium",
       "atlascope-boston"
     ]
