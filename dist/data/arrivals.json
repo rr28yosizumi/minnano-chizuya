@@ -1,5 +1,11 @@
 [
   {
+    "revision": "local-2027-01-03",
+    "ids": [
+      "buenos-aires-transporte"
+    ]
+  },
+  {
     "revision": "local-2027-01-02",
     "ids": [
       "wundermap",
