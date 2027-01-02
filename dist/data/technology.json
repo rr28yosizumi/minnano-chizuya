@@ -8672,5 +8672,33 @@
         "source": "https://graphhopper.com/maps/"
       }
     ]
+  },
+  {
+    "id": "theskylive-planetarium",
+    "urlHash": "de3bedafd68340ad57283d54cb82c6672c0ad19b026ce9befaea10f547bf2683",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "three",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://theskylive.com/about"
+      }
+    ]
+  },
+  {
+    "id": "atlascope-boston",
+    "urlHash": "9ee0ae987b8386e86a4f2feca4c8b927ec53c1b807de6f236170d54c0d3df6c6",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "ol",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://github.com/bplmaps/atlascope-v2/blob/main/package.json"
+      }
+    ]
   }
 ]
