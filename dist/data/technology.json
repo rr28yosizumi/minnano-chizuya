@@ -8638,5 +8638,39 @@
         "source": "https://hashirio.jp/hakone/103/run/6/0/"
       }
     ]
+  },
+  {
+    "id": "peakvisor-hiking-map",
+    "urlHash": "741d0eb1bec6aac8bdcb74c74ab6861774a0b93ecc63ea2619bb9e8255aae43c",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maplibre",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://peakvisor.com/hiking-map"
+      }
+    ]
+  },
+  {
+    "id": "graphhopper-maps",
+    "urlHash": "0d8752eaf5a198ba07d47cdaca705cf0cf050234700b87eb15f83ca08692191b",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "ol",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://github.com/graphhopper/graphhopper-maps"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://graphhopper.com/maps/"
+      }
+    ]
   }
 ]

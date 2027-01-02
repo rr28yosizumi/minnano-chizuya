@@ -2,6 +2,13 @@
   {
     "revision": "local-2027-01-02",
     "ids": [
+      "peakvisor-hiking-map",
+      "graphhopper-maps"
+    ]
+  },
+  {
+    "revision": "local-2027-01-02",
+    "ids": [
       "streetvivo-tokyo",
       "history-in-maps",
       "aerosols-in-motion",

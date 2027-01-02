@@ -11124,6 +11124,30 @@
       "https://hashirio.jp/hakone/103/course/",
       "https://www.hakone-ekiden.jp/course/",
       "箱根駅伝 第103回 往路 復路 小田原 芦ノ湖 標高 勾配 高低差 3D 試走"
+    ],
+    [
+      "peakvisor-hiking-map",
+      "PeakVisor｜Hiking Map",
+      "街並み・3D",
+      "世界",
+      "山の名前と尾根を立体でたどる",
+      "平面の地図で見つけた山を、斜め上から眺めてみましょう。山名と標高を目印に、尾根の連なりや谷の深さを見比べられます。",
+      "地形や登山道の表示だけでは通行の可否や安全性は判断できません。登山前に現地の最新情報と気象条件を確認してください。",
+      "https://peakvisor.com/hiking-map",
+      "https://peakvisor.com/en/terms.html",
+      "Routes Software SRL ピークビザー 登山 山岳 地形 山頂 標高 登山道 3D ハイキング"
+    ],
+    [
+      "graphhopper-maps",
+      "GraphHopper Maps",
+      "地図づくり・開発",
+      "世界",
+      "移動手段で変わる経路を比べる",
+      "同じ出発地と目的地で、徒歩から自転車に切り替えるとどの道が選ばれるでしょう。経路の候補ごとに距離や所要時間、登りと下りの合計を比較できます。",
+      "OpenStreetMapを使った経路計算です。所要時間や高低差は目安です。実際に通れるかどうかは現地の標識や規制を確認してください。",
+      "https://graphhopper.com/maps/",
+      "https://www.graphhopper.com/maps-route-planner/",
+      "GraphHopper GmbH ルート検索 経路探索 ルーティング 開発 徒歩 自転車 自動車 標高 OpenStreetMap OSS"
     ]
   ],
   "platforms": {
@@ -12436,6 +12460,12 @@
     },
     "hashirio-hakone-103": {
       "web": "https://hashirio.jp/hakone/103/course/"
+    },
+    "peakvisor-hiking-map": {
+      "web": "https://peakvisor.com/hiking-map"
+    },
+    "graphhopper-maps": {
+      "web": "https://graphhopper.com/maps/"
     }
   }
 }
