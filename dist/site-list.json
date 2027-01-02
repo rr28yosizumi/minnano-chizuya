@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 927,
+  "count": 929,
   "entries": [
     {
       "id": "gsi",
@@ -10581,6 +10581,32 @@
       "description": "小田原から芦ノ湖へ向かう5区と、逆方向に走る6区。高低図をなぞって気になる坂へ移り、選手目線の立体風景と地図を切り替えられます。",
       "platforms": {
         "web": "https://hashirio.jp/hakone/103/course/"
+      }
+    },
+    {
+      "id": "peakvisor-hiking-map",
+      "title": "PeakVisor｜Hiking Map",
+      "url": "https://peakvisor.com/hiking-map",
+      "hostname": "peakvisor.com",
+      "category": "街並み・3D",
+      "region": "世界",
+      "type": "山の名前と尾根を立体でたどる",
+      "description": "平面の地図で見つけた山を、斜め上から眺めてみましょう。山名と標高を目印に、尾根の連なりや谷の深さを見比べられます。",
+      "platforms": {
+        "web": "https://peakvisor.com/hiking-map"
+      }
+    },
+    {
+      "id": "graphhopper-maps",
+      "title": "GraphHopper Maps",
+      "url": "https://graphhopper.com/maps/",
+      "hostname": "graphhopper.com",
+      "category": "地図づくり・開発",
+      "region": "世界",
+      "type": "移動手段で変わる経路を比べる",
+      "description": "同じ出発地と目的地で、徒歩から自転車に切り替えるとどの道が選ばれるでしょう。経路の候補ごとに距離や所要時間、登りと下りの合計を比較できます。",
+      "platforms": {
+        "web": "https://graphhopper.com/maps/"
       }
     }
   ]
