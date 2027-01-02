@@ -8577,5 +8577,66 @@
         "source": "https://gpsjam.org/"
       }
     ]
+  },
+  {
+    "id": "streetvivo-tokyo",
+    "urlHash": "994567ca21353db2abfde9e7aa26496e0d67b68b2c6e571a981513a8259f5a10",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://streetvivo.com/tokyo"
+      }
+    ]
+  },
+  {
+    "id": "history-in-maps",
+    "urlHash": "eca672e9228d9f3f63a5351572446960a3ef4ae859505c798dc5f2291e93f367",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maplibre",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://historyinmaps.org/"
+      }
+    ]
+  },
+  {
+    "id": "aerosols-in-motion",
+    "urlHash": "7f59a0c9b196ac1a61334773c01e4959461fc5617f046d98845b4e76c5a110ce",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": []
+  },
+  {
+    "id": "hashirio-hakone-103",
+    "urlHash": "b6b2cab0a9f8393f7eba45db213fe40227ba6f5567660b68d8bdff23872d9ace",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "three",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://hashirio.jp/hakone/103/run/6/0/"
+      },
+      {
+        "tag": "maplibre",
+        "kind": "catalog",
+        "confidence": "estimated",
+        "source": "https://hashirio.jp/hakone/103/run/6/0/"
+      },
+      {
+        "tag": "gsiData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://hashirio.jp/hakone/103/run/6/0/"
+      }
+    ]
   }
 ]
