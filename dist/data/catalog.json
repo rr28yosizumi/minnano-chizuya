@@ -11148,6 +11148,30 @@
       "https://graphhopper.com/maps/",
       "https://www.graphhopper.com/maps-route-planner/",
       "GraphHopper GmbH ルート検索 経路探索 ルーティング 開発 徒歩 自転車 自動車 標高 OpenStreetMap OSS"
+    ],
+    [
+      "theskylive-planetarium",
+      "TheSkyLive｜Star Maps",
+      "宇宙",
+      "世界",
+      "星座の線をたどる夜空の地図",
+      "星図をドラッグして、明るい星を結ぶ星座の線をたどれます。気になる星のまわりを拡大して、近くの星の名前や並びを確かめてみましょう。",
+      "星の見える方向は観測地と日時で変わります。星図は計算による表示で、雲や街明かりによる見え方までは分かりません。",
+      "https://theskylive.com/planetarium",
+      "https://theskylive.com/about",
+      "Iacopo Sassarini 星図 星座 恒星 夜空 天体観測 プラネタリウム"
+    ],
+    [
+      "atlascope-boston",
+      "Atlascope Boston",
+      "歴史・古地図",
+      "世界",
+      "ボストンの街区を年代別に見比べる",
+      "ボストン公共図書館の周辺から、同じ通りの古地図を年代順にめくれます。1874年と1902年の地図を切り替えて、建物の輪郭や通りの変化を探してみましょう。",
+      "場所によって選べる年代が異なります。古地図と現在の地図には位置のずれがあり、資料の利用条件も一つずつ確認が必要です。",
+      "https://www.atlascope.org/",
+      "https://www.leventhalmap.org/projects/digital-projects/atlascope/faq/",
+      "Boston Public Library Norman B. Leventhal Map & Education Center アメリカ マサチューセッツ州 ボストン 都市地図 古地図 地図帳 街区"
     ]
   ],
   "platforms": {
@@ -12466,6 +12490,12 @@
     },
     "graphhopper-maps": {
       "web": "https://graphhopper.com/maps/"
+    },
+    "theskylive-planetarium": {
+      "web": "https://theskylive.com/planetarium"
+    },
+    "atlascope-boston": {
+      "web": "https://www.atlascope.org/"
     }
   }
 }

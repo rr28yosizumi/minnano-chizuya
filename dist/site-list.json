@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 929,
+  "count": 931,
   "entries": [
     {
       "id": "gsi",
@@ -10607,6 +10607,32 @@
       "description": "同じ出発地と目的地で、徒歩から自転車に切り替えるとどの道が選ばれるでしょう。経路の候補ごとに距離や所要時間、登りと下りの合計を比較できます。",
       "platforms": {
         "web": "https://graphhopper.com/maps/"
+      }
+    },
+    {
+      "id": "theskylive-planetarium",
+      "title": "TheSkyLive｜Star Maps",
+      "url": "https://theskylive.com/planetarium",
+      "hostname": "theskylive.com",
+      "category": "宇宙",
+      "region": "世界",
+      "type": "星座の線をたどる夜空の地図",
+      "description": "星図をドラッグして、明るい星を結ぶ星座の線をたどれます。気になる星のまわりを拡大して、近くの星の名前や並びを確かめてみましょう。",
+      "platforms": {
+        "web": "https://theskylive.com/planetarium"
+      }
+    },
+    {
+      "id": "atlascope-boston",
+      "title": "Atlascope Boston",
+      "url": "https://www.atlascope.org/",
+      "hostname": "www.atlascope.org",
+      "category": "歴史・古地図",
+      "region": "世界",
+      "type": "ボストンの街区を年代別に見比べる",
+      "description": "ボストン公共図書館の周辺から、同じ通りの古地図を年代順にめくれます。1874年と1902年の地図を切り替えて、建物の輪郭や通りの変化を探してみましょう。",
+      "platforms": {
+        "web": "https://www.atlascope.org/"
       }
     }
   ]
