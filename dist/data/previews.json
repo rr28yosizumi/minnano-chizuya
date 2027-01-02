@@ -5141,5 +5141,15 @@
     "fetchedAt": "2026-12-25T15:50:11Z",
     "title": "Spot The Station - NASA",
     "description": "The Spot the Station mobile app is an official NASA app that helps users track and receive notifications for International Space Station viewings…"
+  },
+  {
+    "id": "ferryhopper-ferries-map",
+    "url": "https://www.ferryhopper.com/en/maps/ferries-map",
+    "status": "restricted"
+  },
+  {
+    "id": "met-office-uk-weather-map",
+    "url": "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map",
+    "status": "restricted"
   }
 ]

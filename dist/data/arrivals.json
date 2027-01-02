@@ -1,5 +1,15 @@
 [
   {
+    "revision": "local-2027-01-02",
+    "ids": [
+      "ferryhopper-ferries-map",
+      "lroc-quickmap",
+      "inciweb",
+      "met-office-uk-weather-map",
+      "gpsjam"
+    ]
+  },
+  {
     "revision": "local-2027-01-01",
     "ids": [
       "tembrica-eclipse-tracker",

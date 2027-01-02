@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 918,
+  "count": 923,
   "entries": [
     {
       "id": "gsi",
@@ -10464,6 +10464,71 @@
       "description": "1350〜1650年の北ヨーロッパの陸路・水路を復元した地図で、年代を指定して町の間の経路や所要時間を比較できます。",
       "platforms": {
         "web": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php"
+      }
+    },
+    {
+      "id": "ferryhopper-ferries-map",
+      "title": "Ferryhopper Map of Ferries",
+      "url": "https://www.ferryhopper.com/en/maps/ferries-map",
+      "hostname": "www.ferryhopper.com",
+      "category": "航空・船舶",
+      "region": "世界",
+      "type": "フェリー航路と港を探索",
+      "description": "港を選んで周辺のフェリー接続先を地図で探し、運賃の比較や島巡りの旅程検討につなげられます。",
+      "platforms": {
+        "web": "https://www.ferryhopper.com/en/maps/ferries-map"
+      }
+    },
+    {
+      "id": "lroc-quickmap",
+      "title": "LROC QuickMap",
+      "url": "https://quickmap.lroc.im-ldi.com/",
+      "hostname": "quickmap.lroc.im-ldi.com",
+      "category": "宇宙",
+      "region": "太陽系",
+      "type": "月面観測画像と地形を重ねる",
+      "description": "Lunar Reconnaissance Orbiterの観測画像を月面地図で拡大し、レイヤーを切り替えて地形やクレーターを探索できます。",
+      "platforms": {
+        "web": "https://quickmap.lroc.im-ldi.com/"
+      }
+    },
+    {
+      "id": "inciweb",
+      "title": "InciWeb",
+      "url": "https://inciweb.wildfire.gov/",
+      "hostname": "inciweb.wildfire.gov",
+      "category": "防災・地震",
+      "region": "世界",
+      "type": "山火事などのインシデントを探索",
+      "description": "米国の公的インシデント情報を地図に表示し、山火事、計画焼却、焼失地対応などの種別を切り替えて確認できます。",
+      "platforms": {
+        "web": "https://inciweb.wildfire.gov/"
+      }
+    },
+    {
+      "id": "met-office-uk-weather-map",
+      "title": "Met Office UK weather map",
+      "url": "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map",
+      "hostname": "weather.metoffice.gov.uk",
+      "category": "気象・海洋",
+      "region": "世界",
+      "type": "英国の天気を時間軸で比較",
+      "description": "英国気象庁の天気地図で、地域の天気や予報をタイムラインで切り替えて見ることができます。",
+      "platforms": {
+        "web": "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map"
+      }
+    },
+    {
+      "id": "gpsjam",
+      "title": "GPSJAM",
+      "url": "https://gpsjam.org/",
+      "hostname": "gpsjam.org",
+      "category": "インフラ・通信",
+      "region": "世界",
+      "type": "測位精度の報告を日次集計",
+      "description": "航空機が報告した測位精度の情報を日単位で集計し、測位障害の可能性を地図上で概観できます。",
+      "platforms": {
+        "web": "https://gpsjam.org/"
       }
     }
   ]

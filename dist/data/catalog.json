@@ -11016,6 +11016,66 @@
       "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php",
       "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/info.php",
       "中世 近世 歴史 交易 街道 水路 定期市 路線 ゲッティンゲン大学 Leaflet"
+    ],
+    [
+      "ferryhopper-ferries-map",
+      "Ferryhopper Map of Ferries",
+      "航空・船舶",
+      "世界",
+      "フェリー航路と港を探索",
+      "港を選んで周辺のフェリー接続先を地図で探し、運賃の比較や島巡りの旅程検討につなげられます。",
+      "閲覧は無料。予約は有料で、運賃や運航は予約元で確認してください。 サイト内画像・情報の無断転載禁止。",
+      "https://www.ferryhopper.com/en/maps/ferries-map",
+      "https://www.ferryhopper.com/en/terms",
+      "フェリー 航路 港 島 観光 運賃 Ferryhopper Leaflet"
+    ],
+    [
+      "lroc-quickmap",
+      "LROC QuickMap",
+      "宇宙",
+      "太陽系",
+      "月面観測画像と地形を重ねる",
+      "Lunar Reconnaissance Orbiterの観測画像を月面地図で拡大し、レイヤーを切り替えて地形やクレーターを探索できます。",
+      "ACTとLRO/LROCチームの公開ビューア。観測画像やデータの再利用は各提供元の条件を確認してください。",
+      "https://quickmap.lroc.im-ldi.com/",
+      "https://www.actgate.com/products/quickmap",
+      "月 月面 NASA LRO LROC ACT QuickMap クレーター 地形"
+    ],
+    [
+      "inciweb",
+      "InciWeb",
+      "防災・地震",
+      "世界",
+      "山火事などのインシデントを探索",
+      "米国の公的インシデント情報を地図に表示し、山火事、計画焼却、焼失地対応などの種別を切り替えて確認できます。",
+      "公的警報や避難指示の代替ではありません。最新情報は管轄機関で確認してください。",
+      "https://inciweb.wildfire.gov/",
+      "https://inciweb.wildfire.gov/about",
+      "山火事 林野火災 防災 災害 インシデント Esri ArcGIS"
+    ],
+    [
+      "met-office-uk-weather-map",
+      "Met Office UK weather map",
+      "気象・海洋",
+      "世界",
+      "英国の天気を時間軸で比較",
+      "英国気象庁の天気地図で、地域の天気や予報をタイムラインで切り替えて見ることができます。",
+      "予報と観測は区別してください。公式サイトへの通常リンクのみ掲載し、画像・データは転載しません。 画像への直接リンク・自動取得禁止。",
+      "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map",
+      "https://www.metoffice.gov.uk/policies/tandc",
+      "イギリス 英国 気象 天気 予報 Met Office"
+    ],
+    [
+      "gpsjam",
+      "GPSJAM",
+      "インフラ・通信",
+      "世界",
+      "測位精度の報告を日次集計",
+      "航空機が報告した測位精度の情報を日単位で集計し、測位障害の可能性を地図上で概観できます。",
+      "推定指標であり、原因の断定・個別機の現在位置・地上の測位状況を示すものではありません。航行判断には使用しないでください。",
+      "https://gpsjam.org/",
+      "https://gpsjam.org/about",
+      "GPS GNSS 測位 航空 安全 統計 MapLibre"
     ]
   ],
   "platforms": {
@@ -12301,6 +12361,21 @@
     },
     "viabundus": {
       "web": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php"
+    },
+    "ferryhopper-ferries-map": {
+      "web": "https://www.ferryhopper.com/en/maps/ferries-map"
+    },
+    "lroc-quickmap": {
+      "web": "https://quickmap.lroc.im-ldi.com/"
+    },
+    "inciweb": {
+      "web": "https://inciweb.wildfire.gov/"
+    },
+    "met-office-uk-weather-map": {
+      "web": "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map"
+    },
+    "gpsjam": {
+      "web": "https://gpsjam.org/"
     }
   }
 }
