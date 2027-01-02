@@ -2,6 +2,15 @@
   {
     "revision": "local-2027-01-02",
     "ids": [
+      "streetvivo-tokyo",
+      "history-in-maps",
+      "aerosols-in-motion",
+      "hashirio-hakone-103"
+    ]
+  },
+  {
+    "revision": "local-2027-01-02",
+    "ids": [
       "ferryhopper-ferries-map",
       "lroc-quickmap",
       "inciweb",

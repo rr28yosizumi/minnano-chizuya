@@ -11076,6 +11076,54 @@
       "https://gpsjam.org/",
       "https://gpsjam.org/about",
       "GPS GNSS 測位 航空 安全 統計 MapLibre"
+    ],
+    [
+      "streetvivo-tokyo",
+      "Streetvivo Tokyo",
+      "地理・シミュレーション",
+      "日本",
+      "曜日と時刻で変わる東京の人通り",
+      "平日の朝と夜、同じ通りの色はどう変わるでしょう。東京の街路を眺めながら、曜日や時刻を切り替えて歩行者の多さを比べられます。",
+      "典型的な人通りの目安です。現在の人数や混雑を示すものではありません。街路ごとの数値の自動収集や複製には利用条件があります。",
+      "https://streetvivo.com/tokyo",
+      "https://streetvivo.com/terms",
+      "Dalsson 東京 赤坂 人流 歩行者 混雑 曜日 時間帯"
+    ],
+    [
+      "history-in-maps",
+      "History in Maps",
+      "歴史・古地図",
+      "世界",
+      "年代を行き来する世界史地図",
+      "西暦200年と300年を行き来して、ローマや中国の勢力図を見比べられます。地図と一緒に、その時代の出来事を紹介する解説も切り替わります。",
+      "勢力圏や年代は史資料に基づく再構成です。正式な境界の確認や学術的な引用には元資料を参照してください。日本語表示でも一部は英語です。",
+      "https://historyinmaps.org/?lang=ja",
+      "https://historyinmaps.org/terms",
+      "世界史 歴史地図 三国時代 西晋 ローマ帝国 年表 歴史アトラス"
+    ],
+    [
+      "aerosols-in-motion",
+      "Aerosols in Motion",
+      "環境・衛星",
+      "世界",
+      "地球を巡る砂塵や海塩の動き",
+      "2024年8月1日から9月14日までの大気を地球儀でたどれます。GEOSモードで再生を止め、地点を選ぶと、砂塵や海塩などの光学的厚さを日ごとに比べられます。",
+      "NASAの大気モデルによる大気柱全体の近似値です。地上のPM2.5濃度や実況とは異なります。色の尺度は成分ごとに異なり、SVS映像では値を読めません。",
+      "https://mattmullin.space/aerosols/explore.html",
+      "https://mattmullin.space/projects/aerosols-in-motion",
+      "Matt Mullin NASA GEOS-FP エアロゾル 黒色炭素 硫酸塩 光学的厚さ 大気 WebGL"
+    ],
+    [
+      "hashirio-hakone-103",
+      "ハシリオ 箱根駅伝2027 コース",
+      "地理・シミュレーション",
+      "日本",
+      "箱根の山上りと山下りを試走",
+      "小田原から芦ノ湖へ向かう5区と、逆方向に走る6区。高低図をなぞって気になる坂へ移り、選手目線の立体風景と地図を切り替えられます。",
+      "第103回の交通規制図や公式の区間距離をもとにした非公式の試走です。標高や目印の位置は概算で、選手の現在位置や実際の走行ラインは示しません。",
+      "https://hashirio.jp/hakone/103/course/",
+      "https://www.hakone-ekiden.jp/course/",
+      "箱根駅伝 第103回 往路 復路 小田原 芦ノ湖 標高 勾配 高低差 3D 試走"
     ]
   ],
   "platforms": {
@@ -12376,6 +12424,18 @@
     },
     "gpsjam": {
       "web": "https://gpsjam.org/"
+    },
+    "streetvivo-tokyo": {
+      "web": "https://streetvivo.com/tokyo"
+    },
+    "history-in-maps": {
+      "web": "https://historyinmaps.org/?lang=ja"
+    },
+    "aerosols-in-motion": {
+      "web": "https://mattmullin.space/aerosols/explore.html"
+    },
+    "hashirio-hakone-103": {
+      "web": "https://hashirio.jp/hakone/103/course/"
     }
   }
 }
