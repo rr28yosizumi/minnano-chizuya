@@ -8497,5 +8497,85 @@
         "source": "https://www.landesgeschichte.uni-goettingen.de/handelsstrassen/map.php"
       }
     ]
+  },
+  {
+    "id": "ferryhopper-ferries-map",
+    "urlHash": "8041b46e01c8f64badad08e56f88dad0f02e7c21c1a0a1d709b8f45f88e5edad",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "leaflet",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.ferryhopper.com/en/maps/ferries-map"
+      },
+      {
+        "tag": "freeMap",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.ferryhopper.com/en/maps/ferries-map"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://www.ferryhopper.com/en/maps/ferries-map"
+      }
+    ]
+  },
+  {
+    "id": "inciweb",
+    "urlHash": "6d7f56254eade04097abfcff74a9b6bd87717e047df0f3cf52433d9e07b04219",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "arcPlatform",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://inciweb.wildfire.gov/"
+      }
+    ]
+  },
+  {
+    "id": "met-office-uk-weather-map",
+    "urlHash": "75805bfb49fe914a9a0cae73b9fbd26f3946933649ccee304bd1f62cd0555566",
+    "date": "2027-01-02",
+    "status": "restricted",
+    "facts": [
+      {
+        "tag": "maptiler",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://weather.metoffice.gov.uk/maps-and-charts/uk-weather-map"
+      }
+    ]
+  },
+  {
+    "id": "gpsjam",
+    "urlHash": "ef35a48e8bf7fbd1703f9387abd0f5e4dff458791630162acfb9c8486f4101cf",
+    "date": "2027-01-02",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "maplibre",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://gpsjam.org/"
+      },
+      {
+        "tag": "osmData",
+        "kind": "credit",
+        "confidence": "confirmed",
+        "source": "https://gpsjam.org/"
+      }
+    ]
   }
 ]
