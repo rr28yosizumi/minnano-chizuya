@@ -8856,5 +8856,19 @@
     "date": "2027-01-02",
     "status": "unknown",
     "facts": []
+  },
+  {
+    "id": "buenos-aires-transporte",
+    "urlHash": "4aff12a6cb702ec887a2b167f12763267cb94bbebf4de380d1d96581be36557a",
+    "date": "2027-01-03",
+    "status": "unknown",
+    "facts": [
+      {
+        "tag": "three",
+        "kind": "author",
+        "confidence": "confirmed",
+        "source": "https://csyanzon.ar/projects/simulacion-transporte"
+      }
+    ]
   }
 ]

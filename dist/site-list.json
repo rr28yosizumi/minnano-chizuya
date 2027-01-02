@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checked": "2026-12-09",
-  "count": 938,
+  "count": 939,
   "entries": [
     {
       "id": "gsi",
@@ -10724,6 +10724,19 @@
       "description": "地名を手がかりに地球儀を拡大し、ここだと思う場所をタップ。正解までの距離が分かります。初めてならニューヨークの練習問題から試せます。",
       "platforms": {
         "web": "https://maptap.gg/"
+      }
+    },
+    {
+      "id": "buenos-aires-transporte",
+      "title": "Simulación Transporte · Buenos Aires",
+      "url": "https://simulacion-transporte.csyanzon.ar/",
+      "hostname": "simulacion-transporte.csyanzon.ar",
+      "category": "地理・シミュレーション",
+      "region": "世界",
+      "type": "ブエノスアイレスの朝と夜を見比べる",
+      "description": "地下鉄やバス、歩行者の動きを立体地図に重ねたシミュレーションです。ヒートマップを開いて、朝と深夜で人の動きが集中する場所を見比べられます。",
+      "platforms": {
+        "web": "https://simulacion-transporte.csyanzon.ar/"
       }
     }
   ]

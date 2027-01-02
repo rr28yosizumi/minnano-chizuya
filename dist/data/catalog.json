@@ -11256,6 +11256,18 @@
       "https://maptap.gg/",
       "https://maptap.gg/terms.html",
       "MapTap Inc. 地理クイズ 地球儀 地名 ゲーム"
+    ],
+    [
+      "buenos-aires-transporte",
+      "Simulación Transporte · Buenos Aires",
+      "地理・シミュレーション",
+      "世界",
+      "ブエノスアイレスの朝と夜を見比べる",
+      "地下鉄やバス、歩行者の動きを立体地図に重ねたシミュレーションです。ヒートマップを開いて、朝と深夜で人の動きが集中する場所を見比べられます。",
+      "2024年10月の平日の地下鉄入場集計などをもとにした推定です。表示時刻や移動は架空のもので、現在の運行状況は分かりません。",
+      "https://simulacion-transporte.csyanzon.ar/",
+      "https://csyanzon.ar/projects/simulacion-transporte",
+      "Carlos Santiago Yanzon アルゼンチン ブエノスアイレス 公共交通 地下鉄 バス 歩行者 人流 交通シミュレーション"
     ]
   ],
   "platforms": {
@@ -12601,6 +12613,9 @@
     },
     "maptap": {
       "web": "https://maptap.gg/"
+    },
+    "buenos-aires-transporte": {
+      "web": "https://simulacion-transporte.csyanzon.ar/"
     }
   }
 }
